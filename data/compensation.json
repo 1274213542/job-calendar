@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-29",
   "companies": [
     {
       "name": "Goodpatch",
@@ -7807,9 +7807,188 @@
         "summary": "同一法人设计岗实际工时及可靠员工评分未核。",
         "sources": []
       }
+    },
+    {
+      "name": "株式会社Anfini",
+      "aliases": [
+        "Anfini"
+      ],
+      "roles": [
+        {
+          "role": "28卒 Creative Designer",
+          "scope": "当期东京新卒创意设计",
+          "monthly": "月额未单列",
+          "annual": "400万日元",
+          "bonus": "未公布",
+          "overtime": "固定加班、团队实际工时未核",
+          "benefits": "东京麻布台，完全弹性 8 小时。设计团队在宅未确认。",
+          "intern": "29/30卒长期岗另设。",
+          "sources": [
+            {
+              "label": "设计岗位",
+              "url": "https://anfini-recruit.net/recruitment/creative-designer-graduate"
+            },
+            {
+              "label": "2028卒公司公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000000098.000135002.html"
+            }
+          ],
+          "checkedAt": "2026-11-29T00:10:34.506Z",
+          "sortValues": {
+            "monthlyJPY": null,
+            "annualJPY": 4000000,
+            "reference": false,
+            "annualLabel": "当期创意设计正职公布额"
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-11-29T00:10:34.506Z",
+        "status": "not_verified_for_role",
+        "rating": null,
+        "summary": "未核到该团队可靠员工评价或实测工时。",
+        "sources": []
+      }
+    },
+    {
+      "name": "株式会社NHKアート",
+      "aliases": [
+        "NHKアート",
+        "エヌ・エイチ・ケイ・アート"
+      ],
+      "roles": [
+        {
+          "role": "视觉设计与艺术指导",
+          "scope": "28卒工作体验；正式设计岗待遇未公布",
+          "monthly": "当期未公布",
+          "annual": "当期未公布",
+          "bonus": "未核",
+          "overtime": "设计岗实际和固定加班未核",
+          "benefits": "本部东京，28卒设计岗在宅规则未公布。",
+          "intern": "1Day 无薪、交通和住宿不补。",
+          "sources": [
+            {
+              "label": "公司招聘",
+              "url": "https://www.nhk-art.co.jp/recruit/"
+            },
+            {
+              "label": "实作课程",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=269594&optNo=Y3-hy"
+            }
+          ],
+          "checkedAt": "2026-11-29T00:10:34.506Z",
+          "sortValues": {
+            "monthlyJPY": null,
+            "annualJPY": null,
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-11-29T00:10:34.506Z",
+        "status": "not_verified_for_role",
+        "rating": null,
+        "summary": "未核到该团队可靠员工评价或实测工时。",
+        "sources": []
+      }
+    },
+    {
+      "name": "レンゴー株式会社",
+      "aliases": [
+        "レンゴー",
+        "レンゴー(株)"
+      ],
+      "roles": [
+        {
+          "role": "设计（包装及销售促进关联）",
+          "scope": "28卒综合招聘含设计，以下公司示例为2026入社大阪本社待遇。",
+          "monthly": "往届大阪修士315,000日元",
+          "annual": "参考年化378万日元，不含奖金",
+          "bonus": "年2次",
+          "overtime": "招聘列时间外手当，东京设计团队实际工时未核",
+          "benefits": "东京实作在品川，正式岗东京薪酬及设计组在宅规则未核。",
+          "intern": "两项实作无报酬，费用补助未核。",
+          "sources": [
+            {
+              "label": "正式待遇",
+              "url": "https://www.rengo.co.jp/recruit/top/recruit/"
+            },
+            {
+              "label": "SP项目",
+              "url": "https://job.rikunabi.com/job_descriptions/4db2f14469dda16c/"
+            },
+            {
+              "label": "包装实作",
+              "url": "https://job.rikunabi.com/job_descriptions/fc819d41ddc33233/"
+            }
+          ],
+          "checkedAt": "2026-11-29T00:10:34.506Z",
+          "sortValues": {
+            "monthlyJPY": 315000,
+            "annualJPY": 3780000,
+            "reference": true,
+            "monthlyLabel": "往届大阪本社修士",
+            "annualLabel": "参考年化，不含奖金"
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-11-29T00:10:34.506Z",
+        "status": "not_verified_for_role",
+        "rating": null,
+        "summary": "未核到该团队可靠员工评价或实测工时。",
+        "sources": []
+      }
+    },
+    {
+      "name": "株式会社アートフリーク",
+      "aliases": [
+        "アートフリーク",
+        "ARTFREAK"
+      ],
+      "roles": [
+        {
+          "role": "空間设计师",
+          "scope": "27卒雇主公开往届空间职/2025年4月入社实绩，大学院生；28卒同职待公布",
+          "monthly": "230,000日元",
+          "annual": "2,760,000日元（基本月薪×12，奖金／加班另计）",
+          "bonus": "每年2次，6月和12月",
+          "overtime": "往届明确无固定加班，按实际工时另付；20小时工资示例不代表实际加班。团队实际加班未核。",
+          "benefits": "往届空间设计职位列每周数日在宅；28届及新人阶段安排待核。",
+          "intern": "全职种展会企划设计工作坊无薪，不补交通住宿。",
+          "sources": [
+            {
+              "label": "公司历史募集要项",
+              "url": "https://artfreak.co.jp/recruit/requirements/"
+            },
+            {
+              "label": "雇主Mynavi 27卒空间设计要项",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displayPrevEmployment/index/?corpId=85639&recruitingCourseId=27031395"
+            },
+            {
+              "label": "雇主当期工作坊",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=85639&optNo=KkSF-"
+            }
+          ],
+          "evidenceNote": "历史正式设计岗数据和当期活动补助分开。",
+          "availabilityLabel": "往届修士月薪／参考",
+          "sortValues": {
+            "monthlyJPY": 230000,
+            "annualJPY": 2760000,
+            "monthlyLabel": "往届修士",
+            "annualLabel": "往届×12",
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-11-30",
+        "status": "not_verified",
+        "summary": "未核到可分辨空间设计职的员工评价或实际加班。"
+      }
     }
   ],
-  "updatedAt": "2026-11-28T15:12:10+09:00",
+  "updatedAt": "2026-11-30T09:09:31+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -10649,6 +10828,18 @@
     "株式会社MCクラフト": {
       "tier": "consider",
       "reason": "可做客户访谈、展会空间方案和发表；28卒正职待遇与新人在宅频率待核。"
+    },
+    "株式会社Anfini": {
+      "tier": "pending",
+      "reason": "在宅、团队工时及员工评价尚待核实。"
+    },
+    "株式会社NHKアート": {
+      "tier": "pending",
+      "reason": "在宅、团队工时及员工评价尚待核实。"
+    },
+    "レンゴー株式会社": {
+      "tier": "pending",
+      "reason": "在宅、团队工时及员工评价尚待核实。"
     }
   }
 }
