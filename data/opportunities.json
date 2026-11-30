@@ -7256,7 +7256,7 @@
           "type": "event",
           "date": "2026-12-02T18:00",
           "endDate": "2026-12-02T18:45",
-          "label": "候选：Teams"
+          "label": "Teams｜该场公开预约已关闭"
         },
         {
           "type": "event",
@@ -7363,15 +7363,15 @@
           "opensAt": null,
           "deadline": "2026-11-29",
           "firstComeFirstServed": true,
-          "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "逐场表显示「申し込む」，登录后实际余位未确认。",
-          "availabilityCheckedAt": "2026-11-28T10:01:34+09:00",
+          "availabilityState": "registration_closed",
+          "availabilityLabel": "11/29截止已过，逐场登记栏显示「-」；未公布关闭时刻。",
+          "availabilityCheckedAt": "2026-11-30T09:08:42+09:00",
           "availabilitySource": {
-            "label": "雇主11/28更新的逐场预约",
-            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=92606&optNo=7FPBhC"
+            "label": "Mynavi 雇主逐场登记状态",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=92606&optNo=7FPBhC"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "在Mynavi选择一场报名，按举办前3天截止，钟点未注明。"
+          "nextAction": "该场公开入口已关闭。另核12/5的两场或12/11场。"
         },
         {
           "id": "briefing-ntv-art-2028-online::2026-12-05T11:00",
@@ -7383,11 +7383,11 @@
           "deadline": "2026-12-02",
           "firstComeFirstServed": true,
           "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "逐场表显示「申し込む」，登录后实际余位未确认。",
-          "availabilityCheckedAt": "2026-11-28T10:01:34+09:00",
+          "availabilityLabel": "公开仍有申请入口，实际席位未知。",
+          "availabilityCheckedAt": "2026-11-30T09:08:42+09:00",
           "availabilitySource": {
-            "label": "雇主11/28更新的逐场预约",
-            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=92606&optNo=7FPBhC"
+            "label": "Mynavi 雇主逐场登记状态",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=92606&optNo=7FPBhC"
           },
           "bookingStage": "未申请／未预约",
           "nextAction": "在Mynavi选择一场报名，按举办前3天截止，钟点未注明。"
@@ -7402,11 +7402,11 @@
           "deadline": "2026-12-02",
           "firstComeFirstServed": true,
           "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "逐场表显示「申し込む」，登录后实际余位未确认。",
-          "availabilityCheckedAt": "2026-11-28T10:01:34+09:00",
+          "availabilityLabel": "公开仍有申请入口，实际席位未知。",
+          "availabilityCheckedAt": "2026-11-30T09:08:42+09:00",
           "availabilitySource": {
-            "label": "雇主11/28更新的逐场预约",
-            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=92606&optNo=7FPBhC"
+            "label": "Mynavi 雇主逐场登记状态",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=92606&optNo=7FPBhC"
           },
           "bookingStage": "未申请／未预约",
           "nextAction": "在Mynavi选择一场报名，按举办前3天截止，钟点未注明。"
@@ -11181,6 +11181,93 @@
           },
           "bookingStage": "候选／未申请",
           "nextAction": "在Mynavi选择12/17商业设施更新主题东京场。"
+        }
+      ]
+    },
+    {
+      "id": "workshop-artfreak-event-planning-all-roles-2028",
+      "company": "株式会社アートフリーク",
+      "title": "展会企划设计工作坊｜全职种 1Day",
+      "category": "internship",
+      "subtype": "短期工作体验／工作坊",
+      "status": "候选／未申请",
+      "statusDetail": "两个时段均有公开预约入口；实际席位未核。",
+      "intro": "为展会、商业活动与品牌提供企划和空间设计。该场用实际活动作为题材做小组企划设计、发表和员工反馈。",
+      "description": "两场择一，东京茅场町本社。相关课程接受大学院生，只列笔记工具，未列作品集、ES或面试。无薪、交通住宿无补助；先到先得，可能因超额抽签。",
+      "nextAction": "先核Mynavi一场实际余位。2027/2/28为课程总目录日期，不套为具体场次截止。",
+      "checkedAt": "2026-11-30",
+      "sources": [
+        {
+          "label": "Mynavi雇主逐场原页",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=85639&optNo=XCEbBC"
+        },
+        {
+          "label": "Mynavi雇主课程资格与规则",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=85639&optNo=KkSF-"
+        },
+        {
+          "label": "公司正式招聘",
+          "url": "https://career.artfreak.co.jp/requirements/newgraduates/"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-06T14:00",
+          "endDate": "2026-12-06T16:30",
+          "label": "展会企划设计工作坊｜东京茅场町 · 候选",
+          "registrationSessionId": "workshop-artfreak-event-planning-all-roles-2028::2026-12-06T14:00"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-16T10:00",
+          "endDate": "2027-01-16T12:30",
+          "label": "展会企划设计工作坊｜东京茅场町 · 候选",
+          "registrationSessionId": "workshop-artfreak-event-planning-all-roles-2028::2027-01-16T10:00"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "workshop-artfreak-event-planning-all-roles-2028::2026-12-06T14:00",
+          "eventStart": "2026-12-06T14:00",
+          "eventEnd": "2026-12-06T16:30",
+          "venue": "东京中央区日本桥茅场町2-12-10 PMOEX日本桥茅场町9F",
+          "reservationRequired": true,
+          "registrationMethod": "Mynavi逐场登记；公司课程说明为先到先得，人数过多时可能抽签",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "该场未公示独立截止；2/28是总目录日期",
+          "firstComeFirstServed": true,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "公开逐场页显示申请链接；实际席位未核",
+          "availabilityCheckedAt": "2026-11-30T09:08:42+09:00",
+          "availabilitySource": {
+            "label": "雇主逐场页",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=85639&optNo=XCEbBC"
+          },
+          "bookingStage": "候选／未申请",
+          "nextAction": "需要本人选场后向Mynavi确认实际余位。"
+        },
+        {
+          "id": "workshop-artfreak-event-planning-all-roles-2028::2027-01-16T10:00",
+          "eventStart": "2027-01-16T10:00",
+          "eventEnd": "2027-01-16T12:30",
+          "venue": "东京中央区日本桥茅场町2-12-10 PMOEX日本桥茅场町9F",
+          "reservationRequired": true,
+          "registrationMethod": "Mynavi逐场登记；公司课程说明为先到先得，人数过多时可能抽签",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "该场未公示独立截止；2/28是总目录日期",
+          "firstComeFirstServed": true,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "公开逐场页显示申请链接；实际席位未核",
+          "availabilityCheckedAt": "2026-11-30T09:08:42+09:00",
+          "availabilitySource": {
+            "label": "雇主逐场页",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=85639&optNo=XCEbBC"
+          },
+          "bookingStage": "候选／未申请",
+          "nextAction": "需要本人选场后向Mynavi确认实际余位。"
         }
       ]
     }
