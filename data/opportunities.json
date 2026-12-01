@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:15:53+09:00",
+  "updatedAt": "2026-12-01T15:02:49+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -4414,7 +4414,7 @@
       "category": "selection",
       "subtype": "本选考",
       "description": "28卒募集要项、官方通常选考四轮和各轮时间，所有人可参加。2028年3月底前毕业或修了、2028年4月入社。东京全设计职；大阪含UI。",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-12-01T15:02:49+09:00",
       "sources": [
         {
           "label": "企业公开募集",
@@ -11278,7 +11278,7 @@
       "category": "briefing",
       "subtype": "设计岗位说明会",
       "intro": "自有教育、积分和内容等服务。设计师参与需求、信息架构、界面和视觉，与工程和产品协作。",
-      "description": "线上 Zoom，12/1、10、15、24 的雇主正文均列18:00–19:00 JST。每场需报名，余位未知。低于2人可能取消。",
+      "description": "线上 Zoom，12/1、10、15 的雇主正文均列18:00–19:00 JST。每场需报名，余位未知。低于2人可能取消。",
       "status": "候选／未预约",
       "statusDetail": "公开募集；各场以独立预约回执为准。",
       "nextAction": "各场通常当日10:00截止，在企业 ReDesigner 项目选场，等 Zoom 邮件。",
@@ -11310,12 +11310,6 @@
           "type": "event",
           "date": "2026-12-15T18:00",
           "endDate": "2026-12-15T19:00",
-          "label": "候选｜线上"
-        },
-        {
-          "type": "event",
-          "date": "2026-12-24T18:00",
-          "endDate": "2026-12-24T19:00",
           "label": "候选｜线上"
         }
       ],
@@ -11368,26 +11362,6 @@
           "registrationMethod": "ReDesigner选具体场，等待公司通知",
           "opensAt": null,
           "deadline": "2026-12-15T10:00",
-          "deadlineLabel": "各场当日10:00 JST",
-          "firstComeFirstServed": null,
-          "availabilityState": "not_verified",
-          "availabilityLabel": "公司说明低于2人可能取消；未核实际余位。",
-          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
-          "availabilitySource": {
-            "label": "雇主本场公告",
-            "url": "https://student.redesigner.jp/recruitments/Jd9cff7b79cc0055dad93a06d6b508246"
-          },
-          "bookingStage": "候选／未预约",
-          "nextAction": "ReDesigner选具体场，等待公司通知"
-        },
-        {
-          "id": "briefing-gmo-media-28-designer-dec2026::2026-12-24T18:00",
-          "eventStart": "2026-12-24T18:00",
-          "eventEnd": "2026-12-24T19:00",
-          "reservationRequired": true,
-          "registrationMethod": "ReDesigner选具体场，等待公司通知",
-          "opensAt": null,
-          "deadline": "2026-12-24T10:00",
           "deadlineLabel": "各场当日10:00 JST",
           "firstComeFirstServed": null,
           "availabilityState": "not_verified",
@@ -11589,6 +11563,209 @@
           "type": "deadline",
           "date": "2027-02-18T15:00",
           "label": "设计师本选考报名截止"
+        }
+      ]
+    },
+    {
+      "id": "selection-bandainamcostudios-28-ui-designer",
+      "company": "株式会社バンダイナムコスタジオ",
+      "title": "28卒｜视觉艺术家・游戏UI设计师",
+      "category": "selection",
+      "subtype": "游戏UI本选考",
+      "status": "候选／未申请",
+      "statusDetail": "28卒官方岗位已开始受理。UI设计师是视觉艺术家下的明确志愿。",
+      "intro": "东京工作室为游戏开发菜单、HUD、地图及状态信息，也负责实现与改善游玩体验。",
+      "description": "东京江东区永代2-37-25。官方28卒修士基薪计划28万日元/月，实际加班另付；试用期6个月。",
+      "nextAction": "Entry 后查看 UI 方向作品集指定格式。首轮12/13 23:59前交ES＋作品集，之后书审、网测及履历、三次面试。以后批次可能提前结束。",
+      "sources": [
+        {
+          "label": "官方28卒视觉艺术家 ATS",
+          "url": "https://bandainamcostudios.snar.jp/jobboard/detail.aspx?id=Sq75f2r_fVKH7wx_VHOhtA"
+        },
+        {
+          "label": "官方选考流程及待遇",
+          "url": "https://www.bandainamcostudios.com/recruit/graduate/entry"
+        }
+      ],
+      "checkedAt": "2026-12-01T15:02:49+09:00",
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2026-12-01T11:00",
+          "label": "28卒招募开放"
+        },
+        {
+          "type": "deadline",
+          "date": "2026-12-13T23:59",
+          "label": "第1轮ES与作品集；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2026-12-27T23:59",
+          "label": "第2轮ES与作品集；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-10T23:59",
+          "label": "第3轮ES与作品集；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-24T23:59",
+          "label": "第4轮ES与作品集；满额可能提前结束"
+        }
+      ]
+    },
+    {
+      "id": "briefing-nintendo-28-software-qanda-202702",
+      "company": "任天堂株式会社",
+      "title": "28卒｜软件制作设计 Q&A（含游戏界面方向）",
+      "category": "briefing",
+      "subtype": "线上设计职问答",
+      "status": "候选／未预约",
+      "statusDetail": "任天堂官方活动总表显示开始受理，需 MyPage 预约；具体余位待核。",
+      "intro": "在线由设计师与人事回答软件制作设计相关问题，游戏界面为相邻正式方向。",
+      "description": "四场线上均16:00–17:00。全程关闭摄像头及麦克风，公开正文没有列作品集或报名选考，先到先得。",
+      "nextAction": "从任天堂 MyPage 选具体场。预约后如要提问，12/23 12:00前填表，现场没有问答提交入口。",
+      "sources": [
+        {
+          "label": "任天堂活动详情",
+          "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_online_qanda.html"
+        }
+      ],
+      "checkedAt": "2026-12-01T15:02:49+09:00",
+      "registrationSessions": [
+        {
+          "id": "briefing-nintendo-28-software-qanda-202702::2027-02-05T16:00",
+          "eventStart": "2027-02-05T16:00",
+          "eventEnd": "2027-02-05T17:00",
+          "reservationRequired": true,
+          "registrationMethod": "任天堂28卒 MyPage 具体预约画面",
+          "opensAt": "2026-12-01",
+          "deadline": "2027-02-02T12:00",
+          "firstComeFirstServed": true,
+          "availabilityState": "company_announcement_accepting_seats_unknown",
+          "availabilityLabel": "官网标受付中；实际余位待MyPage",
+          "availabilityCheckedAt": "2026-12-01T15:02:49+09:00",
+          "availabilitySource": {
+            "label": "当届活动公告",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_online_qanda.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在既有 MyPage 查具体场余位。可提前递交问题至12/23 12:00；当日无即时提问。"
+        },
+        {
+          "id": "briefing-nintendo-28-software-qanda-202702::2027-02-15T16:00",
+          "eventStart": "2027-02-15T16:00",
+          "eventEnd": "2027-02-15T17:00",
+          "reservationRequired": true,
+          "registrationMethod": "任天堂28卒 MyPage 具体预约画面",
+          "opensAt": "2026-12-01",
+          "deadline": "2027-02-09T12:00",
+          "firstComeFirstServed": true,
+          "availabilityState": "company_announcement_accepting_seats_unknown",
+          "availabilityLabel": "官网标受付中；实际余位待MyPage",
+          "availabilityCheckedAt": "2026-12-01T15:02:49+09:00",
+          "availabilitySource": {
+            "label": "当届活动公告",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_online_qanda.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在既有 MyPage 查具体场余位。可提前递交问题至12/23 12:00；当日无即时提问。"
+        },
+        {
+          "id": "briefing-nintendo-28-software-qanda-202702::2027-02-19T16:00",
+          "eventStart": "2027-02-19T16:00",
+          "eventEnd": "2027-02-19T17:00",
+          "reservationRequired": true,
+          "registrationMethod": "任天堂28卒 MyPage 具体预约画面",
+          "opensAt": "2026-12-01",
+          "deadline": "2027-02-16T12:00",
+          "firstComeFirstServed": true,
+          "availabilityState": "company_announcement_accepting_seats_unknown",
+          "availabilityLabel": "官网标受付中；实际余位待MyPage",
+          "availabilityCheckedAt": "2026-12-01T15:02:49+09:00",
+          "availabilitySource": {
+            "label": "当届活动公告",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_online_qanda.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在既有 MyPage 查具体场余位。可提前递交问题至12/23 12:00；当日无即时提问。"
+        },
+        {
+          "id": "briefing-nintendo-28-software-qanda-202702::2027-02-24T16:00",
+          "eventStart": "2027-02-24T16:00",
+          "eventEnd": "2027-02-24T17:00",
+          "reservationRequired": true,
+          "registrationMethod": "任天堂28卒 MyPage 具体预约画面",
+          "opensAt": "2026-12-01",
+          "deadline": "2027-02-18T12:00",
+          "firstComeFirstServed": true,
+          "availabilityState": "company_announcement_accepting_seats_unknown",
+          "availabilityLabel": "官网标受付中；实际余位待MyPage",
+          "availabilityCheckedAt": "2026-12-01T15:02:49+09:00",
+          "availabilitySource": {
+            "label": "当届活动公告",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_online_qanda.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在既有 MyPage 查具体场余位。可提前递交问题至12/23 12:00；当日无即时提问。"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2026-12-01",
+          "label": "官网活动总表已标受理"
+        },
+        {
+          "type": "action",
+          "date": "2026-12-23T12:00",
+          "label": "已约者可提交事前问题（非预约截止）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-02-02T12:00",
+          "label": "2027-02-05场预约截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-05T16:00",
+          "label": "线上候选场",
+          "endDate": "2027-02-05T17:00"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-02-09T12:00",
+          "label": "2027-02-15场预约截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-15T16:00",
+          "label": "线上候选场",
+          "endDate": "2027-02-15T17:00"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-02-16T12:00",
+          "label": "2027-02-19场预约截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-19T16:00",
+          "label": "线上候选场",
+          "endDate": "2027-02-19T17:00"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-02-18T12:00",
+          "label": "2027-02-24场预约截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-24T16:00",
+          "label": "线上候选场",
+          "endDate": "2027-02-24T17:00"
         }
       ]
     }
