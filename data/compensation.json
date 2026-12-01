@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "companies": [
     {
       "name": "Goodpatch",
@@ -7986,9 +7986,51 @@
         "status": "not_verified",
         "summary": "未核到可分辨空间设计职的员工评价或实际加班。"
       }
+    },
+    {
+      "name": "株式会社ビービット",
+      "aliases": [
+        "ビービット",
+        "beBit"
+      ],
+      "roles": [
+        {
+          "role": "28卒早期综合职（含UX顾问）",
+          "scope": "28卒雇主当期招聘",
+          "monthly": "300,000日元起（含加班与深夜津贴）",
+          "annual": "3,600,000日元（公布起薪×12，其他支付未计）",
+          "bonus": "未核",
+          "overtime": "包含加班与深夜津贴；具体时数、当期实际月均均未公开核到。",
+          "benefits": "东京大手町；公司列混合办公，设计或顾问团队到岗频率未核。",
+          "intern": "本职位为正式选考。",
+          "sources": [
+            {
+              "label": "官方招聘",
+              "url": "https://bebit-recruit.snar.jp/index.aspx"
+            },
+            {
+              "label": "雇主招聘条件",
+              "url": "https://jp.indeed.com/m/viewjob?jk=5b46b8163b3fe942"
+            }
+          ],
+          "availabilityLabel": "28卒月薪起点",
+          "sortValues": {
+            "monthlyJPY": 300000,
+            "annualJPY": 3600000,
+            "monthlyLabel": "28卒",
+            "annualLabel": "月薪×12",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-01",
+        "status": "not_verified",
+        "summary": "未核到同届顾问岗位员工评价。"
+      }
     }
   ],
-  "updatedAt": "2026-11-30T09:09:31+09:00",
+  "updatedAt": "2026-12-01T09:15:53+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
