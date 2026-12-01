@@ -8028,9 +8028,51 @@
         "status": "not_verified",
         "summary": "未核到同届顾问岗位员工评价。"
       }
+    },
+    {
+      "name": "株式会社バンダイナムコスタジオ",
+      "aliases": [
+        "バンダイナムコスタジオ",
+        "Bandai Namco Studios"
+      ],
+      "roles": [
+        {
+          "role": "28卒视觉艺术家・游戏UI（修士）",
+          "scope": "官方2028年4月新卒予定，东京修士",
+          "monthly": "280,000日元",
+          "annual": "3,360,000日元（月薪×12，奖金和实际加班另计）",
+          "bonus": "年2次，首年不发夏季奖金",
+          "overtime": "实际加班工时另计，设计团队实际月均未核。",
+          "benefits": "东京，弹性制、标准每日7.5小时，核心10:00–14:00；UI团队在宅频率未核。",
+          "intern": "此项为本选考。",
+          "sources": [
+            {
+              "label": "28卒官方待遇",
+              "url": "https://www.bandainamcostudios.com/recruit/graduate/entry"
+            },
+            {
+              "label": "本科目招募",
+              "url": "https://bandainamcostudios.snar.jp/jobboard/detail.aspx?id=Sq75f2r_fVKH7wx_VHOhtA"
+            }
+          ],
+          "availabilityLabel": "28卒修士基薪",
+          "sortValues": {
+            "monthlyJPY": 280000,
+            "annualJPY": 3360000,
+            "monthlyLabel": "28卒修士",
+            "annualLabel": "基础月薪×12",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-01",
+        "status": "not_verified",
+        "summary": "未核到可对应当期目标UI岗位的职工评价。"
+      }
     }
   ],
-  "updatedAt": "2026-12-01T09:15:53+09:00",
+  "updatedAt": "2026-12-01T15:02:49+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
