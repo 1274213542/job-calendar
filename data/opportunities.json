@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:12:31+09:00",
+  "updatedAt": "2026-12-01T09:15:53+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -5182,7 +5182,7 @@
       "category": "internship",
       "subtype": "集中设计实习（10个工作日）",
       "description": "爱知县丰田市本社线下，2月1–12日中10个工作日，1月31日先入住。28卒设计相关学生、能用日语参与，跨专业项目。",
-      "notes": "12月1日预定开放；未公布开放钟点。报名问卷加PDF作品集，小于300MB。未公布实习报酬。专属UI组别、配属并无保证。",
+      "notes": "12月1日官方 ATS 显示「応募」，未公布开放钟点。问卷加 PDF 作品集，小于300MB。未公布インターン报酬。具体 UX 配属未公布。",
       "sources": [
         {
           "label": "丰田设计实习当期公告",
@@ -5197,7 +5197,7 @@
         {
           "type": "open",
           "date": "2026-12-01",
-          "label": "预定开放（钟点未公布）"
+          "label": "官方 ATS 已显示応募入口，开放钟点未公布"
         },
         {
           "type": "deadline",
@@ -5222,15 +5222,15 @@
           "requiresVerification": true
         }
       ],
-      "checkedAt": "2026-11-08",
+      "checkedAt": "2026-12-01T09:15:53+09:00",
       "status": "公开招聘／活动信息",
-      "statusDetail": "公司预告／尚未开始受理。",
+      "statusDetail": "官方 ATS 显示可応募。",
       "sessionModel": {
         "mode": "project_schedule",
         "note": "1/31入住＋2/1–12实习是连续安排，不是两个任选场次。"
       },
       "intro": "Toyota从事汽车与移动产品开发；本实习涉及产品、CMF与UX设计。",
-      "nextAction": "12/1开放后核MyPage问卷；准备小于300MB的PDF作品集，12/14 13:00截止。可与其他实习并行申请，入选后再确认到场安排。"
+      "nextAction": "通过官网指定 ATS 进 MyPage 完成事前问卷与作品集 PDF。12/14 13:00截止。"
     },
     {
       "id": "mcd3-uiux-designer-2028",
@@ -11268,6 +11268,327 @@
           },
           "bookingStage": "候选／未申请",
           "nextAction": "需要本人选场后向Mynavi确认实际余位。"
+        }
+      ]
+    },
+    {
+      "id": "briefing-gmo-media-28-designer-dec2026",
+      "company": "GMO Media",
+      "title": "28卒设计师线上说明会",
+      "category": "briefing",
+      "subtype": "设计岗位说明会",
+      "intro": "自有教育、积分和内容等服务。设计师参与需求、信息架构、界面和视觉，与工程和产品协作。",
+      "description": "线上 Zoom，12/1、10、15、24 的雇主正文均列18:00–19:00 JST。每场需报名，余位未知。低于2人可能取消。",
+      "status": "候选／未预约",
+      "statusDetail": "公开募集；各场以独立预约回执为准。",
+      "nextAction": "各场通常当日10:00截止，在企业 ReDesigner 项目选场，等 Zoom 邮件。",
+      "sources": [
+        {
+          "label": "雇主发布活动",
+          "url": "https://student.redesigner.jp/recruitments/Jd9cff7b79cc0055dad93a06d6b508246"
+        },
+        {
+          "label": "28卒设计师工作与薪资",
+          "url": "https://herp.careers/v1/gmomedia/OAAr1igZZX43"
+        }
+      ],
+      "checkedAt": "2026-12-01T09:15:53+09:00",
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-01T18:00",
+          "endDate": "2026-12-01T19:00",
+          "label": "候选｜线上"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-10T18:00",
+          "endDate": "2026-12-10T19:00",
+          "label": "候选｜线上"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-15T18:00",
+          "endDate": "2026-12-15T19:00",
+          "label": "候选｜线上"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-24T18:00",
+          "endDate": "2026-12-24T19:00",
+          "label": "候选｜线上"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-gmo-media-28-designer-dec2026::2026-12-01T18:00",
+          "eventStart": "2026-12-01T18:00",
+          "eventEnd": "2026-12-01T19:00",
+          "reservationRequired": true,
+          "registrationMethod": "ReDesigner选具体场，等待公司通知",
+          "opensAt": null,
+          "deadline": "2026-12-01T10:00",
+          "deadlineLabel": "各场当日10:00 JST",
+          "firstComeFirstServed": null,
+          "availabilityState": "not_verified",
+          "availabilityLabel": "公司说明低于2人可能取消；未核实际余位。",
+          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilitySource": {
+            "label": "雇主本场公告",
+            "url": "https://student.redesigner.jp/recruitments/Jd9cff7b79cc0055dad93a06d6b508246"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "ReDesigner选具体场，等待公司通知"
+        },
+        {
+          "id": "briefing-gmo-media-28-designer-dec2026::2026-12-10T18:00",
+          "eventStart": "2026-12-10T18:00",
+          "eventEnd": "2026-12-10T19:00",
+          "reservationRequired": true,
+          "registrationMethod": "ReDesigner选具体场，等待公司通知",
+          "opensAt": null,
+          "deadline": "2026-12-10T10:00",
+          "deadlineLabel": "各场当日10:00 JST",
+          "firstComeFirstServed": null,
+          "availabilityState": "not_verified",
+          "availabilityLabel": "公司说明低于2人可能取消；未核实际余位。",
+          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilitySource": {
+            "label": "雇主本场公告",
+            "url": "https://student.redesigner.jp/recruitments/Jd9cff7b79cc0055dad93a06d6b508246"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "ReDesigner选具体场，等待公司通知"
+        },
+        {
+          "id": "briefing-gmo-media-28-designer-dec2026::2026-12-15T18:00",
+          "eventStart": "2026-12-15T18:00",
+          "eventEnd": "2026-12-15T19:00",
+          "reservationRequired": true,
+          "registrationMethod": "ReDesigner选具体场，等待公司通知",
+          "opensAt": null,
+          "deadline": "2026-12-15T10:00",
+          "deadlineLabel": "各场当日10:00 JST",
+          "firstComeFirstServed": null,
+          "availabilityState": "not_verified",
+          "availabilityLabel": "公司说明低于2人可能取消；未核实际余位。",
+          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilitySource": {
+            "label": "雇主本场公告",
+            "url": "https://student.redesigner.jp/recruitments/Jd9cff7b79cc0055dad93a06d6b508246"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "ReDesigner选具体场，等待公司通知"
+        },
+        {
+          "id": "briefing-gmo-media-28-designer-dec2026::2026-12-24T18:00",
+          "eventStart": "2026-12-24T18:00",
+          "eventEnd": "2026-12-24T19:00",
+          "reservationRequired": true,
+          "registrationMethod": "ReDesigner选具体场，等待公司通知",
+          "opensAt": null,
+          "deadline": "2026-12-24T10:00",
+          "deadlineLabel": "各场当日10:00 JST",
+          "firstComeFirstServed": null,
+          "availabilityState": "not_verified",
+          "availabilityLabel": "公司说明低于2人可能取消；未核实际余位。",
+          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilitySource": {
+            "label": "雇主本场公告",
+            "url": "https://student.redesigner.jp/recruitments/Jd9cff7b79cc0055dad93a06d6b508246"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "ReDesigner选具体场，等待公司通知"
+        }
+      ]
+    },
+    {
+      "id": "briefing-canon-design-internship-dec2026",
+      "company": "キヤノン",
+      "title": "春季设计インターン线上说明会",
+      "category": "briefing",
+      "subtype": "设计インターン说明会",
+      "intro": "佳能设计インターン说明，公开课程包括设备与 App 体验、平面传达、研究及可用性。",
+      "description": "12/4 与 12/7 各有 12:30–13:10 和 16:00–18:00 两部。官网要求先联系担当，未公开实际登记入口、截止或余位。",
+      "status": "候选／未预约",
+      "statusDetail": "公开公告。",
+      "nextAction": "从官方募集页的「オンライン会社説明会」查看联系办法，请担当告知参加细节。",
+      "sources": [
+        {
+          "label": "设计インターン当期官网",
+          "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
+        }
+      ],
+      "checkedAt": "2026-12-01T09:15:53+09:00",
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-04T12:30",
+          "endDate": "2026-12-04T13:10",
+          "label": "候选｜线上"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-04T16:00",
+          "endDate": "2026-12-04T18:00",
+          "label": "候选｜线上"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-07T12:30",
+          "endDate": "2026-12-07T13:10",
+          "label": "候选｜线上"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-07T16:00",
+          "endDate": "2026-12-07T18:00",
+          "label": "候选｜线上"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-canon-design-internship-dec2026::2026-12-04T12:30",
+          "eventStart": "2026-12-04T12:30",
+          "eventEnd": "2026-12-04T13:10",
+          "reservationRequired": true,
+          "registrationMethod": "先按官方页面联系担当，由公司提供参加详情",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "公司未公布截止",
+          "firstComeFirstServed": null,
+          "availabilityState": "not_verified",
+          "availabilityLabel": "是否两部皆须参加、截止和实际可约均未公布。",
+          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilitySource": {
+            "label": "佳能官方说明会",
+            "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "先按官方页面联系担当，由公司提供参加详情"
+        },
+        {
+          "id": "briefing-canon-design-internship-dec2026::2026-12-04T16:00",
+          "eventStart": "2026-12-04T16:00",
+          "eventEnd": "2026-12-04T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "先按官方页面联系担当，由公司提供参加详情",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "公司未公布截止",
+          "firstComeFirstServed": null,
+          "availabilityState": "not_verified",
+          "availabilityLabel": "是否两部皆须参加、截止和实际可约均未公布。",
+          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilitySource": {
+            "label": "佳能官方说明会",
+            "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "先按官方页面联系担当，由公司提供参加详情"
+        },
+        {
+          "id": "briefing-canon-design-internship-dec2026::2026-12-07T12:30",
+          "eventStart": "2026-12-07T12:30",
+          "eventEnd": "2026-12-07T13:10",
+          "reservationRequired": true,
+          "registrationMethod": "先按官方页面联系担当，由公司提供参加详情",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "公司未公布截止",
+          "firstComeFirstServed": null,
+          "availabilityState": "not_verified",
+          "availabilityLabel": "是否两部皆须参加、截止和实际可约均未公布。",
+          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilitySource": {
+            "label": "佳能官方说明会",
+            "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "先按官方页面联系担当，由公司提供参加详情"
+        },
+        {
+          "id": "briefing-canon-design-internship-dec2026::2026-12-07T16:00",
+          "eventStart": "2026-12-07T16:00",
+          "eventEnd": "2026-12-07T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "先按官方页面联系担当，由公司提供参加详情",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "公司未公布截止",
+          "firstComeFirstServed": null,
+          "availabilityState": "not_verified",
+          "availabilityLabel": "是否两部皆须参加、截止和实际可约均未公布。",
+          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilitySource": {
+            "label": "佳能官方说明会",
+            "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "先按官方页面联系担当，由公司提供参加详情"
+        }
+      ]
+    },
+    {
+      "id": "selection-bebit-2028-ux-consultant-early",
+      "company": "株式会社ビービット",
+      "title": "28卒早期选考｜综合职（含UX顾问）",
+      "category": "selection",
+      "subtype": "用户研究与体验咨询",
+      "intro": "体验咨询与 SaaS（USERGRAM、OmniSegment）。UX顾问分析用户行为、访谈并提出服务改进。",
+      "description": "东京大手町，混合办公。可能分配到其他综合职路线。雇主信息列说明选考会、个面、案例实作和终面。",
+      "status": "候选／未申请",
+      "statusDetail": "官方28卒入口标为受理中。具体截止、是否必交作品集及本届日语条件须进一步核对。",
+      "nextAction": "从官方 ATS 进入28卒早期综合职。雇主公布月薪30万含加班与深夜津贴，包含时数未公布。",
+      "sources": [
+        {
+          "label": "官方28卒 ATS",
+          "url": "https://bebit-recruit.snar.jp/index.aspx"
+        },
+        {
+          "label": "雇主职位详情",
+          "url": "https://jp.indeed.com/m/viewjob?jk=5b46b8163b3fe942"
+        }
+      ],
+      "checkedAt": "2026-12-01T09:15:53+09:00",
+      "milestones": []
+    },
+    {
+      "id": "selection-tanseisha-2028-spatial-design",
+      "company": "株式会社丹青社",
+      "title": "28卒｜空间与展览设计师本选考",
+      "category": "selection",
+      "subtype": "空间体验与展示设计",
+      "intro": "博物馆、商业和公共空间等展览体验的企划、空间设计和监理。",
+      "description": "大学院可、专业不限。东京品川总部有培训，实际分配地点以公司为准。",
+      "status": "候选／未申请",
+      "statusDetail": "官方已公布将来受理窗口。目前可预登记，设计师正式窗口尚未打开。",
+      "nextAction": "2027/1/25 10:00正式开放后核对作品集、课题与适用岗位待遇，2/18 15:00截止。",
+      "sources": [
+        {
+          "label": "招聘官网及设计师本选考日期",
+          "url": "https://www.tanseisha.co.jp/recruit/potential/recruit/"
+        },
+        {
+          "label": "官方设计职责",
+          "url": "https://www.tanseisha.co.jp/recruit/potential/job/"
+        },
+        {
+          "label": "28卒 MyPage",
+          "url": "https://mypage.3030.i-webs.jp/tanseisha2027-2028/"
+        }
+      ],
+      "checkedAt": "2026-12-01T09:15:53+09:00",
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2027-01-25T10:00",
+          "label": "28卒设计师本选考开放"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-02-18T15:00",
+          "label": "设计师本选考报名截止"
         }
       ]
     }
