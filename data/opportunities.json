@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:06:43+09:00",
+  "updatedAt": "2026-12-02T15:04:39+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -7256,8 +7256,8 @@
       "statusDetail": "面向28卒学生含修士，线上需逐场预约，满额可早关。",
       "intro": "做电视节目美术、布景、灯光、CG和电视图形，也做展会及企业宣传。",
       "description": "Teams讲解电视图形、布景、CG等职业及案例，非实习或正式选考。",
-      "nextAction": "12/2、12/5上午或下午、12/11均有预约入口。按场提前3天，钟点和余位未公布。",
-      "checkedAt": "2026-11-28T10:01:34+09:00",
+      "nextAction": "12/5 11:00与14:00场同为12/2日期级截止。公司页面提示残席较少，逐场余位未确认，择一从Mynavi查看。",
+      "checkedAt": "2026-12-02",
       "sources": [
         {
           "label": "公司官方说明会",
@@ -7437,14 +7437,14 @@
           "deadline": "2026-12-02",
           "firstComeFirstServed": true,
           "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "公开仍有申请入口，实际席位未知。",
-          "availabilityCheckedAt": "2026-11-30T09:08:42+09:00",
+          "availabilityLabel": "12/2公司页面整体提示残席较少，单场余位未确认。",
+          "availabilityCheckedAt": "2026-12-02T15:04:39+09:00",
           "availabilitySource": {
-            "label": "Mynavi 雇主逐场登记状态",
+            "label": "公司Mynavi预约列表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=92606&optNo=7FPBhC"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "在Mynavi选择一场报名，按举办前3天截止，钟点未注明。"
+          "nextAction": "12/2仅公布日期，择一在Mynavi查看登记。"
         },
         {
           "id": "briefing-ntv-art-2028-online::2026-12-05T14:00",
@@ -7456,14 +7456,14 @@
           "deadline": "2026-12-02",
           "firstComeFirstServed": true,
           "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "公开仍有申请入口，实际席位未知。",
-          "availabilityCheckedAt": "2026-11-30T09:08:42+09:00",
+          "availabilityLabel": "12/2公司页面整体提示残席较少，单场余位未确认。",
+          "availabilityCheckedAt": "2026-12-02T15:04:39+09:00",
           "availabilitySource": {
-            "label": "Mynavi 雇主逐场登记状态",
+            "label": "公司Mynavi预约列表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=92606&optNo=7FPBhC"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "在Mynavi选择一场报名，按举办前3天截止，钟点未注明。"
+          "nextAction": "12/2仅公布日期，择一在Mynavi查看登记。"
         },
         {
           "id": "briefing-ntv-art-2028-online::2026-12-11T18:00",
@@ -8174,9 +8174,9 @@
       "statusDetail": "已核公开项目与报名入口，个人未申请。",
       "intro": "设计中心负责饮料产品与消费者接点，案例包括天然水、碧 Ao 与伊右卫门无标签包装。",
       "description": "两场 Zoom 都是18:00开始、约90分钟，内容相同，无回放。本选考的截点、首轮材料及同岗待遇待公司更新。",
-      "nextAction": "官方表单事前登记，邮件接收 Zoom 链接。两场内容相同，参加一场即可。",
+      "nextAction": "同内容线上说明会事前登记截止12/2 18:00。收到邮件后进Zoom；每场约90分钟，无回放。",
       "notes": "新卒设计薪资、固定加班、奖金、实际工时与在宅频率未确认。报名表含汉字姓名栏，是否接受替代写法未核。",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-02",
       "sources": [
         {
           "label": "设计中心28卒官方说明会",
@@ -8205,6 +8205,11 @@
           "type": "event",
           "date": "2026-12-02T18:00",
           "label": "Zoom 说明会（任选一场）"
+        },
+        {
+          "type": "deadline",
+          "date": "2026-12-02T18:00",
+          "label": "设计中心线上说明会事前登记截止"
         }
       ],
       "registrationSessions": [
@@ -8236,19 +8241,19 @@
           "reservationRequired": true,
           "registrationMethod": "官方表单事前登记，邮件接收 Zoom 链接。两场内容相同，参加一场即可。",
           "opensAt": null,
-          "deadline": null,
-          "deadlineLabel": "未公布",
+          "deadline": "2026-12-02T18:00",
+          "deadlineLabel": "官网说明会登记截止，非正式选考截止",
           "firstComeFirstServed": null,
-          "availabilityState": "public_reservation_link",
-          "availabilityLabel": "公开报名入口可见，个人申请及余位未核",
-          "availabilityCheckedAt": "2026-11-16T09:09:12+09:00",
+          "availabilityState": "public_registration_visible_seats_unknown",
+          "availabilityLabel": "公开事前登记表可见，实际余位未核",
+          "availabilityCheckedAt": "2026-12-02T15:04:39+09:00",
           "availabilitySource": {
-            "label": "官方指向的事前登记表",
-            "url": "https://www.career-cloud.asia/28/form/entryb/index/73d97d1da008b786cfa1488e025ca20f"
+            "label": "企业官网登记窗口",
+            "url": "https://suntory.design/recruit/2028/"
           },
           "bookingStage": "候选／未申请",
           "format": "线上",
-          "nextAction": "任选一场，预计90分钟，留意与同日博報堂设计说明会重叠。"
+          "nextAction": "18:00前登记，由邮件取得Zoom入口。活动约90分钟，无回放。"
         }
       ]
     },
