@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:04:39+09:00",
+  "updatedAt": "2026-12-02T22:02:32+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -5101,7 +5101,7 @@
       "company": "Sony",
       "title": "Creative Center 春季工作坊 · UI/UX／传播设计",
       "category": "internship",
-      "subtype": "设计工作坊（6个工作日）",
+      "subtype": "设计工作坊（具体出席日待确认）",
       "description": "东京品川线下进行UX场景构想、制作和发表。到2027年3月底，具备至少三年大学层级教育经历，含研究生。",
       "notes": "作品集PDF小于30MB，开头1–2页自我介绍，选3–5件作品。标明团队分工及生成AI使用处。公司按规定补助交通并安排住宿，报酬待核。",
       "sources": [
@@ -5112,6 +5112,10 @@
         {
           "label": "本期报名条款",
           "url": "https://www.sony.com/ja/SonyInfo/design/career/studentworkshop/terms.html"
+        },
+        {
+          "label": "Sony Design 官方工作坊日程公告",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529452095146545152/"
         }
       ],
       "milestones": [
@@ -5133,7 +5137,7 @@
         {
           "type": "event",
           "date": "2027-01-28",
-          "label": "东京品川 · 6个工作日，周末除外",
+          "label": "东京品川，1/28–2/4；公司公开帖写其中4个工作日，具体出席日待确认",
           "endDate": "2027-02-04"
         },
         {
@@ -11204,7 +11208,7 @@
       "checkedAt": "2026-11-28T15:11:03+09:00",
       "description": "IMPD Experience商业空间分支，围绕现有商业设施做更新策略设计，与该方向的专业员工交流。",
       "intro": "IMPD Experience商业空间分支，围绕现有商业设施做更新策略设计，与该方向的专业员工交流。",
-      "nextAction": "在Mynavi选择12/17商业设施更新主题东京场。",
+      "nextAction": "12/17商业设施设计场已满员。若企业追加名额，再查看当期场次页。",
       "notes": "按公开场次要求携带笔具，未列作品集或面试。名额超出时抽选，预计截止次日发通知，工资与交通补助未公开。12/10是另一个酒店项目管理主题。",
       "sources": [
         {
@@ -11225,7 +11229,7 @@
         {
           "type": "event",
           "date": "2026-12-17T13:00",
-          "label": "商业设施改造工作坊｜新宿三丁目（候选）",
+          "label": "商业设施改造工作坊｜新宿三丁目（满员）",
           "endDate": "2026-12-17T18:00"
         }
       ],
@@ -11241,15 +11245,15 @@
           "deadline": "2026-12-09",
           "deadlineLabel": "2026-12-09（钟点未公布）",
           "firstComeFirstServed": false,
-          "availabilityState": "public_reservation_link",
-          "availabilityLabel": "12/17商业设施主题行显示「申し込む」，余位未公布。",
-          "availabilityCheckedAt": "2026-11-28T15:11:03+09:00",
+          "availabilityState": "full",
+          "availabilityLabel": "企业在Mynavi将12/17商业设施设计场标为满员。",
+          "availabilityCheckedAt": "2026-12-02T22:02:32+09:00",
           "availabilitySource": {
             "label": "Mynavi IMPD Experience 东京场逐场报名",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=92236&optNo=sFir4C"
           },
           "bookingStage": "候选／未申请",
-          "nextAction": "在Mynavi选择12/17商业设施更新主题东京场。"
+          "nextAction": "12/17商业设施设计场已满员。若企业追加名额，再查看当期场次页。"
         }
       ]
     },
@@ -11941,6 +11945,92 @@
           "type": "deadline",
           "date": "2026-12-04",
           "label": "设计3天报名截止；钟点未公布"
+        }
+      ]
+    },
+    {
+      "id": "briefing-gmo-internet-creative-202612",
+      "company": "GMOインターネット株式会社",
+      "title": "28卒 クリエイティブ職｜线上说明会与创作者问答",
+      "category": "activity",
+      "subtype": "设计职线上说明会",
+      "status": "公开募集",
+      "statusDetail": "公开ATS有预约入口，须选一个场次。",
+      "intro": "设计师和招聘人员结合自有产品的设计与影像案例答疑。",
+      "description": "面向2028年3月底前的大学与大学院毕业生，线上讲座可关闭摄像头与麦克风，可匿名提问。会后可自行决定是否参加选考。",
+      "nextAction": "在官网MyPage选择一场，满额可能提前关闭。",
+      "sources": [
+        {
+          "label": "28卒クリエイティブ職线上说明会与预约",
+          "url": "https://gmoap-recruit.snar.jp/jobboard/detail.aspx?id=hMkJpfaYPKv0ehaq9MKnBg"
+        }
+      ],
+      "checkedAt": "2026-11-23",
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2026-12-08",
+          "label": "12/10场预约期限（按举办日前两日推算，钟点未公布）"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-10T17:00",
+          "endDate": "2026-12-10T18:00",
+          "label": "线上"
+        },
+        {
+          "type": "deadline",
+          "date": "2026-12-16",
+          "label": "12/18场预约期限（按举办日前两日推算，钟点未公布）"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-18T12:00",
+          "endDate": "2026-12-18T13:00",
+          "label": "线上"
+        }
+      ],
+      "attendanceMode": "online",
+      "registrationSessions": [
+        {
+          "id": "briefing-gmo-internet-creative-202612::2026-12-10",
+          "eventStart": "2026-12-10T17:00",
+          "eventEnd": "2026-12-10T18:00",
+          "format": "线上",
+          "reservationRequired": true,
+          "registrationMethod": "MyPage注册后在说明会预约栏选择一场",
+          "opensAt": null,
+          "deadline": "2026-12-08",
+          "deadlineLabel": "按活动前两日推算，截止钟点未公布；满额可能提前结束。",
+          "firstComeFirstServed": null,
+          "availabilityState": "unverified",
+          "availabilityLabel": "有公开报名入口，实际余位须在报名系统确认。",
+          "availabilitySource": {
+            "label": "28卒クリエイティブ職线上说明会与预约",
+            "url": "https://gmoap-recruit.snar.jp/jobboard/detail.aspx?id=hMkJpfaYPKv0ehaq9MKnBg"
+          },
+          "availabilityCheckedAt": "2026-11-23T14:01:48+09:00",
+          "nextAction": "在报名系统核对所选日期、形式及余位。"
+        },
+        {
+          "id": "briefing-gmo-internet-creative-202612::2026-12-18",
+          "eventStart": "2026-12-18T12:00",
+          "eventEnd": "2026-12-18T13:00",
+          "format": "线上",
+          "reservationRequired": true,
+          "registrationMethod": "MyPage注册后在说明会预约栏选择一场",
+          "opensAt": null,
+          "deadline": "2026-12-16",
+          "deadlineLabel": "按活动前两日推算，截止钟点未公布；满额可能提前结束。",
+          "firstComeFirstServed": null,
+          "availabilityState": "unverified",
+          "availabilityLabel": "有公开报名入口，实际余位须在报名系统确认。",
+          "availabilitySource": {
+            "label": "28卒クリエイティブ職线上说明会与预约",
+            "url": "https://gmoap-recruit.snar.jp/jobboard/detail.aspx?id=hMkJpfaYPKv0ehaq9MKnBg"
+          },
+          "availabilityCheckedAt": "2026-11-23T14:01:48+09:00",
+          "nextAction": "在报名系统核对所选日期、形式及余位。"
         }
       ]
     }
