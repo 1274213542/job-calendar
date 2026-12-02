@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:02:49+09:00",
+  "updatedAt": "2026-12-02T09:06:43+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -4105,34 +4105,61 @@
       "category": "selection",
       "subtype": "本选考",
       "description": "负责游戏内UI视觉，是Graphic职下的UI Artist方向。东京本社。",
-      "checkedAt": "2026-11-08",
+      "checkedAt": "2026-12-02",
       "sources": [
         {
           "label": "企业28卒专用招聘系统",
           "url": "https://fromsoftware-careers.snar.jp/jobboard/detail.aspx?id=r6feZU24V8w"
         },
         {
-          "label": "企业新卒招聘与职种说明",
+          "label": "企业新卒各职种详细流程",
           "url": "https://careers.fromsoftware.jp/jp/newgraduates.html"
         }
       ],
-      "milestones": [],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-13",
+          "label": "第1期材料截止（仅公布日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-03-10",
+          "label": "第2期材料截止（仅公布日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-05-10",
+          "label": "第3期材料截止（仅公布日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-07-10",
+          "label": "第4期材料截止（仅公布日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-09-10",
+          "label": "第5期材料截止（仅公布日期）"
+        }
+      ],
       "status": "公开招聘／活动信息",
-      "statusDetail": "11月4日核实企业或主办方的公开募集信息。",
-      "notes": "2027年4月至2028年3月毕业或修了的大学、大学院等学生可报，日本国内在读留学生可用该入口。官网概览仍混列旧届截止，本届时刻待核。",
+      "statusDetail": "企业12/1公布当届选考流程与五个截止日期。",
+      "notes": "2027年4月至2028年3月毕业或修了的大学、大学院等学生可报。书审落选可重投；进入面试后按FAQ不可再投同路线。材料按职种区分。",
       "intro": "本项目招聘FromSoftware游戏UI Artist，负责游戏内界面视觉设计。",
       "reapplication": {
         "status": "conditional",
         "summary": "作品筛选落选可再投；面试及以后落选不可再投。",
-        "scope": "官方新卒FAQ的Graphic职规则。并行多职须同次提交，不能错开投；各职种须交相应作品。本届具体材料与截止仍待核。",
-        "checkedAt": "2026-11-08",
+        "scope": "官方新卒FAQ；并行多职须同次提交且按各职种材料要求。",
+        "checkedAt": "2026-12-02",
         "sources": [
           {
             "label": "官方新卒FAQ",
             "url": "https://careers.fromsoftware.jp/jp/faq.html"
           }
         ]
-      }
+      },
+      "nextAction": "先准备带照片履历与作品集PDF（UI方向30MB以内），书审后以MyPage为准完成适性及面试。首轮1/13，钟点未公布。"
     },
     {
       "id": "selection-fromsoftware-graphic-web-2028",
@@ -4141,34 +4168,61 @@
       "category": "selection",
       "subtype": "本选考",
       "description": "游戏宣传包装、广告和网站等的设计制作。东京本社。",
-      "checkedAt": "2026-11-08",
+      "checkedAt": "2026-12-02",
       "sources": [
         {
           "label": "企业28卒专用招聘系统",
           "url": "https://fromsoftware-careers.snar.jp/jobboard/detail.aspx?id=r6feZU24V8w"
         },
         {
-          "label": "企业新卒招聘与职种说明",
+          "label": "企业新卒各职种详细流程",
           "url": "https://careers.fromsoftware.jp/jp/newgraduates.html"
         }
       ],
-      "milestones": [],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-13",
+          "label": "第1期材料截止（仅公布日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-03-10",
+          "label": "第2期材料截止（仅公布日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-05-10",
+          "label": "第3期材料截止（仅公布日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-07-10",
+          "label": "第4期材料截止（仅公布日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-09-10",
+          "label": "第5期材料截止（仅公布日期）"
+        }
+      ],
       "status": "公开招聘／活动信息",
-      "statusDetail": "11月4日核实企业或主办方的公开募集信息。",
-      "notes": "2027年4月至2028年3月毕业或修了的大学、大学院等学生可报，日本国内在读留学生可用该入口。官网概览仍混列旧届截止，本届时刻待核。",
+      "statusDetail": "企业12/1公布当届选考流程与五个截止日期。",
+      "notes": "2027年4月至2028年3月毕业或修了的大学、大学院等学生可报。书审落选可重投；进入面试后按FAQ不可再投同路线。材料按职种区分。",
       "intro": "本项目招聘FromSoftware平面与Web设计师，负责游戏宣传、包装、广告及网站。",
       "reapplication": {
         "status": "conditional",
         "summary": "作品筛选落选可再投；面试及以后落选不可再投。",
-        "scope": "官方新卒FAQ的Graphic职规则。并行多职须同次提交，不能错开投；各职种须交相应作品。本届具体材料与截止仍待核。",
-        "checkedAt": "2026-11-08",
+        "scope": "官方新卒FAQ；并行多职须同次提交且按各职种材料要求。",
+        "checkedAt": "2026-12-02",
         "sources": [
           {
             "label": "官方新卒FAQ",
             "url": "https://careers.fromsoftware.jp/jp/faq.html"
           }
         ]
-      }
+      },
+      "nextAction": "先准备带照片履历与作品集PDF（100MB以内，至少一件娱乐IP传播作品及6件以上平面作品），书审后以MyPage为准完成适性及面试。首轮1/13，钟点未公布。"
     },
     {
       "id": "selection-kurihaku-portfolio-dec2026",
@@ -7677,35 +7731,31 @@
     {
       "id": "selection-layup-design-2028",
       "company": "株式会社レイアップ",
-      "title": "28卒设计早期选考｜平面／Web",
+      "title": "28卒一般选考｜平面／Web",
       "category": "selection",
       "subtype": "本选考",
       "status": "候选／未申请",
-      "statusDetail": "公开招聘／活动已核，个人未申请。",
+      "statusDetail": "早期选考结束，一般选考12/14开放，钟点未公布。",
       "intro": "为玩具和角色商品做企划、包装、说明书、推广和数字内容。",
       "description": "平面方向为包装、印刷、广告与视觉设计。Web方向以网站制作和编码为主。两方向共享入口，可并报；最终配属综合决定。",
-      "nextAction": "先用SNAR登记。公司另发资料提交入口，上传带照片和志望理由的履历、自己PR及作品集。",
+      "nextAction": "12/14之后从官方一般选考入口申请。公司后续发资料提交入口，准备带照片的履历、自己PR及作品集。4/30 23:59截止。",
       "notes": "修士税前月薪257,200日元，奖金每年两次按业绩；部分员工可在宅，新人适用和实际工时未核实。",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-02",
       "sources": [
         {
-          "label": "28卒募集要项",
+          "label": "官方28卒募集与一般选考开放日",
           "url": "https://www.layup.co.jp/careers/graduate/index.php"
         },
         {
-          "label": "平面岗",
+          "label": "平面设计岗",
           "url": "https://www.layup.co.jp/careers/graduate/g-gd.php"
         },
         {
-          "label": "Web岗",
+          "label": "Web岗与一般选考截止",
           "url": "https://www.layup.co.jp/careers/graduate/g-wd.php"
         },
         {
-          "label": "官方入口实读",
-          "url": "https://layup-recruit.snar.jp/entry.aspx?entryid=9a080892-c148-48ef-bf2c-8255bfbc2e10"
-        },
-        {
-          "label": "FAQ",
+          "label": "官方FAQ",
           "url": "https://www.layup.co.jp/careers/graduate/g-faq.php"
         }
       ],
@@ -7713,7 +7763,17 @@
         {
           "type": "deadline",
           "date": "2026-11-30T23:59",
-          "label": "早期选考截止"
+          "label": "已过｜早期选考截止"
+        },
+        {
+          "type": "open",
+          "date": "2026-12-14",
+          "label": "一般选考开放；钟点未公布"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-04-30T23:59",
+          "label": "一般选考截止"
         }
       ]
     },
@@ -9064,17 +9124,21 @@
       "category": "internship",
       "subtype": "短期实习／工作坊",
       "status": "候选／未申请",
-      "statusDetail": "官网11/17宣布当期受理开始；修士可申请。具体ReDesigner募集页尚未定位，未申请。",
+      "statusDetail": "官网宣布当期受理。修士可申请。",
       "intro": "东芝DX・设计与沟通部门，以人间中心设计处理人、企业与社会的课题。",
       "description": "2027/2/15–19，每日09:00–17:15，川崎站步行1分钟Creative Circuit线下5天。UI/UX、服务、沟通、产品设计等专家指导调研、概念、可视化与发表；约10名。学部3年以上，明确含修士与博士。",
-      "nextAction": "先核官网指向的当期ReDesigner具体申请页，再准备约10页、10MB以内作品集，开头加自我PR，文件名「学校名_氏名.PDF」。1/4截止仅日期已公布；线下出勤另由本人决定，未申请。",
-      "checkedAt": "2026-11-20",
+      "nextAction": "通过官网指向的当期表单申请。设计方向填两道ES及ReDesigner for Student公开作品集页；约10页／10MB是非设计申请者的替代报告。1/4截止，钟点未公布。",
+      "checkedAt": "2026-12-02",
       "attendanceMode": "onsite",
       "location": "神奈川县川崎市幸区堀川町／Creative Circuit",
       "sources": [
         {
-          "label": "企业官方当期设计冬期实习",
+          "label": "官方当期项目",
           "url": "https://www.global.toshiba/jp/design/corporate/career/internship.html"
+        },
+        {
+          "label": "官网指向的公开报名表",
+          "url": "https://584130e0.form.kintoneapp.com/public/2273cdbf43ae0e052d529bf5fcd4b1eea88f2868a9e96463f2948737905c9fcc"
         }
       ],
       "notes": "交通、旅费、餐费按公司规定补助；伤害保险由公司加入；远方免费住宿（拟员工宿舍）。日薪未公布。1月上旬书类、中旬面谈、下旬结果。正职设计薪资、在宅制度、实际加班与独立员工评价本轮未核。成果归公司。",
@@ -9102,20 +9166,20 @@
           "eventStart": "2027-02-15T09:00",
           "eventEnd": "2027-02-19T17:15",
           "reservationRequired": true,
-          "registrationMethod": "ReDesigner账号＋基本信息／作品注册；按书类与面谈筛选",
+          "registrationMethod": "官方表单：设计方向填公开ReDesigner学生作品集页与两道ES，书审与面谈筛选。",
           "opensAt": "2026-11-17",
           "deadline": "2027-01-04",
           "deadlineLabel": "仅公布日期，钟点未知",
           "firstComeFirstServed": false,
-          "availabilityState": "official_acceptance_announced_specific_form_unverified",
-          "availabilityLabel": "官方已宣布当期受理；具体ReDesigner募集／表单未核",
+          "availabilityState": "official_acceptance_announced",
+          "availabilityLabel": "官方公告及公开报名入口",
           "availabilityCheckedAt": "2026-11-20T03:18:33+09:00",
           "availabilitySource": {
             "label": "官方当期募集正文",
             "url": "https://www.global.toshiba/jp/design/corporate/career/internship.html"
           },
           "bookingStage": "候选／未申请",
-          "nextAction": "核当期申请页与首轮作品文件；线下日程由本人决定。"
+          "nextAction": "核两道ES与公开作品集链接，线下日程由本人决定。"
         }
       ]
     },
@@ -11766,6 +11830,112 @@
           "date": "2027-02-24T16:00",
           "label": "线上候选场",
           "endDate": "2027-02-24T17:00"
+        }
+      ]
+    },
+    {
+      "id": "selection-dwango-designer-28",
+      "company": "株式会社ドワンゴ",
+      "title": "28卒｜设计师・产品UIUX／Web",
+      "category": "selection",
+      "subtype": "本选考",
+      "status": "候选／未申请",
+      "statusDetail": "公司28卒设计正式募集已开。",
+      "intro": "设计ニコニコ、电子书、教育等产品体验、推广网页与视觉。",
+      "description": "东京东银座。2028年3月底毕业或修了者可报。初任给28万日元，获准在宅时另有月2万补助。",
+      "nextAction": "12/10 23:59前通过当届MyPage交ES与作品集，书审后适性检查及约三轮个人面试。",
+      "sources": [
+        {
+          "label": "官网28卒开放与截止",
+          "url": "https://dwango.snar.jp/"
+        },
+        {
+          "label": "官网28卒设计岗位",
+          "url": "https://dwango.snar.jp/index.aspx?id=rUW28aa31J4"
+        },
+        {
+          "label": "企业发布当届岗位与待遇",
+          "url": "https://www.onecareer.jp/companies/695/recruitment_courses/2940"
+        }
+      ],
+      "checkedAt": "2026-12-02",
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2026-12-01",
+          "label": "28卒正式开放"
+        },
+        {
+          "type": "deadline",
+          "date": "2026-12-10T23:59",
+          "label": "ES与作品集材料截止"
+        }
+      ]
+    },
+    {
+      "id": "internship-gk-kyoto-student-seminar-2027",
+      "company": "GK京都",
+      "title": "スチューデントセミナー2027｜跨学科设计4天",
+      "category": "internship",
+      "subtype": "短期实习／工作坊",
+      "status": "候选／未申请",
+      "statusDetail": "官网已列当前项目，既有线上说明会为独立活动。",
+      "intro": "修士一年级可报的设计实作，含UIUX、产品、传播与空间。",
+      "description": "京都市上京区相国寺东门前町657，四天线下，每日10:00–18:00。无薪、交通实报，符合条件可安排住宿。",
+      "nextAction": "1/5 18:00前交ES与A3作品摘要（至少5件，含构思草图）。预计1/14左右书审通知，获选后1/25 18:00前确认。",
+      "sources": [
+        {
+          "label": "GK京都当期项目",
+          "url": "https://www.gk-kyoto.com/topics/5061"
+        },
+        {
+          "label": "企业要项PDF",
+          "url": "https://www.gk-kyoto.com/wp-content/uploads/2026/11/b820fa8ee35cd9814ba13ca40b260017.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-02",
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2026-11-17",
+          "label": "官方受理开始（日期）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-05T18:00",
+          "label": "ES与作品摘要截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-16T10:00",
+          "label": "候选｜京都线下4日",
+          "endDate": "2027-02-19T18:00"
+        }
+      ]
+    },
+    {
+      "id": "internship-elecom-product-design-3day-2027",
+      "company": "エレコム株式会社",
+      "title": "28卒｜产品设计3DAYS",
+      "category": "internship",
+      "subtype": "短期实习／工作坊",
+      "status": "候选／未申请",
+      "statusDetail": "雇主平台12/1更新后的大阪设计课，具体场次待确认。",
+      "intro": "消费电子周边的商品企划、工业产品与包装设计实作。",
+      "description": "2027年1月下旬预定，大阪线下。产品设计相关学科，含大学院。无薪，往返交通全额；远方住宿按规定。",
+      "nextAction": "12/4截止（时刻未公布）。Mynavi Entry后按MyPage要求提交履历和作品集待审，具体日期、结果通知与面试未公布。",
+      "sources": [
+        {
+          "label": "雇主发布28届活动详情",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=72695&optNo=zLDYl"
+        }
+      ],
+      "checkedAt": "2026-12-02",
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2026-12-04",
+          "label": "设计3天报名截止；钟点未公布"
         }
       ]
     }
