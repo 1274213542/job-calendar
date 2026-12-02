@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "companies": [
     {
       "name": "Goodpatch",
@@ -5549,18 +5549,22 @@
           "role": "28卒平面／Web设计",
           "scope": "综合职设计意向，大学院卒",
           "monthly": "257,200日元/月",
-          "annual": null,
+          "annual": "3,086,400日元（修士月薪×12；未含奖金）",
           "bonus": "年2次，按业绩",
-          "overtime": "裁量労働制视同9小时，标准7.5小时；实际工时未知。",
+          "overtime": "裁量労働制视同9小时，标准7.5小时。2025年度公司平均所定外9.1小时/月，设计岗位分项未公布。",
           "benefits": "部分员工在宅，新人频率未知。",
           "intern": null,
           "sources": [
             {
-              "label": "28卒要项",
-              "url": "https://www.layup.co.jp/careers/graduate/index.php"
+              "label": "28卒官方要项",
+              "url": "https://layup.co.jp/careers/graduate/"
+            },
+            {
+              "label": "企业披露的2025度工作数据",
+              "url": "https://job.mynavi.jp/28/pc/search/corp218356/outline.html"
             }
           ],
-          "checkedAt": "2026-11-15",
+          "checkedAt": "2026-12-02",
           "sortValues": {
             "monthlyJPY": 257200,
             "annualJPY": null,
@@ -8070,9 +8074,46 @@
         "status": "not_verified",
         "summary": "未核到可对应当期目标UI岗位的职工评价。"
       }
+    },
+    {
+      "name": "株式会社ドワンゴ",
+      "aliases": [
+        "ドワンゴ",
+        "Dwango"
+      ],
+      "roles": [
+        {
+          "role": "28卒デザイナー",
+          "scope": "企业发布28卒同职种；接受大学院毕业者。",
+          "monthly": "基本给280,000日元；核准在宅另月20,000日元",
+          "annual": "3,360,000日元（基本给×12；奖金另计）",
+          "bonus": "年2次，按公司规则",
+          "overtime": "无固定加班。2024年公司平均实际11.3小时/月，设计部门未知。",
+          "benefits": "在宅须公司核准；出社频率未公布。东京东银座。",
+          "intern": null,
+          "sources": [
+            {
+              "label": "企业发布当届岗位与待遇",
+              "url": "https://www.onecareer.jp/companies/695/recruitment_courses/2940"
+            },
+            {
+              "label": "企业刊载全公司工作数据",
+              "url": "https://www.onecareer.jp/companies/695"
+            }
+          ],
+          "checkedAt": "2026-12-02",
+          "sortValues": {
+            "monthlyJPY": 280000,
+            "annualJPY": 3360000,
+            "monthlyLabel": "基本给",
+            "annualLabel": "基本给×12，奖金另计",
+            "reference": false
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-01T15:02:49+09:00",
+  "updatedAt": "2026-12-02T09:06:43+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -10924,6 +10965,10 @@
     "レンゴー株式会社": {
       "tier": "pending",
       "reason": "在宅、团队工时及员工评价尚待核实。"
+    },
+    "株式会社ドワンゴ": {
+      "tier": "priority",
+      "reason": "28卒设计岗，产品UIUX及Web、在宅经批准，月基本给28万；2024全社实际加班11.3小时/月。"
     }
   }
 }
