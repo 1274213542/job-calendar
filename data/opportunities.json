@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:13:03+09:00",
+  "updatedAt": "2026-12-03T09:16:49+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -5424,7 +5424,7 @@
       "intro": "Ingage开发企业客服管理SaaS「Re:lation」。本场介绍UI/UX等岗位；新卒初始工作地点为大阪梅田。",
       "description": "Google Meet线上，任选一场17:00–18:00。UI/UX工作包括用户研究、操作体验、线框及界面改善。新卒原则大阪配属，将来东京调动需另行协商。",
       "nextAction": "先决定是否考虑大阪工作，再选一场并确认登记内容。说明会表填写基本信息、学歴和希望日期；未列履历书或作品集必交。",
-      "checkedAt": "2026-11-08",
+      "checkedAt": "2026-12-03T09:16:49+09:00",
       "attendanceMode": "online",
       "workCompatibility": "online_briefing",
       "sessionModel": {
@@ -5468,7 +5468,7 @@
           "type": "event",
           "date": "2026-12-03T17:00",
           "endDate": "2026-12-03T18:00",
-          "label": "线上说明会候选",
+          "label": "线上说明会｜本场已不在预约表内",
           "format": "线上 Google Meet"
         },
         {
@@ -5564,15 +5564,15 @@
           "deadline": null,
           "deadlineLabel": "未公布",
           "firstComeFirstServed": null,
-          "availabilityState": "form_available",
-          "availabilityLabel": "实际表单列出此场；余位未显示",
-          "availabilityCheckedAt": "2026-11-08T09:28:55+09:00",
+          "availabilityState": "not_selectable_in_live_form",
+          "availabilityLabel": "本场已从实际预约表的可选日期中移除，确切关闭时间未知。",
+          "availabilityCheckedAt": "2026-12-03T09:16:49+09:00",
           "availabilitySource": {
             "label": "官方参加登记表",
             "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
           },
           "bookingStage": "未预约",
-          "nextAction": "决定是否考虑大阪工作并选场，再确认报名内容。"
+          "nextAction": "本场已不可选；如希望参加，可查看12月10日、17日或24日。"
         },
         {
           "id": "briefing-ingage-uiux-2028::2026-12-10T17:00",
@@ -5585,8 +5585,8 @@
           "deadlineLabel": "未公布",
           "firstComeFirstServed": null,
           "availabilityState": "form_available",
-          "availabilityLabel": "实际表单列出此场；余位未显示",
-          "availabilityCheckedAt": "2026-11-08T09:28:55+09:00",
+          "availabilityLabel": "实际预约表可选，17:00至18:00；未公布余位。",
+          "availabilityCheckedAt": "2026-12-03T09:16:49+09:00",
           "availabilitySource": {
             "label": "官方参加登记表",
             "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
@@ -5605,8 +5605,8 @@
           "deadlineLabel": "未公布",
           "firstComeFirstServed": null,
           "availabilityState": "form_available",
-          "availabilityLabel": "实际表单列出此场；余位未显示",
-          "availabilityCheckedAt": "2026-11-08T09:28:55+09:00",
+          "availabilityLabel": "实际预约表可选，17:00至18:00；未公布余位。",
+          "availabilityCheckedAt": "2026-12-03T09:16:49+09:00",
           "availabilitySource": {
             "label": "官方参加登记表",
             "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
@@ -5625,8 +5625,8 @@
           "deadlineLabel": "未公布",
           "firstComeFirstServed": null,
           "availabilityState": "form_available",
-          "availabilityLabel": "实际表单列出此场；余位未显示",
-          "availabilityCheckedAt": "2026-11-08T09:28:55+09:00",
+          "availabilityLabel": "实际预约表可选，17:00至18:00；未公布余位。",
+          "availabilityCheckedAt": "2026-12-03T09:16:49+09:00",
           "availabilitySource": {
             "label": "官方参加登记表",
             "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
