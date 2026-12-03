@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "companies": [
     {
       "name": "Goodpatch",
@@ -8111,9 +8111,131 @@
           }
         }
       ]
+    },
+    {
+      "name": "ジェムドロップ株式会社",
+      "aliases": [
+        "ジェムドロップ",
+        "Gemdrops"
+      ],
+      "roles": [
+        {
+          "role": "28卒 Artist・游戏 UI（职种A）",
+          "scope": "新卒共通职种A；公司未区分修士与学部。",
+          "monthly": "270,000日元起（含40小时加班溢价）",
+          "annual": "324万日元起（月薪下限×12，含固定加班部分，不含奖金）",
+          "bonus": "按业绩和评价年2至3次；2024、2025、2026年均有实绩。",
+          "overtime": "月薪含40小时加班溢价，金额与岗位实际平均工时未公布。",
+          "benefits": "通勤月补助上限25,000日元。开发岗采用专业业务型裁量劳动制。新人在宅适用及频率未公布。",
+          "intern": "本条为正社员本选考。",
+          "sources": [
+            {
+              "label": "官方新卒募集、材料、待遇与流程",
+              "url": "https://www.gemdrops.co.jp/recruit.html"
+            },
+            {
+              "label": "公司概要",
+              "url": "https://www.gemdrops.co.jp/company.html"
+            }
+          ],
+          "availabilityLabel": "当期新卒职种A",
+          "sortValues": {
+            "monthlyJPY": 270000,
+            "annualJPY": 3240000,
+            "monthlyLabel": "新卒职种A下限",
+            "annualLabel": "含固定加班，月薪下限×12",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-03",
+        "status": "not_verified",
+        "summary": "尚无可独立核实的本届游戏 UI 组员工评价与实际工时样本。"
+      }
+    },
+    {
+      "name": "株式会社プレックス",
+      "aliases": [
+        "プレックス",
+        "PLEX"
+      ],
+      "roles": [
+        {
+          "role": "28卒活动所介绍的玩具企划／产品设计",
+          "scope": "当期活动未发布28卒招募薪资；公司官网35万/月仅适用于中途。",
+          "monthly": "28卒未公布",
+          "annual": "28卒未公布",
+          "bonus": "本届未核实。",
+          "overtime": "官网工作环境栏公布月均2.8小时，适用统计期间及团队数据未注明。",
+          "benefits": "公司公布最多每周在宅2天，新人和具体设计团队的适用情况未公布。",
+          "intern": "本项为企业点播说明会。",
+          "sources": [
+            {
+              "label": "官网招聘与工作环境",
+              "url": "https://www.plex-web.com/recruit/index.html"
+            },
+            {
+              "label": "企业发布的28卒活动要项",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=92391&func=corpinfo&optNo=muSD7"
+            }
+          ]
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-03",
+        "status": "not_verified",
+        "summary": "尚无可核实的新人设计岗位员工评价。"
+      }
+    },
+    {
+      "name": "株式会社CySphere",
+      "aliases": [
+        "CySphere",
+        "サイスフィア"
+      ],
+      "roles": [
+        {
+          "role": "28卒2D UI／UI动画设计",
+          "scope": "2028年度新卒正社员，株式会社CySphere。",
+          "monthly": "285,000日元",
+          "annual": "3,420,000日元（公司公布年俸）",
+          "bonus": "公开招聘页未列额外奖金金额。",
+          "overtime": "含月45小时固定加班及20小时深夜溢价。公司FAQ所列实际加班20至30小时/月，UI组单独数据未公布。",
+          "benefits": "原则在家远程办公，工作需要时可能指定东京办公场所。原则3个月试用期，不变更劳动条件。",
+          "intern": "本项为正社员本选考。",
+          "sources": [
+            {
+              "label": "株式会社CySphere 28卒设计师募集与报名",
+              "url": "https://cygames.snar.jp/jobboard/detail.aspx?id=stzaz0oX0Lwvikkti9Fsqw"
+            },
+            {
+              "label": "公司新卒招聘",
+              "url": "https://cysphere.co.jp/recruit/fresh/"
+            },
+            {
+              "label": "公司 FAQ",
+              "url": "https://cysphere.co.jp/faq/"
+            }
+          ],
+          "availabilityLabel": "本届公司正式年俸",
+          "sortValues": {
+            "monthlyJPY": 285000,
+            "annualJPY": 3420000,
+            "monthlyLabel": "28卒月额",
+            "annualLabel": "28卒官方年俸",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-03",
+        "status": "not_verified",
+        "summary": "官网有员工访谈，用工方发布；UI组独立评价未核。"
+      }
     }
   ],
-  "updatedAt": "2026-12-02T09:06:43+09:00",
+  "updatedAt": "2026-12-03T09:13:03+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -10969,6 +11091,18 @@
     "株式会社ドワンゴ": {
       "tier": "priority",
       "reason": "28卒设计岗，产品UIUX及Web、在宅经批准，月基本给28万；2024全社实际加班11.3小时/月。"
+    },
+    "ジェムドロップ株式会社": {
+      "tier": "pending",
+      "reason": "新卒27万日元起含40小时加班溢价；UI团队实际工时和新人在宅制度待核。"
+    },
+    "株式会社プレックス": {
+      "tier": "pending",
+      "reason": "工作环境可查，28卒设计薪资和新人在宅执行条件尚未公布。"
+    },
+    "株式会社CySphere": {
+      "tier": "priority",
+      "reason": "28卒可应聘游戏UI或UI动画，原则居家。年俸342万，固定加班45小时及深夜20小时已计入，需与其他候选比较。"
     }
   }
 }

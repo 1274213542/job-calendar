@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:02:32+09:00",
+  "updatedAt": "2026-12-03T09:13:03+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -12031,6 +12031,227 @@
           },
           "availabilityCheckedAt": "2026-11-23T14:01:48+09:00",
           "nextAction": "在报名系统核对所选日期、形式及余位。"
+        }
+      ]
+    },
+    {
+      "id": "selection-gemdrops-2028-artist-ui-zero",
+      "company": "ジェムドロップ株式会社",
+      "title": "28卒零次募集｜アーティスト・游戏 UI",
+      "category": "selection",
+      "subtype": "游戏 UI 设计本选考",
+      "status": "公开募集",
+      "statusDetail": "28卒零次募集受理中。官方报名资料的 Artist 志愿栏可单选 UI。",
+      "intro": "游戏开发和发行合作项目中的界面视觉及开发数据制作，与程序员合作。公司所在地为东京调布市。",
+      "description": "新卒月薪27万日元起，含40小时加班溢价；每年按业绩与个人评价发奖金2至3次。新人在宅频率和岗位实际月均加班未公布。",
+      "nextAction": "准备作品、官方所列基本资料和 Artist/UI 志愿。首轮无需履历书，可邮件提交云端资料链接（书面资料用 PDF）或邮寄。书审后为一面＋实技、二面（有时加实技），个别有三至四面。各次审查约10至15个营业日，原则上邮件通知。",
+      "sources": [
+        {
+          "label": "官方新卒募集、材料、待遇与流程",
+          "url": "https://www.gemdrops.co.jp/recruit.html"
+        },
+        {
+          "label": "官方志愿表（Artist 可勾选 UI）",
+          "url": "https://www.gemdrops.co.jp/files/gemdrops_recruit_info.pdf"
+        },
+        {
+          "label": "公司概要",
+          "url": "https://www.gemdrops.co.jp/company.html"
+        }
+      ],
+      "checkedAt": "2026-12-03T09:11:46+09:00",
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-07",
+          "label": "零次募集截止（邮寄以当日邮戳为准，电子申请截止钟点未公布）"
+        }
+      ]
+    },
+    {
+      "id": "briefing-bandainamcostudios-28-artist-20261215",
+      "company": "株式会社バンダイナムコスタジオ",
+      "title": "28卒职种说明会｜视觉艺术家、动画师与声音创作者",
+      "category": "activity",
+      "subtype": "线上职种说明会",
+      "status": "公开活动",
+      "statusDetail": "公司公布12月15日线上活动，并开放公开预约入口。",
+      "intro": "各部门创作者介绍工作内容。视觉艺术家包含游戏 UI 设计方向；公司允许中途进出，预定日后发布部分录像。",
+      "description": "线上 Zoom Webinar，日本时间17:00开始。公司未公布结束时刻或预约截止。",
+      "nextAction": "有意参加可在 Zoom 事先登记。游戏 UI 本选考首轮材料12月13日23:59截止，早于说明会；后续材料轮次见本选考条目。",
+      "sources": [
+        {
+          "label": "公司职种说明会公告",
+          "url": "https://www.bandainamcostudios.com/recruit/graduate/academy/20148"
+        },
+        {
+          "label": "主办方公开预约表",
+          "url": "https://bandainamcostudios.zoom.us/webinar/register/4017961142128/WN_ZhSvftGGTzK0ONhEAybdzQ"
+        },
+        {
+          "label": "28卒职种与选考",
+          "url": "https://www.bandainamcostudios.com/recruit/graduate/entry"
+        }
+      ],
+      "checkedAt": "2026-12-03T09:11:46+09:00",
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-15T17:00",
+          "label": "Zoom 线上｜视觉艺术家、动画师与声音创作者"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-bandainamcostudios-28-artist-20261215::2026-12-15T17:00",
+          "eventStart": "2026-12-15T17:00",
+          "eventEnd": null,
+          "reservationRequired": true,
+          "registrationMethod": "Zoom Webinar 事先登记。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": null,
+          "availabilityState": "public_reservation_link",
+          "availabilityLabel": "主办方登记页已核，余位、截止及结束时刻未公布。",
+          "availabilityCheckedAt": "2026-12-03T09:11:46+09:00",
+          "availabilitySource": {
+            "label": "主办方公开预约表",
+            "url": "https://bandainamcostudios.zoom.us/webinar/register/4017961142128/WN_ZhSvftGGTzK0ONhEAybdzQ"
+          },
+          "nextAction": "如需参加，通过企业公开 Zoom 登记页申请。"
+        }
+      ]
+    },
+    {
+      "id": "briefing-plex-2028-toy-design-ondemand-202612",
+      "company": "株式会社プレックス",
+      "title": "28卒｜玩具企划与设计工作介绍（点播）",
+      "category": "activity",
+      "subtype": "线上录播说明会",
+      "status": "公开活动",
+      "statusDetail": "先到先得，预约后发放观看入口。",
+      "intro": "万代南梦宫集团的玩具企划与设计公司介绍相关工作。视频可在公布的期间内自行选时、重复观看。",
+      "description": "观看期间为2026年12月1日至2027年1月31日，无固定出席时段。参加活动不需作品集或面试。",
+      "nextAction": "在 Mynavi 预约，取得链接后自行选时观看。",
+      "sources": [
+        {
+          "label": "企业发布的28卒活动要项",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=92391&func=corpinfo&optNo=muSD7"
+        },
+        {
+          "label": "Mynavi公开预约列表",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminarList/index?corpId=92391"
+        },
+        {
+          "label": "官网招聘与工作环境",
+          "url": "https://www.plex-web.com/recruit/index.html"
+        }
+      ],
+      "checkedAt": "2026-12-03T09:11:46+09:00",
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-31",
+          "label": "点播说明会预约截止及观看期结束，钟点未公布"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-plex-2028-toy-design-ondemand-202612::ondemand-20261201-20270131",
+          "eventStart": null,
+          "eventEnd": null,
+          "reservationRequired": true,
+          "registrationMethod": "通过 Mynavi 预约后按企业发出的观看链接点播。",
+          "opensAt": null,
+          "deadline": "2027-01-31",
+          "firstComeFirstServed": true,
+          "availabilityState": "public_reservation_link",
+          "availabilityLabel": "企业发布先到先得，公开列表可申请，未公布余额或截止钟点。",
+          "availabilityCheckedAt": "2026-12-03T09:11:46+09:00",
+          "availabilitySource": {
+            "label": "Mynavi公开预约列表",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminarList/index?corpId=92391"
+          },
+          "nextAction": "在 Mynavi 预约，取得链接后自行选时观看。"
+        }
+      ]
+    },
+    {
+      "id": "selection-cysphere-2028-2d-ui",
+      "company": "株式会社CySphere",
+      "title": "28卒｜2D 游戏 UI／UI 动画设计",
+      "category": "selection",
+      "subtype": "游戏 UI 本选考",
+      "status": "公开募集",
+      "statusDetail": "本届独立法人新卒正社员，应聘者可选择2D游戏UI或UI动画方向。",
+      "intro": "在游戏开发团队设计游戏界面或界面动画。要求有设计工具制作经验，目标为28年可入社、无社会人就职经历者。",
+      "description": "原则在家办公，视工作需要到东京涩谷等公司指定地点。年俸342万日元；每月28.5万含45小时固定加班及20小时深夜溢价。",
+      "nextAction": "从专属申请页 Entry，按 MyPage 指引交 ES 和作品集。每月25日15:00结算一轮，满额可能提早结束。",
+      "sources": [
+        {
+          "label": "株式会社CySphere 28卒设计师募集与报名",
+          "url": "https://cygames.snar.jp/jobboard/detail.aspx?id=stzaz0oX0Lwvikkti9Fsqw"
+        },
+        {
+          "label": "公司新卒招聘",
+          "url": "https://cysphere.co.jp/recruit/fresh/"
+        },
+        {
+          "label": "公司 FAQ",
+          "url": "https://cysphere.co.jp/faq/"
+        }
+      ],
+      "checkedAt": "2026-12-03T09:13:03+09:00",
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2026-12-01T15:00",
+          "label": "28卒新卒受理开始"
+        },
+        {
+          "type": "deadline",
+          "date": "2026-12-25T15:00",
+          "label": "本月ES与作品集截止；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-25T15:00",
+          "label": "本月ES与作品集截止；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-02-25T15:00",
+          "label": "本月ES与作品集截止；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-03-25T15:00",
+          "label": "本月ES与作品集截止；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-04-25T15:00",
+          "label": "本月ES与作品集截止；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-05-25T15:00",
+          "label": "本月ES与作品集截止；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-06-25T15:00",
+          "label": "本月ES与作品集截止；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-07-25T15:00",
+          "label": "本月ES与作品集截止；满额可能提前结束"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-08-25T15:00",
+          "label": "预定最终截止；满额可能提前结束"
         }
       ]
     }
