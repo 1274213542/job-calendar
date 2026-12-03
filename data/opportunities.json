@@ -11201,14 +11201,14 @@
       "title": "28卒｜商业设施改造策略设计 1Day",
       "category": "activity",
       "subtype": "商业空间设计工作坊",
-      "status": "候选／未申请",
-      "statusDetail": "Mynavi逐场页列有12/17商业设施分支报名入口，超额抽选。",
+      "status": "候选／申请入口已恢复",
+      "statusDetail": "12/3 15:02复核：12/17商业设施改造场从满员变为「申し込む」，点入后需My CareerID再认证；实际余位未公布。",
       "attendanceMode": "onsite",
       "location": "东京新宿三丁目站附近 H&I ビル",
-      "checkedAt": "2026-11-28T15:11:03+09:00",
+      "checkedAt": "2026-12-03T15:02:00+09:00",
       "description": "IMPD Experience商业空间分支，围绕现有商业设施做更新策略设计，与该方向的专业员工交流。",
       "intro": "IMPD Experience商业空间分支，围绕现有商业设施做更新策略设计，与该方向的专业员工交流。",
-      "nextAction": "12/17商业设施设计场已满员。若企业追加名额，再查看当期场次页。",
+      "nextAction": "如决定参加，12/9前从Mynavi选择12/17场，以My CareerID再认证后提交。预计12/10前后邮件通知抽选结果。",
       "notes": "按公开场次要求携带笔具，未列作品集或面试。名额超出时抽选，预计截止次日发通知，工资与交通补助未公开。12/10是另一个酒店项目管理主题。",
       "sources": [
         {
@@ -11224,12 +11224,12 @@
         {
           "type": "deadline",
           "date": "2026-12-09",
-          "label": "商业设施设计工作坊报名截止（钟点未公布）"
+          "label": "商业设施改造场申请截止（钟点未公布）"
         },
         {
           "type": "event",
           "date": "2026-12-17T13:00",
-          "label": "商业设施改造工作坊｜新宿三丁目（满员）",
+          "label": "商业设施改造工作坊｜新宿三丁目 H&I ビル（候选场次）",
           "endDate": "2026-12-17T18:00"
         }
       ],
@@ -11240,20 +11240,20 @@
           "eventEnd": "2026-12-17T18:00",
           "format": "onsite",
           "reservationRequired": true,
-          "registrationMethod": "Mynavi逐场登记，超额抽选",
+          "registrationMethod": "Mynavi逐场登记，需My CareerID再认证。超额抽选，预计12/10前后以邮件通知。",
           "opensAt": null,
           "deadline": "2026-12-09",
           "deadlineLabel": "2026-12-09（钟点未公布）",
           "firstComeFirstServed": false,
-          "availabilityState": "full",
-          "availabilityLabel": "企业在Mynavi将12/17商业设施设计场标为满员。",
-          "availabilityCheckedAt": "2026-12-02T22:02:32+09:00",
+          "availabilityState": "open_seats_unverified",
+          "availabilityLabel": "12/17场公开显示「申し込む」，进入后需My CareerID再认证，实际余位未公布。",
+          "availabilityCheckedAt": "2026-12-03T15:02:00+09:00",
           "availabilitySource": {
             "label": "Mynavi IMPD Experience 东京场逐场报名",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=92236&optNo=sFir4C"
           },
           "bookingStage": "候选／未申请",
-          "nextAction": "12/17商业设施设计场已满员。若企业追加名额，再查看当期场次页。"
+          "nextAction": "如决定参加，12/9前从Mynavi选择12/17场，以My CareerID再认证后提交。预计12/10前后邮件通知抽选结果。"
         }
       ]
     },
