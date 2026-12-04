@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:10:30+09:00",
+  "updatedAt": "2026-12-04T09:13:40+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -12570,6 +12570,86 @@
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112951&optNo=PwAvh"
           },
           "nextAction": "先Mynavi Entry，再在企业场次栏核预约；无书审、作品集或面试。逐场余位未确认。"
+        }
+      ]
+    },
+    {
+      "id": "workshop-dad-presentation-information-design-2028",
+      "company": "株式会社ダッド",
+      "title": "东冈崎｜演示资料视觉与信息设计改善",
+      "category": "internship",
+      "subtype": "线下半日工作体验／先到先得",
+      "status": "公开募集",
+      "statusDetail": "两场公开列出并设预约入口；实时余位未获确认。",
+      "intro": "在爱知县冈崎市康生通南2-54-2 CURIO東岡崎301，使用Windows上的PowerPoint改善演示资料的信息呈现，并向员工发表、听反馈。每场约2人，13:30–16:30。无薪、交通补助有上限、无住宿费。",
+      "description": "在爱知县冈崎市康生通南2-54-2 CURIO東岡崎301，使用Windows上的PowerPoint改善演示资料的信息呈现，并向员工发表、听反馈。每场约2人，13:30–16:30。无薪、交通补助有上限、无住宿费。",
+      "nextAction": "Mynavi Entry并另行逐场预约，先到先得。无选考、无面试；作品集仅为希望个别讲评者事前发送或当日携带。课程总期限1/24，第一场在此之前举办，第一场专属截止时刻未公布。",
+      "checkedAt": "2026-12-04T09:13:40+09:00",
+      "sources": [
+        {
+          "label": "雇主逐场预约",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=9Vtc3C&corpId=75841"
+        },
+        {
+          "label": "课程、选考及补助",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=75841&optNo=DkMih"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2027-01-13T13:30",
+          "endDate": "2027-01-13T16:30",
+          "label": "东冈崎线下半日设计实作"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-10T13:30",
+          "endDate": "2027-02-10T16:30",
+          "label": "东冈崎线下半日设计实作"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-24",
+          "label": "课程总截止，1/13第一场须提前预约"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "workshop-dad-presentation-information-design-2028::2027-01-13T13:30",
+          "eventStart": "2027-01-13T13:30",
+          "eventEnd": "2027-01-13T16:30",
+          "reservationRequired": true,
+          "registrationMethod": "Mynavi先着预约",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": true,
+          "availabilityState": "unknown",
+          "availabilityLabel": "确认主办方列出场次及预约入口，剩余席数未知。",
+          "availabilityCheckedAt": "2026-12-04T09:13:40+09:00",
+          "availabilitySource": {
+            "label": "雇主逐场预约",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=9Vtc3C&corpId=75841"
+          },
+          "nextAction": "Mynavi Entry并另行逐场预约，先到先得。无选考、无面试；作品集仅为希望个别讲评者事前发送或当日携带。课程总期限1/24，第一场在此之前举办，第一场专属截止时刻未公布。"
+        },
+        {
+          "id": "workshop-dad-presentation-information-design-2028::2027-02-10T13:30",
+          "eventStart": "2027-02-10T13:30",
+          "eventEnd": "2027-02-10T16:30",
+          "reservationRequired": true,
+          "registrationMethod": "Mynavi先着预约",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": true,
+          "availabilityState": "unknown",
+          "availabilityLabel": "确认主办方列出场次及预约入口，剩余席数未知。",
+          "availabilityCheckedAt": "2026-12-04T09:13:40+09:00",
+          "availabilitySource": {
+            "label": "雇主逐场预约",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=9Vtc3C&corpId=75841"
+          },
+          "nextAction": "Mynavi Entry并另行逐场预约，先到先得。无选考、无面试；作品集仅为希望个别讲评者事前发送或当日携带。课程总期限1/24，第一场在此之前举办，第一场专属截止时刻未公布。"
         }
       ]
     }
