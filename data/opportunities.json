@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:16:49+09:00",
+  "updatedAt": "2026-12-04T09:06:46+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -7149,8 +7149,8 @@
       "statusDetail": "接受28卒修士。公布项目总截止12/31，12月批次单独截止未核；需要筛选。",
       "intro": "开发初音未来歌声合成软件，并做音源、角色授权和创作者服务。实习可做Web或活动平面。",
       "description": "札幌线下，每天约6–8小时。按协商日期做Web服务设计或活动平面等，冬档窗口12/21–1/11或2月，实际天数及日期待协调。无薪；远方交通和住宿按公司规则支给。",
-      "nextAction": "先核连续出勤与札幌行程；Mynavi预登记后用My CareerBox交ES和作品集，后续适性检查及一次个人面试。",
-      "checkedAt": "2026-11-14",
+      "nextAction": "Mynavi Entry后，在My CareerBox提交ES和作品集。书审后有适性检查，预计2～3次个人面试。",
+      "checkedAt": "2026-12-04T09:06:46+09:00",
       "sources": [
         {
           "label": "公司刊登实务型设计实习",
@@ -12254,6 +12254,174 @@
           "label": "预定最终截止；满额可能提前结束"
         }
       ]
+    },
+    {
+      "id": "internship-hitachi-kokubunji-design-20270208",
+      "company": "株式会社日立製作所",
+      "title": "国分寺｜从人和社会出发的设计实作",
+      "category": "internship",
+      "subtype": "短期设计实作／3天",
+      "status": "公开募集",
+      "statusDetail": "12/25 23:59截止；作品集书审。",
+      "intro": "日立设计中心与Design Studio联合，围绕社会议题进行小组讨论和个人设计。东京都国分寺市东恋ヶ窪1-280「協創の森」，2/8–10每日08:50–17:20。各专攻和年级可报，须能用日语讨论。无薪，出勤日补助1,000日元，交通按规定；单程通勤90分钟以上可安排酒店。",
+      "description": "日立设计中心与Design Studio联合，围绕社会议题进行小组讨论和个人设计。东京都国分寺市东恋ヶ窪1-280「協創の森」，2/8–10每日08:50–17:20。各专攻和年级可报，须能用日语讨论。无薪，出勤日补助1,000日元，交通按规定；单程通勤90分钟以上可安排酒店。",
+      "nextAction": "在ReDesigner上报名并公开作品集，再完成日立MyPage登记。无需ES、适性测验或主题选择；未列面试。",
+      "sources": [
+        {
+          "label": "日立刊载的募集详情及报名",
+          "url": "https://student.redesigner.jp/recruitments/Jd18008b4388042efbd286b47728f3e55"
+        },
+        {
+          "label": "日立 MyPage 登记说明",
+          "url": "https://www.e2r.jp/ja/hitachi2028/career_edu/kiyaku.html"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2026-12-25T23:59",
+          "label": "报名、分享作品集及登记MyPage截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-08T08:50",
+          "label": "国分寺协创之森设计实作",
+          "endDate": "2027-02-08T17:20"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-09T08:50",
+          "label": "国分寺协创之森设计实作",
+          "endDate": "2027-02-09T17:20"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-10T08:50",
+          "label": "国分寺协创之森设计实作",
+          "endDate": "2027-02-10T17:20"
+        }
+      ],
+      "checkedAt": "2026-12-04T09:06:46+09:00"
+    },
+    {
+      "id": "internship-fenrir-matsue-team-webapp-designer-20270308",
+      "company": "フェンリル株式会社",
+      "title": "松江｜Web App 团队设计与开发",
+      "category": "internship",
+      "subtype": "短期UIUX实作／5天",
+      "status": "公开募集",
+      "statusDetail": "设计师2名，满额可能提早截止。",
+      "intro": "与工程师共同策划并制作Web App，设计师负责体验、界面和屏幕设计，最终发表。3/8–12每日10:00–18:00，3/10远程，其余四天在岛根松江支社到场。自备电脑；交通最高1万日元，出社日有午餐，工资非公开。",
+      "description": "与工程师共同策划并制作Web App，设计师负责体验、界面和屏幕设计，最终发表。3/8–12每日10:00–18:00，3/10远程，其余四天在岛根松江支社到场。自备电脑；交通最高1万日元，出社日有午餐，工资非公开。",
+      "nextAction": "HRMOS中选デザイナー，填写动机、学习目标和相关经验。作品URL可选；超额按报名表筛选，未列面试。说明会均可选听。",
+      "sources": [
+        {
+          "label": "雇主课程及选听说明会",
+          "url": "https://hrmos.co/pages/fenrir/jobs/fr__w27intern_team"
+        },
+        {
+          "label": "HRMOS 申请表",
+          "url": "https://hrmos.co/pages/fenrir/jobs/fr__w27intern_team/apply"
+        },
+        {
+          "label": "雇主刊载的详细截止时间",
+          "url": "https://student.redesigner.jp/recruitments/Ja0997a54b402e500a5c8293e264545b9"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-15T18:00",
+          "label": "报名截止，满额可提早结束"
+        },
+        {
+          "type": "result",
+          "date": "2027-01-22",
+          "label": "结果通知预定在1/22前后"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-08T10:00",
+          "label": "松江支社团队开发",
+          "endDate": "2027-03-08T18:00"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-09T10:00",
+          "label": "松江支社团队开发",
+          "endDate": "2027-03-09T18:00"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-10T10:00",
+          "label": "线上团队开发",
+          "endDate": "2027-03-10T18:00"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-11T10:00",
+          "label": "松江支社团队开发",
+          "endDate": "2027-03-11T18:00"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-12T10:00",
+          "label": "松江支社团队开发",
+          "endDate": "2027-03-12T18:00"
+        }
+      ],
+      "checkedAt": "2026-12-04T09:06:46+09:00"
+    },
+    {
+      "id": "selection-montblanc-pictures-graphic-interactive-ui-2028",
+      "company": "モンブラン・ピクチャーズ株式会社",
+      "title": "新卒平面设计师｜展览互动UI、动态图形",
+      "category": "selection",
+      "subtype": "新卒本选考／须参加实作",
+      "status": "公开募集",
+      "statusDetail": "面向2027年3月及以后毕业者。开放申请，未列截止。",
+      "intro": "与企划、导演一起设计平面和展览互动界面。工作地点福冈市中央区大宮1-5-28（药院站步行5分）。书审、一次面谈、实作、数次最终面谈。实作须2周至1个月、约每周3天10:00–19:00，无薪；原则现场，远方可商谈。新卒月给24万日元，另有交通费和决算奖金，正式工作时间10:00–20:00，实働8.5小时。",
+      "description": "与企划、导演一起设计平面和展览互动界面。工作地点福冈市中央区大宮1-5-28（药院站步行5分）。书审、一次面谈、实作、数次最终面谈。实作须2周至1个月、约每周3天10:00–19:00，无薪；原则现场，远方可商谈。新卒月给24万日元，另有交通费和决算奖金，正式工作时间10:00–20:00，实働8.5小时。",
+      "nextAction": "在官网新卒表单提交履历和作品集；无作品集可交自我展示资料。志望动机500字以内。",
+      "sources": [
+        {
+          "label": "官方新卒课程、选考和表单",
+          "url": "https://mtblanc.jp/recruit/newgrad/"
+        }
+      ],
+      "milestones": [],
+      "checkedAt": "2026-12-04T09:06:46+09:00"
+    },
+    {
+      "id": "workshop-nhk-art-design-direction-2028",
+      "company": "NHKアート",
+      "title": "28卒｜设计与艺术指导 1Day",
+      "category": "internship",
+      "subtype": "1Day工作体验",
+      "status": "公开募集",
+      "statusDetail": "12/14涩谷场的预约栏已满员。",
+      "intro": "NHK节目及活动的美术与视觉制作体验，内容含现场参观、小组案例和员工反馈。12/14 10:00–18:00在东京涩谷线下举行。",
+      "description": "NHK节目及活动的美术与视觉制作体验，内容含现场参观、小组案例和员工反馈。12/14 10:00–18:00在东京涩谷线下举行。",
+      "nextAction": "12/14涩谷场的预约栏显示满员。原Entry截止12/4 18:00；12/6 24:00问卷面向已Entry者。",
+      "sources": [
+        {
+          "label": "雇主逐场预约及余位",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=269594&optNo=FGuMUC"
+        },
+        {
+          "label": "雇主课程及期限",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=269594&optNo=Y3-hy"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-14T10:00",
+          "label": "东京涩谷，满员",
+          "endDate": "2026-12-14T18:00"
+        }
+      ],
+      "checkedAt": "2026-12-04T09:06:46+09:00"
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
