@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:06:46+09:00",
+  "updatedAt": "2026-12-04T09:10:30+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -12422,6 +12422,156 @@
         }
       ],
       "checkedAt": "2026-12-04T09:06:46+09:00"
+    },
+    {
+      "id": "internship-toyota-east-japan-product-cmf-susono-20270222",
+      "company": "トヨタ自動車東日本株式会社",
+      "title": "富士裾野｜汽车产品与CMF设计5天",
+      "category": "internship",
+      "subtype": "短期设计实作／作品书审",
+      "status": "公开募集",
+      "statusDetail": "设计相关专业、预定2028年3月毕业的大学院学生在对象内。",
+      "description": "2027/2/22–26在静冈县裾野市富士裾野技术中心，与设计师从概念、想法展开做到最终提案、发表。往返交通按规定，安排前泊、有食堂午餐补助。未公布工资。",
+      "intro": "2027/2/22–26在静冈县裾野市富士裾野技术中心，与设计师从概念、想法展开做到最终提案、发表。往返交通按规定，安排前泊、有食堂午餐补助。未公布工资。",
+      "nextAction": "MyPage选课程后，1/8 17:00前交ES、照片、作品集PDF（小于50MB）。作品使用生成AI时要注明。设计师与建模师课程不可兼报，未列面试。",
+      "checkedAt": "2026-12-04T09:10:30+09:00",
+      "sources": [
+        {
+          "label": "雇主发布的项目详情",
+          "url": "https://toyota-ej.snar.jp/jobboard/detail.aspx?id=Cnas7UfZDEpoghwT8Uq7aA"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-08T17:00",
+          "label": "ES、照片及作品集截止"
+        },
+        {
+          "type": "result",
+          "date": "2027-01-20",
+          "label": "最迟通过MyPage给出结果"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-22",
+          "label": "静冈裾野5天，钟点未公布",
+          "endDate": "2027-02-26"
+        }
+      ]
+    },
+    {
+      "id": "selection-toyota-east-japan-product-cmf-2028",
+      "company": "トヨタ自動車東日本株式会社",
+      "title": "28卒设计师｜汽车产品与CMF",
+      "category": "selection",
+      "subtype": "新卒本选考",
+      "status": "公开募集",
+      "statusDetail": "公司设有独立新卒设计师 Entry，公开页未注明正式材料截止或后续流程。",
+      "description": "正式工作为产品与色彩材料表面设计开发。国内或海外大学院2028年3月毕业可报，研修后可能配属宫城、岩手或静冈。2026年4月修士基本月薪29.2万日元，时间外另计，奖金每年两次。本届设计岗年收及实际加班未公布。",
+      "intro": "正式工作为产品与色彩材料表面设计开发。国内或海外大学院2028年3月毕业可报，研修后可能配属宫城、岩手或静冈。2026年4月修士基本月薪29.2万日元，时间外另计，奖金每年两次。本届设计岗年收及实际加班未公布。",
+      "nextAction": "经此设计师入口核正式申请要求；公开岗页尚未给出作品集规格、面试轮数。",
+      "checkedAt": "2026-12-04T09:10:30+09:00",
+      "sources": [
+        {
+          "label": "雇主发布的项目详情",
+          "url": "https://toyota-ej.snar.jp/jobboard/detail.aspx?id=fKKTXNrBVT8kzugxrSiJtg"
+        }
+      ],
+      "milestones": []
+    },
+    {
+      "id": "workshop-hamure-prono-ad-20261219",
+      "company": "ハミューレ株式会社",
+      "title": "プロノ｜原创商品广告制作（线上）",
+      "category": "internship",
+      "subtype": "一日工作体验／先到先得",
+      "status": "公开募集",
+      "statusDetail": "企业将12/19列为28卒最后一场；先到先得，选场余位需登录确认。",
+      "description": "2026/12/19 11:00–17:30 Zoom。围绕商品企划并制作广告、发表，招聘人员给予个人反馈。无薪，未要求作品集或面试。",
+      "intro": "2026/12/19 11:00–17:30 Zoom。围绕商品企划并制作广告、发表，招聘人员给予个人反馈。无薪，未要求作品集或面试。",
+      "nextAction": "通过公司官方LINE或专用MyPage预约。Career-tasu预Entry后企业称4个营业日内发专用网站邀请；本场未注明具体预约截止时刻。",
+      "checkedAt": "2026-12-04T09:10:30+09:00",
+      "sources": [
+        {
+          "label": "雇主发布的项目详情",
+          "url": "https://job.career-tasu.jp/corp/00048880/intern/detail/2073/"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-19T11:00",
+          "label": "线上原创广告制作",
+          "endDate": "2026-12-19T17:30"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "workshop-hamure-prono-ad-20261219::2026-12-19T11:00",
+          "eventStart": "2026-12-19T11:00",
+          "eventEnd": "2026-12-19T17:30",
+          "reservationRequired": true,
+          "registrationMethod": "公司LINE或专用MyPage选场；平台预Entry仅请求案内。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": true,
+          "availabilityState": "unknown",
+          "availabilityLabel": "公司公开列出本场，专用预约系统的剩余席数未核。",
+          "availabilityCheckedAt": "2026-12-04T09:10:30+09:00",
+          "availabilitySource": {
+            "label": "雇主发布的项目详情",
+            "url": "https://job.career-tasu.jp/corp/00048880/intern/detail/2073/"
+          },
+          "nextAction": "通过公司官方LINE或专用MyPage预约。Career-tasu预Entry后企业称4个营业日内发专用网站邀请；本场未注明具体预约截止时刻。"
+        }
+      ]
+    },
+    {
+      "id": "workshop-tokan-package-osaki-202701",
+      "company": "日本トーカンパッケージ株式会社",
+      "title": "大崎｜纸包装结构改善与客户提案",
+      "category": "internship",
+      "subtype": "一日工作体验／先到先得",
+      "status": "公开募集",
+      "statusDetail": "四年制大学及以上。项目期限1/15，钟点未公布；具体场次尚待核。",
+      "description": "2027年1月下旬至2月上旬择一天，东京都品川区东五反田2-18-1，大崎フォレストビルディング。围绕顾客需求、使用便利及环保条件做纸箱实物、小组提案并听反馈。无薪，无交通、住宿补助。",
+      "intro": "2027年1月下旬至2月上旬择一天，东京都品川区东五反田2-18-1，大崎フォレストビルディング。围绕顾客需求、使用便利及环保条件做纸箱实物、小组提案并听反馈。无薪，无交通、住宿补助。",
+      "nextAction": "先Mynavi Entry，再在企业场次栏核预约；无书审、作品集或面试。逐场余位未确认。",
+      "checkedAt": "2026-12-04T09:10:30+09:00",
+      "sources": [
+        {
+          "label": "雇主发布的项目详情",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112951&optNo=PwAvh"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-15",
+          "label": "项目申请截止；钟点未知"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "workshop-tokan-package-osaki-202701::undated",
+          "eventStart": null,
+          "eventEnd": null,
+          "reservationRequired": true,
+          "registrationMethod": "Mynavi Entry后从场次页面预约。",
+          "opensAt": null,
+          "deadline": "2027-01-15",
+          "firstComeFirstServed": true,
+          "availabilityState": "unknown",
+          "availabilityLabel": "企业课程接受Entry；公开场次列表未确认纸包装设计实作对应席位。",
+          "availabilityCheckedAt": "2026-12-04T09:10:30+09:00",
+          "availabilitySource": {
+            "label": "雇主发布的项目详情",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112951&optNo=PwAvh"
+          },
+          "nextAction": "先Mynavi Entry，再在企业场次栏核预约；无书审、作品集或面试。逐场余位未确认。"
+        }
+      ]
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
