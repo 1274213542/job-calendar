@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:06:16+09:00",
+  "updatedAt": "2026-12-04T15:08:48+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -5424,7 +5424,7 @@
       "intro": "Ingage开发企业客服管理SaaS「Re:lation」。本场介绍UI/UX等岗位；新卒初始工作地点为大阪梅田。",
       "description": "Google Meet线上，任选一场17:00–18:00。UI/UX工作包括用户研究、操作体验、线框及界面改善。新卒原则大阪配属，将来东京调动需另行协商。",
       "nextAction": "先决定是否考虑大阪工作，再选一场并确认登记内容。说明会表填写基本信息、学歴和希望日期；未列履历书或作品集必交。",
-      "checkedAt": "2026-12-03T09:16:49+09:00",
+      "checkedAt": "2026-12-04T15:07:42+09:00",
       "attendanceMode": "online",
       "workCompatibility": "online_briefing",
       "sessionModel": {
@@ -5490,6 +5490,83 @@
           "date": "2026-12-24T17:00",
           "endDate": "2026-12-24T18:00",
           "label": "线上说明会候选",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-07T17:00",
+          "endDate": "2027-01-07T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-14T17:00",
+          "endDate": "2027-01-14T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-21T17:00",
+          "endDate": "2027-01-21T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-28T17:00",
+          "endDate": "2027-01-28T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-04T17:00",
+          "endDate": "2027-02-04T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-18T17:00",
+          "endDate": "2027-02-18T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-25T17:00",
+          "endDate": "2027-02-25T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-04T17:00",
+          "endDate": "2027-03-04T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-11T17:00",
+          "endDate": "2027-03-11T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-18T17:00",
+          "endDate": "2027-03-18T18:00",
+          "label": "线上说明会可选场次",
+          "format": "线上 Google Meet"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-25T17:00",
+          "endDate": "2027-03-25T18:00",
+          "label": "线上说明会可选场次",
           "format": "线上 Google Meet"
         }
       ],
@@ -5633,6 +5710,215 @@
           },
           "bookingStage": "未预约",
           "nextAction": "决定是否考虑大阪工作并选场，再确认报名内容。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-01-07T17:00",
+          "eventStart": "2027-01-07T17:00",
+          "eventEnd": "2027-01-07T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-01-14T17:00",
+          "eventStart": "2027-01-14T17:00",
+          "eventEnd": "2027-01-14T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-01-21T17:00",
+          "eventStart": "2027-01-21T17:00",
+          "eventEnd": "2027-01-21T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-01-28T17:00",
+          "eventStart": "2027-01-28T17:00",
+          "eventEnd": "2027-01-28T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-02-04T17:00",
+          "eventStart": "2027-02-04T17:00",
+          "eventEnd": "2027-02-04T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-02-18T17:00",
+          "eventStart": "2027-02-18T17:00",
+          "eventEnd": "2027-02-18T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-02-25T17:00",
+          "eventStart": "2027-02-25T17:00",
+          "eventEnd": "2027-02-25T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-03-04T17:00",
+          "eventStart": "2027-03-04T17:00",
+          "eventEnd": "2027-03-04T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-03-11T17:00",
+          "eventStart": "2027-03-11T17:00",
+          "eventEnd": "2027-03-11T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-03-18T17:00",
+          "eventStart": "2027-03-18T17:00",
+          "eventEnd": "2027-03-18T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
+        },
+        {
+          "id": "briefing-ingage-uiux-2028::2027-03-25T17:00",
+          "eventStart": "2027-03-25T17:00",
+          "eventEnd": "2027-03-25T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在HRMOS登记表的必选「会社説明日程」中选一场。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "form_available",
+          "availabilityLabel": "实际表单可选，实时余位未知。",
+          "availabilityCheckedAt": "2026-12-04T15:07:42+09:00",
+          "availabilitySource": {
+            "label": "雇主实际登记表",
+            "url": "https://hrmos.co/pages/ingage/jobs/0000071/apply"
+          },
+          "nextAction": "选择希望参加的一场后，在实际登记表核实可用状态及手续。"
         }
       ]
     },
