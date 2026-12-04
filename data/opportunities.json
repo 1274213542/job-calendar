@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:13:40+09:00",
+  "updatedAt": "2026-12-04T09:17:05+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -11456,41 +11456,41 @@
       "category": "briefing",
       "subtype": "设计インターン说明会",
       "intro": "佳能设计インターン说明，公开课程包括设备与 App 体验、平面传达、研究及可用性。",
-      "description": "12/4 与 12/7 各有 12:30–13:10 和 16:00–18:00 两部。官网要求先联系担当，未公开实际登记入口、截止或余位。",
-      "status": "候选／未预约",
-      "statusDetail": "公开公告。",
-      "nextAction": "从官方募集页的「オンライン会社説明会」查看联系办法，请担当告知参加细节。",
+      "description": "12/4与12/7的安排和内容相同。12:30–13:10为公司及项目介绍，16:00–18:00为各设计分野介绍，每项约20分钟。可按兴趣选时段、自由进出、关闭摄像头；各分野的具体出场时刻未公布。",
+      "status": "公开说明会／凭入场指引参加",
+      "statusDetail": "已取得入场指引者无需预约，在My Page选择午间或下午入口。首次未取得指引者，可按公开官网说明向担当索取详情。",
+      "nextAction": "已取得入场指引者无需预约，在My Page选择午间或下午入口。首次未取得指引者，可按公开官网说明向担当索取详情。",
       "sources": [
         {
           "label": "设计インターン当期官网",
           "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
         }
       ],
-      "checkedAt": "2026-12-01T09:15:53+09:00",
+      "checkedAt": "2026-12-04T09:17:05+09:00",
       "milestones": [
         {
           "type": "event",
           "date": "2026-12-04T12:30",
           "endDate": "2026-12-04T13:10",
-          "label": "候选｜线上"
+          "label": "线上｜公司及项目介绍"
         },
         {
           "type": "event",
           "date": "2026-12-04T16:00",
           "endDate": "2026-12-04T18:00",
-          "label": "候选｜线上"
+          "label": "线上｜各设计分野介绍"
         },
         {
           "type": "event",
           "date": "2026-12-07T12:30",
           "endDate": "2026-12-07T13:10",
-          "label": "候选｜线上"
+          "label": "线上｜公司及项目介绍"
         },
         {
           "type": "event",
           "date": "2026-12-07T16:00",
           "endDate": "2026-12-07T18:00",
-          "label": "候选｜线上"
+          "label": "线上｜各设计分野介绍"
         }
       ],
       "registrationSessions": [
@@ -11498,81 +11498,81 @@
           "id": "briefing-canon-design-internship-dec2026::2026-12-04T12:30",
           "eventStart": "2026-12-04T12:30",
           "eventEnd": "2026-12-04T13:10",
-          "reservationRequired": true,
-          "registrationMethod": "先按官方页面联系担当，由公司提供参加详情",
+          "reservationRequired": false,
+          "registrationMethod": "已取得入场指引者从My Page对应入口加入。",
           "opensAt": null,
           "deadline": null,
-          "deadlineLabel": "公司未公布截止",
+          "deadlineLabel": "已取得入场指引者无需预约",
           "firstComeFirstServed": null,
-          "availabilityState": "not_verified",
-          "availabilityLabel": "是否两部皆须参加、截止和实际可约均未公布。",
-          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilityState": "not_required",
+          "availabilityLabel": "两天内容相同，凭入场指引选择时段，可自由进出。",
+          "availabilityCheckedAt": "2026-12-04T09:17:05+09:00",
           "availabilitySource": {
             "label": "佳能官方说明会",
             "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
           },
-          "bookingStage": "候选／未预约",
-          "nextAction": "先按官方页面联系担当，由公司提供参加详情"
+          "bookingStage": "无需预约",
+          "nextAction": "已取得入场指引者无需预约，在My Page选择午间或下午入口。首次未取得指引者，可按公开官网说明向担当索取详情。"
         },
         {
           "id": "briefing-canon-design-internship-dec2026::2026-12-04T16:00",
           "eventStart": "2026-12-04T16:00",
           "eventEnd": "2026-12-04T18:00",
-          "reservationRequired": true,
-          "registrationMethod": "先按官方页面联系担当，由公司提供参加详情",
+          "reservationRequired": false,
+          "registrationMethod": "已取得入场指引者从My Page对应入口加入。",
           "opensAt": null,
           "deadline": null,
-          "deadlineLabel": "公司未公布截止",
+          "deadlineLabel": "已取得入场指引者无需预约",
           "firstComeFirstServed": null,
-          "availabilityState": "not_verified",
-          "availabilityLabel": "是否两部皆须参加、截止和实际可约均未公布。",
-          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilityState": "not_required",
+          "availabilityLabel": "两天内容相同，凭入场指引选择时段，可自由进出。",
+          "availabilityCheckedAt": "2026-12-04T09:17:05+09:00",
           "availabilitySource": {
             "label": "佳能官方说明会",
             "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
           },
-          "bookingStage": "候选／未预约",
-          "nextAction": "先按官方页面联系担当，由公司提供参加详情"
+          "bookingStage": "无需预约",
+          "nextAction": "已取得入场指引者无需预约，在My Page选择午间或下午入口。首次未取得指引者，可按公开官网说明向担当索取详情。"
         },
         {
           "id": "briefing-canon-design-internship-dec2026::2026-12-07T12:30",
           "eventStart": "2026-12-07T12:30",
           "eventEnd": "2026-12-07T13:10",
-          "reservationRequired": true,
-          "registrationMethod": "先按官方页面联系担当，由公司提供参加详情",
+          "reservationRequired": false,
+          "registrationMethod": "已取得入场指引者从My Page对应入口加入。",
           "opensAt": null,
           "deadline": null,
-          "deadlineLabel": "公司未公布截止",
+          "deadlineLabel": "已取得入场指引者无需预约",
           "firstComeFirstServed": null,
-          "availabilityState": "not_verified",
-          "availabilityLabel": "是否两部皆须参加、截止和实际可约均未公布。",
-          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilityState": "not_required",
+          "availabilityLabel": "两天内容相同，凭入场指引选择时段，可自由进出。",
+          "availabilityCheckedAt": "2026-12-04T09:17:05+09:00",
           "availabilitySource": {
             "label": "佳能官方说明会",
             "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
           },
-          "bookingStage": "候选／未预约",
-          "nextAction": "先按官方页面联系担当，由公司提供参加详情"
+          "bookingStage": "无需预约",
+          "nextAction": "已取得入场指引者无需预约，在My Page选择午间或下午入口。首次未取得指引者，可按公开官网说明向担当索取详情。"
         },
         {
           "id": "briefing-canon-design-internship-dec2026::2026-12-07T16:00",
           "eventStart": "2026-12-07T16:00",
           "eventEnd": "2026-12-07T18:00",
-          "reservationRequired": true,
-          "registrationMethod": "先按官方页面联系担当，由公司提供参加详情",
+          "reservationRequired": false,
+          "registrationMethod": "已取得入场指引者从My Page对应入口加入。",
           "opensAt": null,
           "deadline": null,
-          "deadlineLabel": "公司未公布截止",
+          "deadlineLabel": "已取得入场指引者无需预约",
           "firstComeFirstServed": null,
-          "availabilityState": "not_verified",
-          "availabilityLabel": "是否两部皆须参加、截止和实际可约均未公布。",
-          "availabilityCheckedAt": "2026-12-01T09:15:53+09:00",
+          "availabilityState": "not_required",
+          "availabilityLabel": "两天内容相同，凭入场指引选择时段，可自由进出。",
+          "availabilityCheckedAt": "2026-12-04T09:17:05+09:00",
           "availabilitySource": {
             "label": "佳能官方说明会",
             "url": "https://global.canon/ja/employ/new/internship/internship-design.html"
           },
-          "bookingStage": "候选／未预约",
-          "nextAction": "先按官方页面联系担当，由公司提供参加详情"
+          "bookingStage": "无需预约",
+          "nextAction": "已取得入场指引者无需预约，在My Page选择午间或下午入口。首次未取得指引者，可按公开官网说明向担当索取详情。"
         }
       ]
     },
