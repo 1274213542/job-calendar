@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:17:05+09:00",
+  "updatedAt": "2026-12-04T15:06:16+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -12399,10 +12399,10 @@
       "category": "internship",
       "subtype": "1Day工作体验",
       "status": "公开募集",
-      "statusDetail": "12/14涩谷场的预约栏已满员。",
+      "statusDetail": "12/4 15:01，12/14涩谷10:00–18:00场的公开预约栏重新显示「申し込む」。登录后的实时余位未确认。",
       "intro": "NHK节目及活动的美术与视觉制作体验，内容含现场参观、小组案例和员工反馈。12/14 10:00–18:00在东京涩谷线下举行。",
       "description": "NHK节目及活动的美术与视觉制作体验，内容含现场参观、小组案例和员工反馈。12/14 10:00–18:00在东京涩谷线下举行。",
-      "nextAction": "12/14涩谷场的预约栏显示满员。原Entry截止12/4 18:00；12/6 24:00问卷面向已Entry者。",
+      "nextAction": "如拟参加，12/4 18:00前完成Mynavi Entry，再通过My CareerBox于12/6 24:00前交「仕事体験エントリーシート」。名额与受理结果以登录后页面及企业通知为准。",
       "sources": [
         {
           "label": "雇主逐场预约及余位",
@@ -12417,11 +12417,41 @@
         {
           "type": "event",
           "date": "2026-12-14T10:00",
-          "label": "东京涩谷，满员",
+          "label": "东京涩谷现场体验 10:00–18:00",
           "endDate": "2026-12-14T18:00"
+        },
+        {
+          "type": "deadline",
+          "date": "2026-12-04T18:00",
+          "label": "Mynavi Entry截止"
+        },
+        {
+          "type": "deadline",
+          "date": "2026-12-07T00:00",
+          "label": "My CareerBox 工作体验ES，原文12/6 24:00"
         }
       ],
-      "checkedAt": "2026-12-04T09:06:46+09:00"
+      "checkedAt": "2026-12-04T15:06:16+09:00",
+      "registrationSessions": [
+        {
+          "id": "workshop-nhk-art-design-direction-2028::2026-12-14",
+          "eventStart": "2026-12-14T10:00",
+          "eventEnd": "2026-12-14T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "Mynavi Entry后从My CareerBox提交「仕事体験エントリーシート」。",
+          "opensAt": null,
+          "deadline": "2026-12-04T18:00",
+          "firstComeFirstServed": false,
+          "availabilitySource": {
+            "label": "Mynavi 雇主逐场预约及期限",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=269594&optNo=FGuMUC"
+          },
+          "availabilityState": "unverified",
+          "availabilityLabel": "公开预约栏显示「申し込む」。实际余位须登录后核实。",
+          "availabilityCheckedAt": "2026-12-04T15:06:16+09:00",
+          "nextAction": "如拟参加，12/4 18:00前完成Mynavi Entry，再通过My CareerBox于12/6 24:00前交「仕事体験エントリーシート」。名额与受理结果以登录后页面及企业通知为准。"
+        }
+      ]
     },
     {
       "id": "internship-toyota-east-japan-product-cmf-susono-20270222",
@@ -12652,6 +12682,104 @@
           "nextAction": "Mynavi Entry并另行逐场预约，先到先得。无选考、无面试；作品集仅为希望个别讲评者事前发送或当日携带。课程总期限1/24，第一场在此之前举办，第一场专属截止时刻未公布。"
         }
       ]
+    },
+    {
+      "id": "intern-haramachi-sign-design-1day-2028",
+      "company": "株式会社原町サイン",
+      "title": "南相马｜标识设计与制作1Day",
+      "category": "internship",
+      "subtype": "一天设计工作体验",
+      "status": "公开募集",
+      "description": "在福岛县南相马市体验标识排版、设计、制作与发表。",
+      "sources": [
+        {
+          "label": "Mynavi 雇主逐场预约",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=296687&optNo=oiVYVC"
+        },
+        {
+          "label": "雇主课程与补助",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=296687&optNo=qnZQ1"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "reference",
+          "date": "2026-12-17T10:00",
+          "label": "福岛南相马线下",
+          "endDate": "2026-12-17T17:00"
+        },
+        {
+          "type": "reference",
+          "date": "2027-01-14T10:00",
+          "label": "福岛南相马线下",
+          "endDate": "2027-01-14T17:00"
+        },
+        {
+          "type": "reference",
+          "date": "2027-02-16T10:00",
+          "label": "福岛南相马线下",
+          "endDate": "2027-02-16T17:00"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "intern-haramachi-sign-design-1day-2028::2026-12-17T10:00",
+          "eventStart": "2026-12-17T10:00",
+          "eventEnd": "2026-12-17T17:00",
+          "reservationRequired": true,
+          "registrationMethod": "从Mynavi逐场入口申请。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": true,
+          "availabilitySource": {
+            "label": "Mynavi 雇主逐场预约",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=296687&optNo=oiVYVC"
+          },
+          "availabilityState": "not_offered_on_public_page",
+          "availabilityLabel": "预约栏为「-」，没有公开申请按钮；原因未公布。",
+          "availabilityCheckedAt": "2026-12-04T15:06:16+09:00",
+          "nextAction": "关注同一逐场表是否恢复入口。"
+        },
+        {
+          "id": "intern-haramachi-sign-design-1day-2028::2027-01-14T10:00",
+          "eventStart": "2027-01-14T10:00",
+          "eventEnd": "2027-01-14T17:00",
+          "reservationRequired": true,
+          "registrationMethod": "从Mynavi逐场入口申请。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": true,
+          "availabilitySource": {
+            "label": "Mynavi 雇主逐场预约",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=296687&optNo=oiVYVC"
+          },
+          "availabilityState": "unverified",
+          "availabilityLabel": "公开预约栏显示「申し込む」。实际余位须登录后核实。",
+          "availabilityCheckedAt": "2026-12-04T15:06:16+09:00",
+          "nextAction": "如需参加，可从Mynavi逐场入口核实际席位。"
+        },
+        {
+          "id": "intern-haramachi-sign-design-1day-2028::2027-02-16T10:00",
+          "eventStart": "2027-02-16T10:00",
+          "eventEnd": "2027-02-16T17:00",
+          "reservationRequired": true,
+          "registrationMethod": "从Mynavi逐场入口申请。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": true,
+          "availabilitySource": {
+            "label": "Mynavi 雇主逐场预约",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=296687&optNo=oiVYVC"
+          },
+          "availabilityState": "unverified",
+          "availabilityLabel": "公开预约栏显示「申し込む」。实际余位须登录后核实。",
+          "availabilityCheckedAt": "2026-12-04T15:06:16+09:00",
+          "nextAction": "如需参加，可从Mynavi逐场入口核实际席位。"
+        }
+      ],
+      "statusDetail": "12/17场的公开预约栏显示「-」，原因未公布。1/14与2/16的预约栏仍显示「申し込む」，登录后的实时余位未确认。",
+      "nextAction": "三场均在福岛县南相马市线下10:00–17:00。1/14与2/16可从逐场表查看报名入口和实际席位；12/17当前没有公开申请按钮。",
+      "checkedAt": "2026-12-04T15:06:16+09:00"
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
