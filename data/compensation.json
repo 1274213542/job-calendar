@@ -7461,12 +7461,12 @@
       "roles": [
         {
           "role": "28卒 UI/UXデザイナー",
-          "scope": "公司拟于12月上旬发布28卒设计职细则。",
-          "monthly": "该届设计职起薪待公布。",
-          "annual": "该届设计职年收待公布。",
-          "bonus": "通用制度为每年1次调薪、2次奖金。",
-          "overtime": "固定加班费、包含时数及28卒设计组实际加班待公布。",
-          "benefits": "总部在东京千代田区神田練塀町300。新卒前半年每周5天出社，其后可与上司商量在宅。",
+          "scope": "当届UIUX设计师正社员，入社后待遇。",
+          "monthly": "税前25万日元，三个月试用期同待遇。",
+          "annual": "12个月工资合计300万日元。标准奖金每次约一个月、两次合计时的年收估算约350万，未含加班；实际奖金依评价和在籍期。",
+          "bonus": "调薪原则每年4月一次，奖金6月、12月。",
+          "overtime": "所定工时外按分钟另付。设计团队文章列全公司实际平均约20小时/月，设计职单独平均未公布。",
+          "benefits": "东京秋叶原；10:00–18:00，实働7小时。前半年每周5天到岗，其后与所属部门协商在宅。",
           "intern": "本条待遇指入社后的正式岗位。",
           "sources": [
             {
@@ -7484,13 +7484,21 @@
             {
               "label": "新卒通用流程",
               "url": "https://vivion.jp/recruit_fresh/selection/process/"
+            },
+            {
+              "label": "28卒 UIUX 设计师正式岗位",
+              "url": "https://public.n-ats.hrmos.co/vivion-fresh/jobs/2333912518549188608"
+            },
+            {
+              "label": "设计团队官方工时说明",
+              "url": "https://note.com/vivion_design/n/nfec02547f376"
             }
           ],
           "sortValues": {
-            "monthlyJPY": null,
-            "annualJPY": null,
-            "monthlyLabel": "28卒设计职待公布",
-            "annualLabel": "28卒设计职待公布",
+            "monthlyJPY": 250000,
+            "annualJPY": 3000000,
+            "monthlyLabel": "当届税前月薪25万",
+            "annualLabel": "月薪年化300万，奖金另计",
             "reference": false
           }
         }
@@ -8235,7 +8243,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T09:13:03+09:00",
+  "updatedAt": "2026-12-05T15:08:09+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",

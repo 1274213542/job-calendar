@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:03:45+09:00",
+  "updatedAt": "2026-12-05T15:08:09+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -4532,8 +4532,8 @@
       "title": "游戏UI等设计冬季实习（3周）",
       "category": "internship",
       "subtype": "超过一周的设计实习",
-      "description": "游戏界面的制作与指导。大学・大学院等在读、可于2028年4月以后入社；已在夏季实习后参加28卒特别选考者除外。",
-      "checkedAt": "2026-11-04",
+      "description": "东京或大阪办公室的游戏UI设计，由导师指导完成个人课题。第二次书审限3/1–19线下三周，周一至五10:00–19:00。参加手当10万日元，交通依规定，符合条件的外地参加者由公司安排住宿。",
+      "checkedAt": "2026-12-05T15:08:09+09:00",
       "sources": [
         {
           "label": "企业公开募集",
@@ -4565,9 +4565,10 @@
         }
       ],
       "status": "公开招聘／活动信息",
-      "statusDetail": "11月4日核实企业或主办方的公开募集信息。",
-      "notes": "两期任选，第二轮只能申请3月。ES+作品集（东京/大阪制作管理可以仅ES）。UI、3DCG、2D动画等导师一对一。",
-      "decisionEligible": false
+      "statusDetail": "当前第二次募集仅有三月期；二月期第一轮已截止。",
+      "notes": "第一轮可选二月或三月；当前第二轮仅受理三月场。",
+      "decisionEligible": false,
+      "nextAction": "12/24 10:00前完成设计课程ES及作品集。UI经书审及一次面试选拔，录取后确定地点。"
     },
     {
       "id": "cygames-tokyo-osaka-winter28-illustration",
@@ -10679,9 +10680,9 @@
       "intro": "设计师为气象服务制作 Web 内容及用户界面，属于综合职（工程师以外）的募集方向。",
       "description": "2028 年毕业的学部生及修士等可报。先交 ES、完成适性检查及编程或信息素养测试，再参加线上一面和海滨幕张线下终面。入社地点为千叶市幕张总部，后续工作地点依配属而定。年薪 432 万日元，月薪 36 万，含交通、住房津贴及 30 小时固定加班费约 6 万，超出另付。公司公布全社实际月均加班约 17 小时，混合办公依部门而异。",
       "status": "候选",
-      "statusDetail": "11 月 24 日起开放正式申请。各批次截止以当届 MyPage 公告为准。",
-      "nextAction": "从官网进入 28 卒 MyPage 查看本批次期限及材料要求。",
-      "checkedAt": "2026-11-27",
+      "statusDetail": "11/24起正式受理。28卒MyPage首批12/21 12:00、第二批1/12、第三批1/18；后两批未核到钟点。",
+      "nextAction": "按拟投批次通过当届MyPage提交ES和测试，后批具体钟点以该批ES菜单为准。",
+      "checkedAt": "2026-12-05T15:08:09+09:00",
       "sources": [
         {
           "label": "公司官网｜选考流程与待遇",
@@ -10690,9 +10691,29 @@
         {
           "label": "企业发布｜28卒综合职（工程师以外）岗位及面试",
           "url": "https://compass.labbase.jp/company/1680/recruit/60987"
+        },
+        {
+          "label": "公司28卒 MyPage 与分批日程",
+          "url": "https://mypage.3010.i-webs.jp/weathernews2028/"
         }
       ],
-      "milestones": []
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2026-12-21T12:00",
+          "label": "第一批ES与测试截止"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-12",
+          "label": "第二批书类截止，钟点以本批MyPage为准"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-18",
+          "label": "第三批书类截止，钟点以本批MyPage为准"
+        }
+      ]
     },
     {
       "id": "briefing-weathernews-labbase-design-20261222",
@@ -13146,12 +13167,16 @@
       "statusDetail": "12/10 12:00报名课题截止，七次课程需全程参加。",
       "intro": "运用技术、创意设计构思体验，通过个人及小组课题制作并提案。2/2、3、4、5、10、24在电通东京汐留，2/16线上。各日9:30–18:30为预定时刻。",
       "description": "运用技术、创意设计构思体验，通过个人及小组课题制作并提案。2/2、3、4、5、10、24在电通东京汐留，2/16线上。各日9:30–18:30为预定时刻。",
-      "nextAction": "12/10正午前通过电通MyPage提交指定课题。1/8起通知书审结果，约1/18–20进行线上面谈和性格适性检查，1/21起通知二次结果。",
-      "checkedAt": "2026-12-04T21:03:45+09:00",
+      "nextAction": "12/10正午前提交课题。1/8起通知书审结果；通过者的性格适性检查按ONE CAREER场次页至1/15，1/18–20前后线上面谈，1/21起通知二次结果。",
+      "checkedAt": "2026-12-05T15:08:09+09:00",
       "sources": [
         {
           "label": "电通当期项目、课题和选考流程",
           "url": "https://www.career.dentsu.jp/intern/technology/2027/"
+        },
+        {
+          "label": "公司在ONE CAREER公布的二次选考安排",
+          "url": "https://www.onecareer.jp/events/internship/103579"
         }
       ],
       "milestones": [
@@ -13168,7 +13193,7 @@
         {
           "type": "reference",
           "date": "2027-01-18",
-          "label": "约1/18–20线上面谈及性格适性检查",
+          "label": "书审通过者预计1/18–20线上面谈，具体时间另行联系",
           "endDate": "2027-01-20"
         },
         {
@@ -13217,8 +13242,56 @@
           "date": "2027-02-24T09:30",
           "label": "东京汐留现场（预定）",
           "endDate": "2027-02-24T18:30"
+        },
+        {
+          "type": "reference",
+          "date": "2027-01-15",
+          "label": "仅书审通过者：公司ONE CAREER场次页列性格适性检查截止；钟点与本人安排以个别通知为准"
         }
       ]
+    },
+    {
+      "id": "selection-vivion-uiux-designer-2028",
+      "company": "株式会社viviON",
+      "title": "28卒 UIUX设计师本选考",
+      "category": "selection",
+      "subtype": "正社员／自有服务产品设计",
+      "status": "公开募集",
+      "intro": "从电子内容服务DLsite的Web或手机界面入手，做信息架构、组件及设计系统、体验改善和开发交接。",
+      "description": "东京秋叶原。月薪25万日元，加班另付；12个月工资合计300万。含两次标准奖金各一个月估算约350万，实际随评价和在籍期调整。前半年每周五天出社，其后按部门协商。",
+      "statusDetail": "12/3职种说明会公布12/1至1/31的报名期。公开HRMOS职位与表单可访问，表单未列截止钟点。",
+      "nextAction": "首轮提交履历书PDF、作品集PDF或可访问URL、三道ES。上传不超过3个文件，每个上限30MB。书审后依次为人事面、现场主管面、带薪实务考察、经理面与社长终面。",
+      "sources": [
+        {
+          "label": "公司当届职位",
+          "url": "https://public.n-ats.hrmos.co/vivion-fresh/jobs/2333912518549188608"
+        },
+        {
+          "label": "正式应募表",
+          "url": "https://public.n-ats.hrmos.co/vivion-fresh/jobs/2333912518549188608/apply"
+        },
+        {
+          "label": "12/3企业职种说明会（日程说明）",
+          "url": "https://public.n-ats.hrmos.co/vivion-fresh/events/2331621820979560449"
+        },
+        {
+          "label": "新卒FAQ",
+          "url": "https://vivion.jp/recruit_fresh/faq/"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2026-12-01",
+          "label": "说明会公布的开放日"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-31",
+          "label": "公司说明会公布的报名截止，钟点未公开"
+        }
+      ],
+      "checkedAt": "2026-12-05T15:08:09+09:00"
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
