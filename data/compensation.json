@@ -8241,9 +8241,59 @@
         "status": "not_verified",
         "summary": "官网有员工访谈，用工方发布；UI组独立评价未核。"
       }
+    },
+    {
+      "name": "株式会社カナミックネットワーク",
+      "aliases": [
+        "カナミックネットワーク",
+        "KANAMIC NETWORK"
+      ],
+      "roles": [
+        {
+          "role": "28卒设计师｜医疗、照护与育儿云服务 UIUX",
+          "scope": "2028年3月卒、东京本社、全学科，适用大学院。",
+          "monthly": null,
+          "annual": null,
+          "bonus": null,
+          "overtime": "28卒设计岗固定加班与实际加班未公布。",
+          "benefits": "9:00–18:00，休息一小时。周末及法定节假日休息，首年带薪休假10日；通勤补助每月最高2万日元。设计新人在宅规则未公布。",
+          "intern": "新卒正社员选考。",
+          "checkedAt": "2026-12-06",
+          "sources": [
+            {
+              "label": "公司28卒设计岗位与报名入口",
+              "url": "https://www.kanamicnetwork.co.jp/recruit/newgraduate.html"
+            },
+            {
+              "label": "新卒登记表（可选2028届与设计职）",
+              "url": "https://www14.webcas.net/form/pub/kanamic/newgraduates"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": null,
+            "annualJPY": null,
+            "monthlyLabel": null,
+            "annualLabel": null,
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-06",
+        "status": "public_summary",
+        "summary": "転職会議全职种投稿评分2.94/5，加班22.8小时/月，有休消化率60.5%。投稿提到育儿及照护领域的社会价值，也有人认为评价标准和加薪幅度有改善空间。",
+        "rating": 2.94,
+        "sources": [
+          {
+            "label": "転職会議｜跨岗员工投稿",
+            "url": "https://jobtalk.jp/companies/24377"
+          }
+        ],
+        "limitations": "跨岗平台统计，设计新人专属样本、统计期间和样本数未披露。"
+      }
     }
   ],
-  "updatedAt": "2026-12-05T15:08:09+09:00",
+  "updatedAt": "2026-12-06T15:03:29+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -11111,6 +11161,26 @@
     "株式会社CySphere": {
       "tier": "priority",
       "reason": "28卒可应聘游戏UI或UI动画，原则居家。年俸342万，固定加班45小时及深夜20小时已计入，需与其他候选比较。"
+    },
+    "株式会社カナミックネットワーク": {
+      "tier": "consider",
+      "reason": "东京自社医疗应用与云产品设计方向匹配，28卒设计薪资未公布。",
+      "business": "医疗、照护与育儿机构云服务",
+      "targetRole": "东京本社设计师",
+      "pay": "28卒设计师税前月薪、年薪、奖金及固定加班费待核。",
+      "remote": "官网未列设计新人可在宅的频率。",
+      "actualOvertime": "転職会議跨岗投稿平均22.8小时/月，设计组未披露。",
+      "reviews": "転職会議跨岗评分2.94/5。",
+      "sources": [
+        {
+          "label": "公司28卒设计岗位与报名入口",
+          "url": "https://www.kanamicnetwork.co.jp/recruit/newgraduate.html"
+        },
+        {
+          "label": "転職会議｜跨岗员工投稿",
+          "url": "https://jobtalk.jp/companies/24377"
+        }
+      ]
     }
   }
 }

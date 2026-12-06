@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:08:09+09:00",
+  "updatedAt": "2026-12-06T15:03:29+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -570,10 +570,10 @@
       "category": "internship",
       "subtype": "春季设计实习（超过1周的日期跨度）",
       "status": "候选／计划申请",
-      "statusDetail": "已发布要项；11/4尚未开放此课程",
+      "statusDetail": "车载UIUX课程已于12月3日13:00开放，申请截止为2027年2月2日11:00（日本时间）。",
       "description": "2028届（含修士一年级）可，须举办时在国内/国外教育机构在籍，专业不限，以日语指导。本田技術研究所デザインセンター（埼玉県和光市或朝霞市）",
-      "nextAction": "12/3 13:00开放UI/UX路线，准备作品PDF后再申请。",
-      "checkedAt": "2026-11-19",
+      "nextAction": "按官方要求将数字图形作品、含设计过程的作品及自我介绍合成一份小于10MB的PDF。从Honda设计实习入口申请，可另附一份小于100MB的MP4。",
+      "checkedAt": "2026-12-06T15:03:29+09:00",
       "sources": [
         {
           "label": "Honda春季设计实习各课程要项",
@@ -13292,6 +13292,32 @@
         }
       ],
       "checkedAt": "2026-12-05T15:08:09+09:00"
+    },
+    {
+      "id": "selection-kanamic-design-2028",
+      "company": "株式会社カナミックネットワーク",
+      "title": "28卒设计师｜医疗、照护与育儿云服务 UIUX",
+      "category": "selection",
+      "subtype": "新卒本选考",
+      "location": "东京本社（东京都涩谷区惠比寿4-20-3）",
+      "status": "候选／未申请",
+      "statusDetail": "公司提供28卒新卒设计职登记入口，登记后由招聘方联系。",
+      "intro": "为医疗、照护和育儿机构设计云端及平板、手机界面，也可按专长负责Web、宣传物及展会视觉。",
+      "description": "2028年3月前预计毕业的四年制大学及大学院学生，专业不限。设计岗仅在东京本社招聘。",
+      "nextAction": "有意时从公司新卒入口阅读条款，在登记表选择2028届与设计职。",
+      "notes": "首步填写基础资料和希望职种，表单未要求上传作品集或履历。后续作品集、课题、面试轮数及报名截止未公布。",
+      "checkedAt": "2026-12-06T15:03:29+09:00",
+      "sources": [
+        {
+          "label": "公司28卒设计岗位与报名入口",
+          "url": "https://www.kanamicnetwork.co.jp/recruit/newgraduate.html"
+        },
+        {
+          "label": "新卒登记表（可选2028届与设计职）",
+          "url": "https://www14.webcas.net/form/pub/kanamic/newgraduates"
+        }
+      ],
+      "milestones": []
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
