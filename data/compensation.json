@@ -8291,9 +8291,62 @@
         ],
         "limitations": "跨岗平台统计，设计新人专属样本、统计期间和样本数未披露。"
       }
+    },
+    {
+      "name": "株式会社IBJ",
+      "aliases": [
+        "IBJ"
+      ],
+      "roles": [
+        {
+          "role": "28卒自有服务Web设计师",
+          "scope": "新宿本社正社员，大学院可。",
+          "monthly": "新卒起薪261,262日元／月。",
+          "annual": "按月薪×12计算3,135,144日元，奖金另计，实际首年年收未公布。",
+          "bonus": "每年2次（2月、8月），依实绩评定；金额未公布。",
+          "overtime": "应届设计岗固定加班构成及实际月均未公布。另一个新宿Web设计中途岗刊登月均约5小时，适用口径不同。",
+          "benefits": "9:45–18:45，休息1小时；公司弹性制度，年休120日以上，交通费每月25,000日元。28卒设计岗在宅频率待核。",
+          "intern": null,
+          "checkedAt": "2026-12-06",
+          "sources": [
+            {
+              "label": "公司新卒募集要项",
+              "url": "https://recruit.ibjapan.jp/new-grad/"
+            },
+            {
+              "label": "公司发布的28卒Web设计职流程",
+              "url": "https://student.redesigner.jp/recruitments/J3aea6f410cff720828b7bb575bdab163"
+            },
+            {
+              "label": "新宿Web设计中途岗位工作量参照",
+              "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016082246/"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 261262,
+            "annualJPY": 3135144,
+            "monthlyLabel": "新卒月薪",
+            "annualLabel": "月薪×12（不含奖金）",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-06",
+        "status": "public_summary",
+        "summary": "転職会議全职种投稿3.86/5，平均加班21.7小时/月、有休消化率70.1%。一位服务岗员工认为部门之间的工作与生活平衡不同。",
+        "rating": 3.86,
+        "sources": [
+          {
+            "label": "転職会議｜全职种员工投稿",
+            "url": "https://jobtalk.jp/companies/28149/answers/8494846"
+          }
+        ],
+        "limitations": "跨职种投稿，设计新人的样本量与个人体验待核。"
+      }
     }
   ],
-  "updatedAt": "2026-12-06T15:03:29+09:00",
+  "updatedAt": "2026-12-06T15:09:17+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -11179,6 +11232,34 @@
         {
           "label": "転職会議｜跨岗员工投稿",
           "url": "https://jobtalk.jp/companies/24377"
+        }
+      ]
+    },
+    "株式会社IBJ": {
+      "tier": "consider",
+      "reason": "东京自有Web与App的UIUX工作匹配，HTML/CSS实务的应届适用条件待核。",
+      "business": "婚恋配对及生活设计服务",
+      "targetRole": "28卒自有服务Web设计师",
+      "pay": "月薪261,262日元，奖金年2次。",
+      "remote": "应届设计岗未公布在宅频率。",
+      "actualOvertime": "跨岗投稿月均21.7小时；中途Web设计岗刊登约5小时。",
+      "reviews": "転職会議全职种3.86/5。",
+      "sources": [
+        {
+          "label": "公司新卒募集要项",
+          "url": "https://recruit.ibjapan.jp/new-grad/"
+        },
+        {
+          "label": "公司发布的28卒Web设计职流程",
+          "url": "https://student.redesigner.jp/recruitments/J3aea6f410cff720828b7bb575bdab163"
+        },
+        {
+          "label": "転職会議｜全职种员工投稿",
+          "url": "https://jobtalk.jp/companies/28149/answers/8494846"
+        },
+        {
+          "label": "新宿Web设计中途岗位工作量参照",
+          "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016082246/"
         }
       ]
     }

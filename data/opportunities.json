@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:07:33+09:00",
+  "updatedAt": "2026-12-06T15:09:17+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -13392,6 +13392,42 @@
           },
           "bookingStage": "候选／未预约",
           "nextAction": "在Brother设计官网点击「デザイナー新卒採用（2028年卒）」登记，收到MyPage登录案内后，在MyPage首页预约。"
+        }
+      ]
+    },
+    {
+      "id": "selection-ibj-web-designer-2028",
+      "company": "株式会社IBJ",
+      "title": "28卒自有服务Web设计师",
+      "category": "selection",
+      "subtype": "新卒本选考",
+      "location": "东京新宿本社（西新宿1-23-7，新宿First West 12、17层）",
+      "status": "候选／未申请",
+      "statusDetail": "已公布28卒设计岗位，可通过共通人事说明会进入流程。",
+      "intro": "设计婚恋网站与App，重点是既有服务的改版，包括原型、界面、活动页和视觉制作。设计师与Web负责人和工程师根据用户反馈讨论方案。",
+      "description": "大学院在读可，全学科。岗位职责栏提及HTML、CSS一年以上实务经验，资格栏写学历和文理不限；应届是否必须满足该经验条件需向招聘方核实。",
+      "nextAction": "通过公司入口预约共通人事说明会或从ReDesigner先登记获取预约链接。参加说明会后决定是否进入设计选考。",
+      "notes": "职位专页写面试4次，第一次选考后交作品集，另有适性检查。共通官网概述面试约3次，以设计岗当届公司案内为准。ReDesigner刊登期限为2027年6月30日23:59，各场预约期限及统一选考截止尚未核到。",
+      "checkedAt": "2026-12-06T15:09:17+09:00",
+      "sources": [
+        {
+          "label": "公司新卒募集要项",
+          "url": "https://recruit.ibjapan.jp/new-grad/"
+        },
+        {
+          "label": "公司发布的28卒Web设计职流程",
+          "url": "https://student.redesigner.jp/recruitments/J3aea6f410cff720828b7bb575bdab163"
+        },
+        {
+          "label": "官网指向的28卒共通说明会入口",
+          "url": "https://public.n-ats.hrmos.co/ibj/events/2306023806162567168"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-06-30T23:59",
+          "label": "ReDesigner刊登期限（共通说明会各场另定）"
         }
       ]
     }
