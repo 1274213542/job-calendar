@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:03:29+09:00",
+  "updatedAt": "2026-12-06T15:07:33+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -1864,15 +1864,19 @@
       "status": "候选／计划申请",
       "statusDetail": "新公开；未报名",
       "description": "Day1：1/12 17:00–20:50，Zoom；Day2：1/16 10:30–17:00，东京日本桥室町三井Hall。参加免费，作品集可选。",
-      "nextAction": "确认1/16线下全日安排后登记两日；1/16前看完Day1直播或录像。Day1报名1/12 18:00截止，Day2报名1/15 17:00截止、满额提前结束。",
-      "checkedAt": "2026-11-08",
+      "nextAction": "仅参加1/12线上场时，单独报名Day1，事先登记者可看回放。另考虑1/16线下时需报名两日并先观看Day1直播或录像。",
+      "checkedAt": "2026-12-06T15:07:33+09:00",
       "sources": [
         {
           "label": "原始来源",
           "url": "https://student.redesigner.jp/events/designer-career-jam-2027-winter"
+        },
+        {
+          "label": "MCD3发布的28卒设计职与Career Jam案内",
+          "url": "https://student.redesigner.jp/recruitments/J0930cf303675814275e7e7b3e536bf0c"
         }
       ],
-      "notes": "原资料：报名开始 2026-10-30；截止 Day1 2027-01-12 18:00；Day2 01-15 17:00；举办 Day1 2027-01-12 17:00–20:50；Day2 01-16 10:30–17:00。",
+      "notes": "原资料：报名开始 2026-10-30；截止 Day1 2027-01-12 18:00；Day2 01-15 17:00；举办 Day1 2027-01-12 17:00–20:50；Day2 01-16 10:30–17:00。 MCD3已列入参会企业；该公司的28卒设计职募集页指向本活动，并说明没有另设个别说明会。各公司具体登场时段待核。",
       "milestones": [
         {
           "type": "open",
@@ -1921,7 +1925,7 @@
             "url": "https://student.redesigner.jp/events/designer-career-jam-2027-winter"
           },
           "bookingStage": "候选／计划申请",
-          "nextAction": "确认1/16线下全日安排；两日一起登记，1/16前看完Day1直播或录像。"
+          "nextAction": "若参加线上场或需回放，单独报名Day1；Day2另行登记。"
         },
         {
           "id": "opp-a6ecf24894::2027-01-16T10:30",
@@ -5298,7 +5302,7 @@
       "category": "selection",
       "subtype": "本选考",
       "description": "エムシーディースリー株式会社（三菱商事集团）。设计数字产品的用户研究、旅程、线框和设计系统，含品牌相关工作。2028届大学及大学院生可。",
-      "notes": "官方流程：Entry→公司说明会→作品集书类选考。已完成OneCareer预Entry，本次未要求上传附件；后续公司向注册邮箱发MyPage与活动案内。具体说明会日期和形式尚未核到。平台窗口分别为OneCareer 12/7 00:00、外資就活11/30 23:59；官方ATS未列统一截止。",
+      "notes": "官方流程：Entry→公司说明会→作品集书类选考。已完成OneCareer预Entry，本次未要求上传附件；后续公司向注册邮箱发MyPage与活动案内。OneCareer路线的个人场次待确认。公司在ReDesigner指向1/12线上Career Jam，并说明目前不另设个别说明会。该公告列出作品集书审、线上面试、线下面试与适性测试、线下最终面试；未说明参会是正式応募的必经步骤。平台窗口分别为OneCareer 12/7 00:00、外資就活11/30 23:59；官方ATS未列统一截止。",
       "sources": [
         {
           "label": "当届UI/UX岗位",
@@ -5319,6 +5323,14 @@
         {
           "label": "企业发布的预登记与后续案内路径",
           "url": "https://www.onecareer.jp/events/internship/100118"
+        },
+        {
+          "label": "MCD3发布的28卒设计职与Career Jam案内",
+          "url": "https://student.redesigner.jp/recruitments/J0930cf303675814275e7e7b3e536bf0c"
+        },
+        {
+          "label": "Designer Career Jam主办方｜线上场与回放",
+          "url": "https://student.redesigner.jp/events/designer-career-jam-2027-winter"
         }
       ],
       "milestones": [
@@ -5333,7 +5345,7 @@
           "label": "OneCareer 平台预登记窗口"
         }
       ],
-      "checkedAt": "2026-11-08",
+      "checkedAt": "2026-12-06T15:07:33+09:00",
       "status": "候选／计划申请",
       "statusDetail": "2026-11-08 OneCareer预Entry已受理，12:37确认回执已核验；尚未预约具体说明会，未提交ES或作品集。",
       "registrationSessions": [
@@ -5372,7 +5384,7 @@
         "checkedAt": "2026-11-07"
       },
       "intro": "MCD3（三菱商事集团）设计数字产品；本项目招聘UI/UX设计师，涉及用户研究、旅程、线框与设计系统。",
-      "nextAction": "等待公司MyPage／UI/UX说明会案内，核对具体场次、形式与冲突后预约；先听说明会，再决定正式作品集投递时间。不要重复预Entry。"
+      "nextAction": "OneCareer路线继续等待公司对预Entry的个人案内。另可按ReDesigner公告报名1月12日Career Jam线上场或提前登记看回放。"
     },
     {
       "id": "brother-design-2028-preregistration",
@@ -5381,7 +5393,7 @@
       "category": "selection",
       "subtype": "预登记／接收设计招聘通知",
       "description": "ブラザー工業株式会社。业务涵盖打印、扫描、标签与缝纫等设备及相关软件。UX组做访谈、用户旅程与验证；界面组做设备操作面板、PC／手机应用、画面流程与设备和应用之间的操作衔接。",
-      "notes": "11/4官网公告开始28卒设计事前登记；11/7已读公告和AXOL登记条款入口。正式设计选考、设计说明会的具体场次与期限尚未核到公布；预登记不等于正式投递。部门含UX、界面、产品及传播设计并有轮岗，不能保证UI/UX配属；需在后续说明会核实岗位及配属方式。",
+      "notes": "11/4官网公告开始28卒设计事前登记；11/7已读公告和AXOL登记条款入口。正式设计选考期程待公布。第1回设计职线上说明会为1月22日16:10–18:00，1月21日23:59预约截止；预登记不等于正式投递。部门含UX、界面、产品及传播设计并有轮岗，不能保证UI/UX配属；需在后续说明会核实岗位及配属方式。",
       "sources": [
         {
           "label": "公司28卒一般募集资格",
@@ -5398,6 +5410,10 @@
         {
           "label": "界面设计师工作案例",
           "url": "https://www.brother.co.jp/corporate/design/recruit/interview/interview02/index.aspx"
+        },
+        {
+          "label": "Brother发布的设计说明会时间与预约方法",
+          "url": "https://student.redesigner.jp/recruitments/J5a2ed9c88e5dadc7636b2b16b24336b7"
         }
       ],
       "milestones": [
@@ -5407,11 +5423,11 @@
           "label": "28卒设计预登记开始（非正式选考）"
         }
       ],
-      "checkedAt": "2026-11-07",
+      "checkedAt": "2026-12-06T15:07:33+09:00",
       "status": "候选／计划申请",
       "statusDetail": "本人11/7明确有意申请28卒设计职，等待正式募集公布；尚未预登记、正式投递或预约说明会。",
-      "nextAction": "跟踪28卒设计正式募集和设计说明会；正式开放或具体设计场次公布时通知本人，先听说明会再决定材料提交。现阶段可预登记接收信息，但未代为登记。",
-      "decisionContext": "已表达报名意向，现阶段待正式募集与设计专场公布；预登记为接收通知，是否先登记仍由本人决定。",
+      "nextAction": "在Brother设计官网点击「デザイナー新卒採用（2028年卒）」登记，收到MyPage登录案内后，在MyPage首页预约。 设计职正式材料提交期程待公布。",
+      "decisionContext": "先听设计职说明会再决定正式材料提交。",
       "intro": "Brother 开发打印、扫描、标签、缝纫设备及软件。设计岗位涵盖用户研究、操作面板、PC及手机应用界面；当前可预登记关注正式募集。"
     },
     {
@@ -13318,6 +13334,66 @@
         }
       ],
       "milestones": []
+    },
+    {
+      "id": "briefing-brother-design-28-20270122",
+      "company": "Brother",
+      "title": "28卒设计职｜第1回线上招聘说明会",
+      "category": "activity",
+      "subtype": "设计职线上说明会",
+      "location": "线上（Zoom）",
+      "status": "候选／未预约",
+      "statusDetail": "公司已公布设计职说明会及预约期限，MyPage内实际名额待核。",
+      "description": "对象为对产品、传播或界面设计有意者，2024年4月至2028年3月在国内外大学或大学院毕业、预计毕业或有同等资格，且无正社员任职经历。",
+      "intro": "综合设计部的设计师介绍工作内容与工作方式，安排现场问答，并介绍招聘流程及后续座谈活动。",
+      "nextAction": "在Brother设计官网点击「デザイナー新卒採用（2028年卒）」登记，收到MyPage登录案内后，在MyPage首页预约。",
+      "notes": "公司明确说明，单点ReDesigner的「応募する」按钮不会完成预约。报名说明未列履历书、作品集或面试要求。",
+      "checkedAt": "2026-12-06T15:07:33+09:00",
+      "sources": [
+        {
+          "label": "Brother发布的设计说明会时间与预约方法",
+          "url": "https://student.redesigner.jp/recruitments/J5a2ed9c88e5dadc7636b2b16b24336b7"
+        },
+        {
+          "label": "Brother设计新卒官网及MyPage入口",
+          "url": "https://www.brother.co.jp/corporate/design/recruit/index.aspx"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-21T23:59",
+          "label": "设计说明会预约截止（日本时间）"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-22T16:10",
+          "endDate": "2027-01-22T18:00",
+          "label": "线上设计职说明会（Zoom）"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-brother-design-28-20270122::2027-01-22T16:10",
+          "eventStart": "2027-01-22T16:10",
+          "eventEnd": "2027-01-22T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在Brother设计官网点击「デザイナー新卒採用（2028年卒）」登记，收到MyPage登录案内后，在MyPage首页预约。",
+          "opensAt": null,
+          "deadline": "2027-01-21T23:59",
+          "deadlineLabel": "公司发布的MyPage预约截止",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "公司已公布预约方法；个人MyPage名额待核。",
+          "availabilityCheckedAt": "2026-12-06T15:07:33+09:00",
+          "availabilitySource": {
+            "label": "Brother发布的设计说明会时间与预约方法",
+            "url": "https://student.redesigner.jp/recruitments/J5a2ed9c88e5dadc7636b2b16b24336b7"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在Brother设计官网点击「デザイナー新卒採用（2028年卒）」登记，收到MyPage登录案内后，在MyPage首页预约。"
+        }
+      ]
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
