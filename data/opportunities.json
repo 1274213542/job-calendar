@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:09:17+09:00",
+  "updatedAt": "2026-12-06T15:15:17+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -13428,6 +13428,38 @@
           "type": "deadline",
           "date": "2027-06-30T23:59",
           "label": "ReDesigner刊登期限（共通说明会各场另定）"
+        }
+      ]
+    },
+    {
+      "id": "gree-jobs-uiux",
+      "company": "GREE Jobs",
+      "title": "GREE Jobs｜设计师 UIUX 课程（连续一个月）",
+      "category": "internship",
+      "subtype": "超过一周及长期实习",
+      "location": "东京，六本木办公室（港区六本木6-11-1）",
+      "status": "公开募集",
+      "statusDetail": "本批设计职 ES 截止为2026年12月6日23:59（日本时间），开始日期与公司协商。",
+      "intro": "グリーホールディングス株式会社的互联网娱乐产品开发现场。UIUX课程通过界面设计改善产品可用性和用户体验，最终课程按志愿及适性决定。",
+      "description": "设计岗时薪1,300日元起。连续一个月，每周至少三个工作日，工作形式可协商。在宅天数与加班时数未公布。",
+      "notes": "面向大学、大学院、专门学校或高专预计毕业者。已接受其他公司内定并已决定入社者不在招募对象内。书类审查后有多轮面试，具体轮数未公布。",
+      "nextAction": "通过本批公告进入GREE Jobs，选择设计职，并在期限内完成正式ES。",
+      "checkedAt": "2026-12-06T15:15:17+09:00",
+      "sources": [
+        {
+          "label": "本批募集及ES截止",
+          "url": "https://gree-recruit.snar.jp/jobboard/detail.aspx?id=5qFChYDLJnc"
+        },
+        {
+          "label": "GREE Jobs｜设计课程报酬、期间与选考",
+          "url": "https://hd.gree.net/jp/ja/recruit/internship/jobs/"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2026-12-06T23:59",
+          "label": "本批设计职ES提交截止（日本时间）"
         }
       ]
     }
