@@ -7782,15 +7782,15 @@
           "opensAt": null,
           "deadline": "2026-12-08",
           "firstComeFirstServed": true,
-          "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "逐场表显示「申し込む」，登录后实际余位未确认。",
-          "availabilityCheckedAt": "2026-11-28T10:01:34+09:00",
+          "availabilityState": "full",
+          "availabilityLabel": "マイナビ逐场预约表标为「満員」。",
+          "availabilityCheckedAt": "2026-12-07T21:08:22+09:00",
           "availabilitySource": {
-            "label": "雇主11/28更新的逐场预约",
+            "label": "雇主逐场预约页",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=92606&optNo=7FPBhC"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "在Mynavi选择一场报名，按举办前3天截止，钟点未注明。"
+          "nextAction": "本场显示满员；如页面恢复预约，再核实可用名额。"
         }
       ],
       "attendanceMode": "online"
@@ -10619,20 +10619,20 @@
           "id": "internship-proassist-osaka-web-workshop-2028::2026-12-11",
           "eventStart": "2026-12-11T13:30",
           "eventEnd": "2026-12-11T17:30",
-          "deadline": null,
-          "deadlineLabel": "各场前两个营业日；与课程总览11/30的受理关系待核",
+          "deadline": "2026-12-09",
+          "deadlineLabel": "按逐场页「活动前两个营业日」推算；截止钟点未公布。",
           "reservationRequired": true,
           "registrationMethod": "マイナビ2028逐场报名、先到先得",
           "firstComeFirstServed": true,
           "availabilitySource": {
-            "label": "雇主逐场预约页",
+            "label": "雇主逐场预约与截止规则",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=113190&optNo=meQyzC"
           },
           "bookingStage": "候选／未预约",
-          "availabilityCheckedAt": "2026-11-27T09:00:19+09:00",
+          "availabilityCheckedAt": "2026-12-07T21:08:22+09:00",
           "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "本场仍显示「申し込む」，剩余人数未公布。",
-          "nextAction": "核对场次余位和大阪出行安排。"
+          "availabilityLabel": "本场显示「申し込む」；剩余人数未公布。雇主逐场页明确无需选考。",
+          "nextAction": "如参加，可在逐场预约页核对大阪线下场余位；此场无需作品集选考。"
         },
         {
           "id": "internship-proassist-osaka-web-workshop-2028::2026-12-25",
