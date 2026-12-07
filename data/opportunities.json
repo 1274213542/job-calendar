@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:39:57+09:00",
+  "updatedAt": "2026-12-07T10:43:49+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -13684,6 +13684,131 @@
         }
       ],
       "checkedAt": "2026-12-07T10:39:57+09:00",
+      "status": "公开招聘／活动信息"
+    },
+    {
+      "id": "briefing-juice-design-students-online-2028",
+      "company": "株式会社Juice",
+      "title": "面向美术与设计学生的线上公司说明会",
+      "category": "activity",
+      "subtype": "设计学生线上说明会",
+      "location": "线上 Zoom",
+      "intro": "介绍角色IP、娱乐内容及体验企划业务，面向美术、设计、艺术学生。",
+      "description": "每场17:00–18:00（日本时间）。同一时段在列表中同时标为东京与WEB，正文确认均为线上。",
+      "statusDetail": "四个候选日期列有预约入口，未披露剩余名额。",
+      "nextAction": "在同一网页选一场预约，入场信息由主办方在预约后另行通知。",
+      "notes": "服装自由，准备联网设备和笔记用具。",
+      "sources": [
+        {
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=292343&optNo=dq81lC",
+          "label": "株式会社Juice刊载的设计学生说明会与选场入口"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-juice-design-students-online-2028::2026-12-17T17:00",
+          "eventStart": "2026-12-17T17:00",
+          "eventEnd": "2026-12-17T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在マイナビ2028当期说明会页选一个场次预约。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "公司未公开统一预约截止。",
+          "firstComeFirstServed": null,
+          "availabilityState": "application_link_listed",
+          "availabilityLabel": "公司列出可选场次与预约入口，实际剩余名额未披露。",
+          "availabilityCheckedAt": "2026-12-07T10:43:49+09:00",
+          "availabilitySource": {
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=292343&optNo=dq81lC",
+            "label": "株式会社Juice刊载的设计学生说明会与选场入口"
+          },
+          "nextAction": "选定一场后，通过该入口预约；公司随后发送入场案内。"
+        },
+        {
+          "id": "briefing-juice-design-students-online-2028::2027-01-19T17:00",
+          "eventStart": "2027-01-19T17:00",
+          "eventEnd": "2027-01-19T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在マイナビ2028当期说明会页选一个场次预约。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "公司未公开统一预约截止。",
+          "firstComeFirstServed": null,
+          "availabilityState": "application_link_listed",
+          "availabilityLabel": "公司列出可选场次与预约入口，实际剩余名额未披露。",
+          "availabilityCheckedAt": "2026-12-07T10:43:49+09:00",
+          "availabilitySource": {
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=292343&optNo=dq81lC",
+            "label": "株式会社Juice刊载的设计学生说明会与选场入口"
+          },
+          "nextAction": "选定一场后，通过该入口预约；公司随后发送入场案内。"
+        },
+        {
+          "id": "briefing-juice-design-students-online-2028::2027-01-28T17:00",
+          "eventStart": "2027-01-28T17:00",
+          "eventEnd": "2027-01-28T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在マイナビ2028当期说明会页选一个场次预约。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "公司未公开统一预约截止。",
+          "firstComeFirstServed": null,
+          "availabilityState": "application_link_listed",
+          "availabilityLabel": "公司列出可选场次与预约入口，实际剩余名额未披露。",
+          "availabilityCheckedAt": "2026-12-07T10:43:49+09:00",
+          "availabilitySource": {
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=292343&optNo=dq81lC",
+            "label": "株式会社Juice刊载的设计学生说明会与选场入口"
+          },
+          "nextAction": "选定一场后，通过该入口预约；公司随后发送入场案内。"
+        },
+        {
+          "id": "briefing-juice-design-students-online-2028::2027-02-03T17:00",
+          "eventStart": "2027-02-03T17:00",
+          "eventEnd": "2027-02-03T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "在マイナビ2028当期说明会页选一个场次预约。",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "公司未公开统一预约截止。",
+          "firstComeFirstServed": null,
+          "availabilityState": "application_link_listed",
+          "availabilityLabel": "公司列出可选场次与预约入口，实际剩余名额未披露。",
+          "availabilityCheckedAt": "2026-12-07T10:43:49+09:00",
+          "availabilitySource": {
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=292343&optNo=dq81lC",
+            "label": "株式会社Juice刊载的设计学生说明会与选场入口"
+          },
+          "nextAction": "选定一场后，通过该入口预约；公司随后发送入场案内。"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-17T17:00",
+          "endDate": "2026-12-17T18:00",
+          "label": "设计学生线上公司说明会｜Zoom"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-19T17:00",
+          "endDate": "2027-01-19T18:00",
+          "label": "设计学生线上公司说明会｜Zoom"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-28T17:00",
+          "endDate": "2027-01-28T18:00",
+          "label": "设计学生线上公司说明会｜Zoom"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-03T17:00",
+          "endDate": "2027-02-03T18:00",
+          "label": "设计学生线上公司说明会｜Zoom"
+        }
+      ],
+      "checkedAt": "2026-12-07T10:43:49+09:00",
       "status": "公开招聘／活动信息"
     }
   ],

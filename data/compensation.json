@@ -8557,7 +8557,7 @@
           "scope": "该法人公开的本届岗位／募集要项。",
           "monthly": "月薪275,000日元，已包含固定加班费。",
           "annual": "月薪×12为3,300,000日元，未计额外发放。",
-          "overtime": "含每月30小时固定加班费52,216日元；超出另付。实际月均加班未核。",
+          "overtime": "含每月30小时固定加班费52,216日元，超过另付。転職会議全公司员工自报样本平均每月30.7小时，未按新卒UI岗分列。",
           "benefits": "东京品川、大阪。9:30–18:30，休息1小时；UI岗在宅政策未核。",
           "bonus": "当前岗位资料未列奖金金额。",
           "intern": null,
@@ -8570,6 +8570,10 @@
             {
               "label": "28卒正式申请表",
               "url": "https://public.n-ats.hrmos.co/hexadrive/jobs/2324479844725493760/apply"
+            },
+            {
+              "url": "https://jobtalk.jp/companies/57874/answers",
+              "label": "転職会議｜公司整体员工自报加班统计"
             }
           ],
           "sortValues": {
@@ -8582,12 +8586,17 @@
         }
       ],
       "employeeReviews": {
-        "status": "unverified",
+        "status": "public_summary",
         "checkedAt": "2026-12-07",
         "rating": null,
-        "summary": "尚无经核实的该岗位员工评价。",
-        "sources": [],
-        "limitations": "公司的课程介绍及制度不用于推断员工体验。"
+        "summary": "転職会議显示，公司整体受访者自报每月平均加班30.7小时。",
+        "sources": [
+          {
+            "url": "https://jobtalk.jp/companies/57874/answers",
+            "label": "転職会議｜公司整体员工自报加班统计"
+          }
+        ],
+        "limitations": "统计跨部门，未区分职级或UI岗位。"
       }
     },
     {
@@ -8602,7 +8611,7 @@
           "scope": "该法人公开的本届岗位／募集要项。",
           "monthly": "修士月薪330,000日元以上，含确定缴费养老金可出资额。",
           "annual": "月薪×12为3,960,000日元以上，奖金另计。",
-          "overtime": "有时间外劳动津贴，未核到固定时数、岗位实际加班。",
+          "overtime": "员工领取时间外劳动津贴，官方未披露固定加班时数。転職会議全公司员工自报样本平均每月26.1小时，未按新卒UI岗分列。",
           "benefits": "东京（新宿、涩谷）或大阪。入职培训期须到办公室，公司有在宅制度、准备一次金及在宅津贴。日标准劳动7.5小时。",
           "bonus": "通常一年两次，首年一次（12月），金额未知。",
           "intern": null,
@@ -8615,6 +8624,10 @@
             {
               "label": "当届公开入口",
               "url": "https://www.jp.square-enix.com/recruit/fresh/"
+            },
+            {
+              "url": "https://jobtalk.jp/companies/370820/answers/8967693",
+              "label": "転職会議｜公司整体员工自报加班统计"
             }
           ],
           "sortValues": {
@@ -8627,16 +8640,21 @@
         }
       ],
       "employeeReviews": {
-        "status": "unverified",
+        "status": "public_summary",
         "checkedAt": "2026-12-07",
         "rating": null,
-        "summary": "尚无经核实的该岗位员工评价。",
-        "sources": [],
-        "limitations": "公司的课程介绍及制度不用于推断员工体验。"
+        "summary": "転職会議显示，公司整体受访者自报每月平均加班26.1小时。",
+        "sources": [
+          {
+            "url": "https://jobtalk.jp/companies/370820/answers/8967693",
+            "label": "転職会議｜公司整体员工自报加班统计"
+          }
+        ],
+        "limitations": "统计跨部门，未区分职级或UI岗位。"
       }
     }
   ],
-  "updatedAt": "2026-12-07T10:39:57+09:00",
+  "updatedAt": "2026-12-07T10:43:49+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
