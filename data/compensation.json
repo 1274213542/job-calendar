@@ -8652,9 +8652,54 @@
         ],
         "limitations": "统计跨部门，未区分职级或UI岗位。"
       }
+    },
+    {
+      "name": "Studio51株式会社",
+      "aliases": [
+        "Studio51",
+        "スタジオ51"
+      ],
+      "roles": [
+        {
+          "role": "28卒游戏 UI／2D 设计师",
+          "scope": "公司岗位页面向2028年3月预计毕业者。正社员，有试用期。",
+          "monthly": "230,000日元，基本工资205,900日元，加15小时固定加班费24,100日元。",
+          "annual": "月薪×12为2,760,000日元，未含奖金与其他津贴。",
+          "bonus": "每年1月发放一次，限连续正式雇佣满一年者。",
+          "overtime": "含15小时固定加班费24,100日元，每年10月调薪时固定时数可能变化。公司在岗位页写实际平均约20小时/月，未注明只统计新卒或UI职位。",
+          "benefits": "新宿现场办公地址，10:00–19:00。交通每月上限25,000日元，另有规定津贴；在宅制度未核实。",
+          "intern": null,
+          "checkedAt": "2026-12-07",
+          "sources": [
+            {
+              "label": "公司28卒2D与UI岗位要项",
+              "url": "https://studio51.co.jp/recruit/10851/"
+            },
+            {
+              "label": "该岗位正式申请表",
+              "url": "https://studio51.co.jp/entry/?entryid=10851"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 230000,
+            "annualJPY": 2760000,
+            "monthlyLabel": "新卒税前月薪",
+            "annualLabel": "月薪×12、未含奖金",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "unverified",
+        "checkedAt": "2026-12-07",
+        "rating": null,
+        "summary": "尚无经核实的UI岗员工自评。",
+        "sources": [],
+        "limitations": "公司公布的平均加班另列。"
+      }
     }
   ],
-  "updatedAt": "2026-12-07T10:43:49+09:00",
+  "updatedAt": "2026-12-07T10:48:59+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",

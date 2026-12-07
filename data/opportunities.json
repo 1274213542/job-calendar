@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:43:49+09:00",
+  "updatedAt": "2026-12-07T10:48:59+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -13809,6 +13809,32 @@
         }
       ],
       "checkedAt": "2026-12-07T10:43:49+09:00",
+      "status": "公开招聘／活动信息"
+    },
+    {
+      "id": "selection-studio51-game-ui-2d-2028",
+      "company": "Studio51株式会社",
+      "title": "28卒游戏 UI／2D 设计师",
+      "category": "selection",
+      "subtype": "新卒本选考",
+      "location": "东京新宿区築地町9番地3，毛利ビル。",
+      "intro": "制作游戏界面、界面部件和角色、物品等2D素材，工作覆盖UI与其他2D制作。",
+      "description": "接受2028年3月预计毕业者。企业逐职种列出的2D/UI材料为作品集等，未指定强制人物或静物素描。",
+      "statusDetail": "公司该岗位页发布日期元数据为12/2，正式应聘表已公开。未披露截止或各方向工作占比。",
+      "nextAction": "在职位专用表提交履历书与作品集；超过50MB的作品用无密码可访问的URL，多链接逐行填写。",
+      "notes": "书审通过后一次面试、二次面试，再决定内定。税前月薪23万日元，含15小时固定加班费；公司记载实际平均约20小时/月，在宅制度未核实。",
+      "sources": [
+        {
+          "label": "公司28卒2D与UI岗位要项",
+          "url": "https://studio51.co.jp/recruit/10851/"
+        },
+        {
+          "label": "该岗位正式申请表",
+          "url": "https://studio51.co.jp/entry/?entryid=10851"
+        }
+      ],
+      "milestones": [],
+      "checkedAt": "2026-12-07T10:48:59+09:00",
       "status": "公开招聘／活动信息"
     }
   ],
