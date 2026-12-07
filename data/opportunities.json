@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:48:59+09:00",
+  "updatedAt": "2026-12-07T15:15:28+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -8414,8 +8414,8 @@
       "statusDetail": "已核公开项目与报名入口，个人未申请。",
       "intro": "丰田自动织机业务包括叉车与物流设备、汽车与零件和纺织机械；车辆团队参与 RAV4 设计开发。",
       "description": "爱知公司设施线下，约10人。面向2028届设计系学生，构思、概念讨论、课题实作、发表与员工反馈。UI、造型及当期课题细节未公布。",
-      "nextAction": "先从 OneCareer 预登记并等公司引导，再到 MyPage 提交 ES 与作品集。该平台截止与公司材料时限分别核对。",
-      "notes": "交通和住宿按公司规定支付；实习报酬未公布。2026年入职参考：修士¥312,000/月，奖金每年两次。",
+      "nextAction": "OneCareer 预登记 1/4 23:59 截止。公司公布正式 ES 截止为 1/5，未公布钟点；另须按公司指引提交 PDF 作品集。",
+      "notes": "本课程无报酬，交通费及住宿按公司规定提供。2026年入职参考：修士¥312,000/月，奖金每年两次。",
       "checkedAt": "2026-11-16",
       "sources": [
         {
@@ -8433,6 +8433,10 @@
         {
           "label": "公司工作制度",
           "url": "https://saiyo.toyota-shokki.co.jp/environment/index"
+        },
+        {
+          "label": "企业刊载的设计职课程、报名与报酬",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=176&optNo=jQEK4"
         }
       ],
       "milestones": [
@@ -8446,6 +8450,11 @@
           "date": "2027-02-22T08:00",
           "label": "爱知线下 5 天",
           "end": "2027-02-26T18:00"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-05",
+          "label": "公司正式 ES 截止，钟点未公布；另须交 PDF 作品集"
         }
       ],
       "registrationSessions": [
@@ -8454,7 +8463,7 @@
           "eventStart": "2027-02-22T08:00",
           "eventEnd": "2027-02-26T18:00",
           "reservationRequired": true,
-          "registrationMethod": "先从 OneCareer 预登记并等公司引导，再到 MyPage 提交 ES 与作品集。该平台截止与公司材料时限分别核对。",
+          "registrationMethod": "OneCareer 预登记 1/4 23:59 截止。公司公布正式 ES 截止为 1/5，未公布钟点；另须按公司指引提交 PDF 作品集。",
           "opensAt": null,
           "deadline": "2027-01-04T23:59",
           "deadlineLabel": "OneCareer 预登记截止",
@@ -8468,7 +8477,7 @@
           },
           "bookingStage": "候选／未申请",
           "format": "爱知线下",
-          "nextAction": "先从 OneCareer 预登记并等公司引导，再到 MyPage 提交 ES 与作品集。该平台截止与公司材料时限分别核对。"
+          "nextAction": "OneCareer 预登记 1/4 23:59 截止。公司公布正式 ES 截止为 1/5，未公布钟点；另须按公司指引提交 PDF 作品集。"
         }
       ]
     },
@@ -11048,8 +11057,8 @@
       "checkedAt": "2026-11-28T10:01:34+09:00",
       "description": "28卒设计相关学生及修士。设计向小组做面向实际用户的纸品商品企划、设计和发表。",
       "intro": "28卒设计相关学生及修士。设计向小组做面向实际用户的纸品商品企划、设计和发表。",
-      "statusDetail": "逐场页显示「申し込む」，只注明营业方向已满，设计余位及图文材料截止未公布。",
-      "nextAction": "从1/28–29逐场页选设计方向，收到ES后提交书审，入选后带作品集。",
+      "statusDetail": "1/28–29 场次的预约栏显示「満員」；备注仅明确营业职满员。设计职余位及单独入口未公布。",
+      "nextAction": "等待公司重新开放该场、追加场次或公布设计职单独入口。开放时先预约、交 ES，入选后携带作品集。",
       "notes": "1/28 13–18及19–21交流晚餐；1/29 09–17。申请先交ES，公开流程未列面试，作品集在入选后携带。供餐宿，双程交通费按凭证处理，现金报酬未核。",
       "sources": [
         {
@@ -11082,19 +11091,19 @@
           "eventEnd": "2027-01-29T17:00",
           "format": "岐阜美浓市御手洗23，集团总部",
           "reservationRequired": true,
-          "registrationMethod": "从1/28–29逐场页选设计方向，收到ES后提交书审，入选后带作品集。",
+          "registrationMethod": "场次开放时先预约报名，收到公司发出的 ES 后提交书审。",
           "opensAt": null,
           "deadline": null,
           "firstComeFirstServed": false,
-          "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "逐场页显示「申し込む」，只注明营业方向已满，设计余位及图文材料截止未公布。",
-          "availabilityCheckedAt": "2026-11-28T10:01:34+09:00",
+          "availabilityState": "registration_unavailable_design_seats_unknown",
+          "availabilityLabel": "1/28–29 场次的预约栏显示「満員」；备注仅明确营业职满员。设计职余位及单独入口未公布。",
+          "availabilityCheckedAt": "2026-12-07T15:15:28+09:00",
           "availabilitySource": {
             "label": "雇主1/28–29设计／营业分支登记",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=113081&optNo=QlOLtC"
           },
           "bookingStage": "候选／未预约",
-          "nextAction": "从1/28–29逐场页选设计方向，收到ES后提交书审，入选后带作品集。"
+          "nextAction": "等待公司重新开放该场、追加场次或公布设计职单独入口。开放时先预约、交 ES，入选后携带作品集。"
         }
       ]
     },
