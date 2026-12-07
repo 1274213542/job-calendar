@@ -8446,9 +8446,197 @@
         ],
         "limitations": "企业刊载访谈，设计岗独立评分和实测加班未知。"
       }
+    },
+    {
+      "name": "株式会社GK設計",
+      "aliases": [
+        "GK設計",
+        "GK Sekkei"
+      ],
+      "roles": [
+        {
+          "role": "公共设计研修",
+          "scope": "该法人公开的本届岗位／募集要项。",
+          "monthly": "28卒修士月薪未公开。",
+          "annual": "未核实。",
+          "overtime": "固定加班与员工月均加班均未核实。",
+          "benefits": "研修在东京线下，正式设计岗在宅政策未核实。",
+          "bonus": "未核实。",
+          "intern": "研修报酬未列；交通实费半额，远方住宿实费半额、每晚上限5,000日元。",
+          "checkedAt": "2026-12-07",
+          "sources": [
+            {
+              "label": "公司官网｜正在募集中",
+              "url": "https://www.gk-design.co.jp/sekkei/news_202301.html"
+            },
+            {
+              "label": "募集要项",
+              "url": "https://www.gk-design.co.jp/sekkei/download/2027-gk-she-jisuchudentosemina-an-nei-1.pdf"
+            },
+            {
+              "label": "公司指定 ES",
+              "url": "https://www.gk-design.co.jp/sekkei/download/2027gk-she-jisuchudentoseminaentorishito.pdf"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": null,
+            "annualJPY": null,
+            "monthlyLabel": "新卒月薪",
+            "annualLabel": "月薪×12，未含奖金",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "unverified",
+        "checkedAt": "2026-12-07",
+        "rating": null,
+        "summary": "尚无经核实的该岗位员工评价。",
+        "sources": [],
+        "limitations": "公司的课程介绍及制度不用于推断员工体验。"
+      }
+    },
+    {
+      "name": "株式会社GKインダストリアルデザイン",
+      "aliases": [
+        "GK Industrial Design",
+        "GKインダストリアルデザイン"
+      ],
+      "roles": [
+        {
+          "role": "产品设计研修",
+          "scope": "该法人公开的本届岗位／募集要项。",
+          "monthly": "28卒修士月薪未核实。",
+          "annual": "未核实。",
+          "overtime": "固定加班与员工月均加班均未核实。",
+          "benefits": "研修为东京线下，正式岗位在宅政策待核。",
+          "bonus": "未核实。",
+          "intern": "研修工资未列；交通实费半额，远方住宿每晚上限10,000日元。",
+          "checkedAt": "2026-12-07",
+          "sources": [
+            {
+              "label": "公司公告及 ES 下载",
+              "url": "https://gkid.co.jp/contents/2026/11/studentseminar2027/"
+            },
+            {
+              "label": "公司募集要项",
+              "url": "https://gkid.co.jp/contents/wp-content/uploads/2026/11/2027_GKID_StudentSeminar_Info.pdf"
+            },
+            {
+              "label": "集团分社要项",
+              "url": "https://www.gk-design.co.jp/wp/wp-content/uploads/2026/11/b7f97f29a921e878b159936349c344d9.pdf#page=9"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": null,
+            "annualJPY": null,
+            "monthlyLabel": "新卒月薪",
+            "annualLabel": "月薪×12，未含奖金",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "unverified",
+        "checkedAt": "2026-12-07",
+        "rating": null,
+        "summary": "尚无经核实的该岗位员工评价。",
+        "sources": [],
+        "limitations": "公司的课程介绍及制度不用于推断员工体验。"
+      }
+    },
+    {
+      "name": "株式会社ヘキサドライブ",
+      "aliases": [
+        "HEXADRIVE",
+        "ヘキサドライブ"
+      ],
+      "roles": [
+        {
+          "role": "新卒 UI Artist",
+          "scope": "该法人公开的本届岗位／募集要项。",
+          "monthly": "月薪275,000日元，已包含固定加班费。",
+          "annual": "月薪×12为3,300,000日元，未计额外发放。",
+          "overtime": "含每月30小时固定加班费52,216日元；超出另付。实际月均加班未核。",
+          "benefits": "东京品川、大阪。9:30–18:30，休息1小时；UI岗在宅政策未核。",
+          "bonus": "当前岗位资料未列奖金金额。",
+          "intern": null,
+          "checkedAt": "2026-12-07",
+          "sources": [
+            {
+              "label": "新卒 Artist 募集要项",
+              "url": "https://hexadrive.jp/recruit/joblist/recent-artist/"
+            },
+            {
+              "label": "28卒正式申请表",
+              "url": "https://public.n-ats.hrmos.co/hexadrive/jobs/2324479844725493760/apply"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 275000,
+            "annualJPY": 3300000,
+            "monthlyLabel": "新卒月薪",
+            "annualLabel": "月薪×12，未含奖金",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "unverified",
+        "checkedAt": "2026-12-07",
+        "rating": null,
+        "summary": "尚无经核实的该岗位员工评价。",
+        "sources": [],
+        "limitations": "公司的课程介绍及制度不用于推断员工体验。"
+      }
+    },
+    {
+      "name": "株式会社スクウェア・エニックス",
+      "aliases": [
+        "SQUARE ENIX",
+        "スクウェア・エニックス"
+      ],
+      "roles": [
+        {
+          "role": "28卒 2D Artist／UI",
+          "scope": "该法人公开的本届岗位／募集要项。",
+          "monthly": "修士月薪330,000日元以上，含确定缴费养老金可出资额。",
+          "annual": "月薪×12为3,960,000日元以上，奖金另计。",
+          "overtime": "有时间外劳动津贴，未核到固定时数、岗位实际加班。",
+          "benefits": "东京（新宿、涩谷）或大阪。入职培训期须到办公室，公司有在宅制度、准备一次金及在宅津贴。日标准劳动7.5小时。",
+          "bonus": "通常一年两次，首年一次（12月），金额未知。",
+          "intern": null,
+          "checkedAt": "2026-12-07",
+          "sources": [
+            {
+              "label": "28卒2D Artist及待遇",
+              "url": "https://www.jp.square-enix.com/recruit/fresh/recruitment/jobtype/artist2028.html"
+            },
+            {
+              "label": "当届公开入口",
+              "url": "https://www.jp.square-enix.com/recruit/fresh/"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 330000,
+            "annualJPY": 3960000,
+            "monthlyLabel": "新卒月薪",
+            "annualLabel": "月薪×12，未含奖金",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "unverified",
+        "checkedAt": "2026-12-07",
+        "rating": null,
+        "summary": "尚无经核实的该岗位员工评价。",
+        "sources": [],
+        "limitations": "公司的课程介绍及制度不用于推断员工体验。"
+      }
     }
   ],
-  "updatedAt": "2026-12-07T09:14:03+09:00",
+  "updatedAt": "2026-12-07T10:39:57+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",

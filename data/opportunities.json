@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:14:03+09:00",
+  "updatedAt": "2026-12-07T10:39:57+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -8047,8 +8047,8 @@
       "intro": "为玩具和角色商品做企划、包装、说明书、推广和数字内容。",
       "description": "平面方向为包装、印刷、广告与视觉设计。Web方向以网站制作和编码为主。两方向共享入口，可并报；最终配属综合决定。",
       "nextAction": "12/14之后从官方一般选考入口申请。公司后续发资料提交入口，准备带照片的履历、自己PR及作品集。4/30 23:59截止。",
-      "notes": "修士税前月薪257,200日元，奖金每年两次按业绩；部分员工可在宅，新人适用和实际工时未核实。",
-      "checkedAt": "2026-12-02",
+      "notes": "修士税前月薪257,200日元，奖金每年两次按业绩；部分员工可在宅，新人适用和实际工时未核实。两条招募页的选考顺序为登记、观看公司说明视频、书审、适性检查及问卷、一次面试、最终面试、内定。适用本法人Web与平面两条路线。",
+      "checkedAt": "2026-12-07T10:39:57+09:00",
       "sources": [
         {
           "label": "官方28卒募集与一般选考开放日",
@@ -13533,6 +13533,157 @@
       ],
       "checkedAt": "2026-12-07T09:14:03+09:00",
       "milestones": [],
+      "status": "公开招聘／活动信息"
+    },
+    {
+      "id": "internship-gk-sekkei-public-design-2027",
+      "company": "株式会社GK設計",
+      "title": "公共设计｜东京 4 日",
+      "category": "internship",
+      "subtype": "短期设计研修",
+      "location": "东京，高田・目白，GKデザイン機構发表室（暂定）。",
+      "statusDetail": "11/24发布，独立法人公告标示募集中。",
+      "intro": "在公共设计主题下实作。公司项目包括公共空间、标识系统和公共交通导视，本次指定课题尚未公布。",
+      "description": "2028年3月毕业，图形、产品、城市环境、建筑等设计专业，有志公共设计的学生。约10人。",
+      "nextAction": "按企业指定邮件入口提交ES，与横向 A3 最多3页的作品摘要（PDF/JPG，3MB以内）。",
+      "notes": "超额按作品摘要书审，1/15前邮件通知。未列研修前面试。须自带笔电。交通实费补半额，远地住宿实费补半额、每晚上限5,000日元。报酬未明。",
+      "sources": [
+        {
+          "label": "公司官网｜正在募集中",
+          "url": "https://www.gk-design.co.jp/sekkei/news_202301.html"
+        },
+        {
+          "label": "募集要项",
+          "url": "https://www.gk-design.co.jp/sekkei/download/2027-gk-she-jisuchudentosemina-an-nei-1.pdf"
+        },
+        {
+          "label": "公司指定 ES",
+          "url": "https://www.gk-design.co.jp/sekkei/download/2027gk-she-jisuchudentoseminaentorishito.pdf"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-05T18:00",
+          "label": "ES与作品摘要截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-16T13:00",
+          "label": "公共设计实作，首日13:00–17:30，其后三日10:00–17:30",
+          "endDate": "2027-02-19T17:30"
+        }
+      ],
+      "checkedAt": "2026-12-07T10:39:57+09:00",
+      "status": "公开招聘／活动信息"
+    },
+    {
+      "id": "internship-gk-industrial-product-design-2027",
+      "company": "株式会社GKインダストリアルデザイン",
+      "title": "产品设计｜东京 3 日",
+      "category": "internship",
+      "subtype": "短期设计研修（与招聘衔接）",
+      "location": "东京，高田・目白，GKデザイン機構发表室。",
+      "statusDetail": "11/24发布，公布正式申报方式与作品摘要标准。",
+      "intro": "按课题开展产品设计并发表，研修期间还举行作品集面谈。",
+      "description": "限在日学生，2028年3月毕业、有意当年4月入职该法人，希望从事产品设计，具备Adobe与3D软件基本操作。约10人。",
+      "nextAction": "邮件提交指定ES及横向A3一页作品摘要（PDF/JPG，最大约3MB，左侧留约30mm装订位）。",
+      "notes": "超额按摘要选拔，截止后约一周通知。须带笔电及完整作品集。交通实费补半额，远地住宿每晚上限10,000日元。研修工资未公布。",
+      "sources": [
+        {
+          "label": "公司公告及 ES 下载",
+          "url": "https://gkid.co.jp/contents/2026/11/studentseminar2027/"
+        },
+        {
+          "label": "公司募集要项",
+          "url": "https://gkid.co.jp/contents/wp-content/uploads/2026/11/2027_GKID_StudentSeminar_Info.pdf"
+        },
+        {
+          "label": "集团分社要项",
+          "url": "https://www.gk-design.co.jp/wp/wp-content/uploads/2026/11/b7f97f29a921e878b159936349c344d9.pdf#page=9"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-02-01T17:00",
+          "label": "ES与作品摘要截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-03T10:00",
+          "label": "产品设计研修，三天均为10:00–17:30",
+          "endDate": "2027-03-05T17:30"
+        }
+      ],
+      "checkedAt": "2026-12-07T10:39:57+09:00",
+      "status": "公开招聘／活动信息"
+    },
+    {
+      "id": "selection-hexadrive-game-ui-artist-2028",
+      "company": "株式会社ヘキサドライブ",
+      "title": "28卒游戏 UI Artist",
+      "category": "selection",
+      "subtype": "新卒本选考",
+      "location": "东京品川（港区港南2-12-33）或大阪本社，可在表单选希望地点。",
+      "statusDetail": "28卒正式应聘表公开，逐项填写可选 UI アーティスト。",
+      "intro": "制作符合游戏操作、呈现信息和美术风格的游戏界面。",
+      "description": "履历与作品集必交，可用普通图像、PDF及视频等格式；生成AI直接输出的图像／视频作为最终成果不计入评价，辅助使用需说明。",
+      "nextAction": "从正式表单选择 UI アーティスト、希望地点，并按指示准备履历与作品。官方未列统一截止。",
+      "notes": "书审、适性检查与第一次选考、第二次选考、内定。月薪275,000日元，含30小时固定加班费52,216日元；超过另付。",
+      "sources": [
+        {
+          "label": "新卒 Artist 募集要项",
+          "url": "https://hexadrive.jp/recruit/joblist/recent-artist/"
+        },
+        {
+          "label": "28卒正式申请表",
+          "url": "https://public.n-ats.hrmos.co/hexadrive/jobs/2324479844725493760/apply"
+        }
+      ],
+      "milestones": [],
+      "checkedAt": "2026-12-07T10:39:57+09:00",
+      "status": "公开招聘／活动信息"
+    },
+    {
+      "id": "selection-square-enix-2d-artist-ui-2028",
+      "company": "株式会社スクウェア・エニックス",
+      "title": "28卒 2D Artist｜游戏 UI 方向",
+      "category": "selection",
+      "subtype": "新卒本选考（接受预登记）",
+      "location": "东京（新宿、涩谷）或大阪，最终配属另行确定。",
+      "statusDetail": "12/1公开当届要项。12/7仅可预登记，公司定于12/10开始受理正式Entry，各职种开放期不同。",
+      "intro": "在2D Artist的UI方向，设计便于玩家理解信息和直接操作的游戏画面。",
+      "description": "2028年3月之前毕业的修士在资格范围内；岗位与其他正式职种不可并报，选职后不可更改。",
+      "nextAction": "可先预登记；12/10起回MyPage查看2D Artist的选职、ES、课题要求与截止。公司不接受同届重复报名或跨职种并报。",
+      "notes": "需多次面试。修士月薪33万日元以上，含确定缴费养老金可出资额。入社初期须到办公室；公司设在宅制度及津贴。",
+      "sources": [
+        {
+          "label": "28卒2D Artist及待遇",
+          "url": "https://www.jp.square-enix.com/recruit/fresh/recruitment/jobtype/artist2028.html"
+        },
+        {
+          "label": "当届公开入口",
+          "url": "https://www.jp.square-enix.com/recruit/fresh/"
+        },
+        {
+          "label": "28卒正式Entry开放时间及复投限制",
+          "url": "https://square-enix-recruit.snar.jp/jobboard/detail.aspx?id=G_2Tg6jfKZ4"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2026-12-01",
+          "label": "当届募集资料发布（正式ES窗口待MyPage通知）"
+        },
+        {
+          "type": "open",
+          "date": "2026-12-10",
+          "label": "公司正式Entry开始，各职种受理期不同；UI具体日期待核"
+        }
+      ],
+      "checkedAt": "2026-12-07T10:39:57+09:00",
       "status": "公开招聘／活动信息"
     }
   ],
