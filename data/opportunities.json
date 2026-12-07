@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:15:17+09:00",
+  "updatedAt": "2026-12-07T09:14:03+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -4745,9 +4745,9 @@
       "company": "博報堂",
       "title": "28卒 博报堂本体设计师选考",
       "category": "selection",
-      "subtype": "本选考（已公布开放日期）",
+      "subtype": "新卒本选考（已开放）",
       "description": "无就职经验，至2028年3月获修士等学位，国籍不限。要求具体设计表达，UI为可选专长之一。",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-12-07T09:14:03+09:00",
       "sources": [
         {
           "label": "博报堂本体设计师正式选考",
@@ -4767,9 +4767,10 @@
         }
       ],
       "status": "公开招聘／活动信息",
-      "statusDetail": "11月4日核实企业或主办方的公开募集信息。",
-      "notes": "12月7日开放，未公布钟点。材料含ES、指定课题、作品集及技术能力材料。",
-      "intro": "本项目招聘博報堂本体设计师，岗位面向28卒设计人才与应届求职者。"
+      "statusDetail": "公司已开放28卒设计师正式选考。",
+      "notes": "ES与课题提交截止2027/1/7正午。一次书审为1月上旬至下旬，二次实技和适性检查为2月上旬至下旬，最终面试为3月上旬。博報堂本体设计岗位与集团其他法人及说明会分别登记。",
+      "intro": "本项目招聘博報堂本体设计师，岗位面向28卒设计人才与应届求职者。",
+      "nextAction": "登录博報堂 MyPage，按设计师入口提交ES、指定课题与作品集、技术技能材料。"
     },
     {
       "id": "selection-wdb-aptitude-20261112",
@@ -13462,6 +13463,77 @@
           "label": "本批设计职ES提交截止（日本时间）"
         }
       ]
+    },
+    {
+      "id": "selection-fenrir-designer-2028-osaka",
+      "company": "フェンリル株式会社",
+      "title": "28卒 App 与 Web UIUX设计师",
+      "category": "selection",
+      "subtype": "新卒本选考",
+      "location": "大阪本社（大阪市北区大深町3-1，グランフロント大阪タワーB 14F），可混合办公。",
+      "statusDetail": "28卒招聘入口已开放。仅大阪配属，可在公司认可的地点远程工作。",
+      "intro": "负责手机App和网页的用户需求整理、信息架构、界面与视觉设计、原型制作。与UX顾问、开发及策划团队合作。",
+      "description": "2028年毕业的修士可报，设计学在对象内。公司欢迎具备信息设计、UI设计、HCD、用户调研及Figma等工具经验的申请者。",
+      "nextAction": "从HRMOS填写登记资料，上传作品集等材料，单个文件最大30MB、最多4件，也可提交无需密码的网站或网盘链接。",
+      "notes": "LabBase路径为非正式面谈、Web应聘、书审、线上一面、大阪本社现场终面及内定。LabBase受付为12/1至2027/6/30，HRMOS未标统一截止。",
+      "sources": [
+        {
+          "label": "フェンリル 28卒デザイナー募集要項",
+          "url": "https://hrmos.co/pages/fenrir/jobs/fr28_des"
+        },
+        {
+          "label": "HRMOS 公開応募フォーム",
+          "url": "https://hrmos.co/pages/fenrir/jobs/fr28_des/apply"
+        },
+        {
+          "label": "会社掲載の配属・受付期間・選考フロー",
+          "url": "https://compass.labbase.jp/company/1205/recruit/61502"
+        }
+      ],
+      "checkedAt": "2026-12-07T09:14:03+09:00",
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2026-12-01",
+          "label": "LabBase受理开始"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-06-30",
+          "label": "LabBase受理截止（未公布钟点）"
+        }
+      ],
+      "status": "公开招聘／活动信息"
+    },
+    {
+      "id": "internship-sakura-paxx-packaging-design-1day-2028",
+      "company": "サクラパックス株式会社",
+      "title": "包装开发设计 1Day｜线上",
+      "category": "internship",
+      "subtype": "短期工作体验／免筛选备选",
+      "location": "线上 Zoom；正式设计岗工作地点为富山或石川。",
+      "statusDetail": "12月课程的具体日期、报名截止及余位待公司通知。",
+      "intro": "包装开发设计师介绍工作后，参加两次虚拟包装结构设计练习，最后提问并获得个别反馈。",
+      "description": "面向包含修士一年级在内的学生。无书审、作品集审查或面试，先到先得；无报酬。课程页预定10至12月每月一场。",
+      "nextAction": "先参加共通线上说明会，并按会后问卷及公司通知另行登记包装设计体验。12/11与12/24的前置说明会均在14:00–16:00，要求开摄像头。",
+      "notes": "1/8、1/22虽另有前置说明会，已超出当前设计体验公布时段。平台通用截止为2027/2/28；12月设计体验独立截止未明。",
+      "sources": [
+        {
+          "label": "公司刊载的包装开发设计课程",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=215033&optNo=oRT-Q"
+        },
+        {
+          "label": "前置说明会日期及要求",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=215033&optNo=0vzB1C"
+        },
+        {
+          "label": "公司28卒参加流程",
+          "url": "https://recruit.sakura-paxx.co.jp/news/detail.php?id=732"
+        }
+      ],
+      "checkedAt": "2026-12-07T09:14:03+09:00",
+      "milestones": [],
+      "status": "公开招聘／活动信息"
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",

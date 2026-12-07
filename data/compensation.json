@@ -8344,9 +8344,111 @@
         ],
         "limitations": "跨职种投稿，设计新人的样本量与个人体验待核。"
       }
+    },
+    {
+      "name": "フェンリル株式会社",
+      "aliases": [
+        "Fenrir"
+      ],
+      "roles": [
+        {
+          "role": "28卒大阪配属 UIUX设计师",
+          "scope": "正社员；新卒修士可。",
+          "monthly": "月薪245,000日元，含基本工资240,000与在宅津贴5,000。",
+          "annual": "月薪×12为2,940,000日元。按入社4月至次年3月、包含前6个月支持津贴试算为3,184,800日元，未计奖金及其他加班费。",
+          "bonus": "成果评价影响奖金，岗位页未公示金额。",
+          "overtime": "入社4–9月另支40,800日元/月，对应20小时加班费；10月起按实际支付。岗位实际月均加班未公开。",
+          "benefits": "大阪配属，可任选在办公室或家中工作，其他工作地点须公司认可；弹性制、7.5小时/日、年休125日。",
+          "intern": null,
+          "checkedAt": "2026-12-07",
+          "sources": [
+            {
+              "label": "フェンリル 28卒デザイナー募集要項",
+              "url": "https://hrmos.co/pages/fenrir/jobs/fr28_des"
+            },
+            {
+              "label": "会社掲載の配属・受付期間・選考フロー",
+              "url": "https://compass.labbase.jp/company/1205/recruit/61502"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 245000,
+            "annualJPY": 2940000,
+            "monthlyLabel": "新卒月薪含在宅津贴",
+            "annualLabel": "12个月月薪，不含其他津贴与奖金",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-07",
+        "status": "public_summary",
+        "rating": null,
+        "summary": "公司采访的一位年轻设计师提到，从Android适配与设计测试做起，后来负责需求、线框及客户沟通。提案有时要从头来过，向前辈请教能得到帮助。",
+        "sources": [
+          {
+            "label": "会社公開の若手デザイナーインタビュー",
+            "url": "https://www.wantedly.com/companies/fenrir/post_articles/924240"
+          }
+        ],
+        "limitations": "公司发布的个人访谈；无本岗位独立员工评分或实测月均加班资料。"
+      }
+    },
+    {
+      "name": "サクラパックス株式会社",
+      "aliases": [
+        "サクラパックス"
+      ],
+      "roles": [
+        {
+          "role": "包装开发／设计职",
+          "scope": "富山或石川；岗位要项工资针对大学卒，修士未公示。",
+          "monthly": "本科月薪233,000日元，募集要项列为基本薪。另一份FAQ列220,000日元，修士待遇待核。",
+          "annual": "按本科岗位表×12为2,796,000日元，奖金另计。修士实际年薪未公开。",
+          "bonus": "奖金每年2次，金额未公开。",
+          "overtime": "公司披露2025年度全社平均每月22.5小时，设计部未单列。",
+          "benefits": "8:15–17:15，岗位要项年休115天。设计岗在宅制度未核。",
+          "intern": "1Day线上课程不发报酬。",
+          "checkedAt": "2026-12-07",
+          "sources": [
+            {
+              "label": "全职设计岗位募集要项",
+              "url": "https://recruit.sakura-paxx.co.jp/job/"
+            },
+            {
+              "label": "全社2025年度劳动数据",
+              "url": "https://job.mynavi.jp/28/pc/search/corp215033/outline.html"
+            },
+            {
+              "label": "設計職旧FAQ",
+              "url": "https://recruit.sakura-paxx.co.jp/faq/"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 233000,
+            "annualJPY": 2796000,
+            "monthlyLabel": "本科设计岗月薪",
+            "annualLabel": "本科月薪×12，不含奖金",
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-07",
+        "status": "public_summary",
+        "summary": "公司发布的两位包装开发部员工谈到，能看到设计方案量产，同事也会一同处理设计难题。",
+        "rating": null,
+        "sources": [
+          {
+            "label": "包装开发部员工访谈",
+            "url": "https://recruit.sakura-paxx.co.jp/crosstalk/crosstalk01.php"
+          }
+        ],
+        "limitations": "企业刊载访谈，设计岗独立评分和实测加班未知。"
+      }
     }
   ],
-  "updatedAt": "2026-12-06T15:09:17+09:00",
+  "updatedAt": "2026-12-07T09:14:03+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -11260,6 +11362,58 @@
         {
           "label": "新宿Web设计中途岗位工作量参照",
           "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016082246/"
+        }
+      ]
+    },
+    "フェンリル株式会社": {
+      "tier": "consider",
+      "reason": "App与Web产品UIUX方向，配属限大阪。",
+      "business": "App、Web及数码产品设计开发",
+      "targetRole": "28卒大阪配属 UIUX设计师",
+      "pay": "月薪245,000日元，含基本工资240,000与在宅津贴5,000。",
+      "remote": "大阪配属，允许混合办公。",
+      "actualOvertime": "岗位实际月均加班未公开。",
+      "reviews": "公司采访的一位年轻设计师提到，从Android适配与设计测试做起，后来负责需求、线框及客户沟通。提案有时要从头来过，向前辈请教能得到帮助。",
+      "sources": [
+        {
+          "label": "フェンリル 28卒デザイナー募集要項",
+          "url": "https://hrmos.co/pages/fenrir/jobs/fr28_des"
+        },
+        {
+          "label": "会社掲載の配属・受付期間・選考フロー",
+          "url": "https://compass.labbase.jp/company/1205/recruit/61502"
+        },
+        {
+          "label": "会社公開の若手デザイナーインタビュー",
+          "url": "https://www.wantedly.com/companies/fenrir/post_articles/924240"
+        }
+      ]
+    },
+    "サクラパックス株式会社": {
+      "tier": "consider",
+      "reason": "线上包装设计体验，无作品集筛选，列备选。",
+      "business": "包装材料的企划、设计、制造和销售",
+      "targetRole": "包装开发设计",
+      "pay": "本科月薪233,000日元，募集要项列为基本薪。另一份FAQ列220,000日元，修士待遇待核。",
+      "remote": "设计体验在线；正式设计岗的在宅制度未核。",
+      "actualOvertime": "公司披露2025年度全社平均每月22.5小时，设计部未单列。",
+      "reviews": "公司发布的两位包装开发部员工谈到，能看到设计方案量产，同事也会一同处理设计难题。",
+      "sources": [
+        {
+          "label": "公司刊载的包装开发设计课程",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=215033&optNo=oRT-Q"
+        },
+        {
+          "label": "全职设计岗位募集要项",
+          "url": "https://recruit.sakura-paxx.co.jp/job/"
+        },
+        {
+          "label": "全社2025年度劳动数据",
+          "url": "https://job.mynavi.jp/28/pc/search/corp215033/outline.html"
+        },
+        {
+          "label": "包装开发部员工访谈",
+          "url": "https://recruit.sakura-paxx.co.jp/crosstalk/crosstalk01.php"
         }
       ]
     }
