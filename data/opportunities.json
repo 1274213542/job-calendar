@@ -7782,15 +7782,15 @@
           "opensAt": null,
           "deadline": "2026-12-08",
           "firstComeFirstServed": true,
-          "availabilityState": "full",
-          "availabilityLabel": "マイナビ逐场预约表标为「満員」。",
-          "availabilityCheckedAt": "2026-12-07T21:08:22+09:00",
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "12/8 逐场表恢复显示「申し込む」。登录后实际余位未确认。",
+          "availabilityCheckedAt": "2026-12-08T09:00:24+09:00",
           "availabilitySource": {
             "label": "雇主逐场预约页",
-            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=92606&optNo=7FPBhC"
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=92606&optNo=7FPBhC"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "本场显示满员；如页面恢复预约，再核实可用名额。"
+          "nextAction": "该场的报名入口重新显示。12/8 截止，钟点未公布；如参加可先登录核余位。"
         }
       ],
       "attendanceMode": "online"
@@ -13845,6 +13845,66 @@
       "milestones": [],
       "checkedAt": "2026-12-07T10:48:59+09:00",
       "status": "公开招聘／活动信息"
+    },
+    {
+      "id": "selection-beeworks-designer-2028",
+      "company": "ビーワークス",
+      "title": "28卒｜设计师（Web、App 与出版视觉）",
+      "category": "selection",
+      "subtype": "28卒正式招聘",
+      "status": "候选／未申请",
+      "statusDetail": "官方28卒要项明确列设计师；通过新卒2028共通MyPage登记。",
+      "intro": "出版、广告、Web、App及游戏设计制作。Web与App事例包含味之素「未来献立」，业务介绍明确服务UIUX、需求整理和跨媒介体验。",
+      "description": "2028年3月大学、大学院、高专毕业者可登记；正职工作地点东京白金高轮或神保町，另有大阪堂岛。配属与法人设计分支需以通知为准。",
+      "notes": "修士和本科月基本给253,000日元，超时及深夜等津贴另列，奖金每年2次；Flex标准日7.5小时。公司有远程制度，28卒使用条件与实际设计岗加班时长未公布。",
+      "nextAction": "从公司新卒2028共通MyPage登记后确认设计方向窗口、ES、作品集和面试要求。",
+      "checkedAt": "2026-12-08",
+      "sources": [
+        {
+          "label": "当届募集及待遇",
+          "url": "https://beeworks.co.jp/recruit/newgraduate/info/"
+        },
+        {
+          "label": "实际设计方向与公司案例",
+          "url": "https://beeworks.co.jp/recruit/newgraduate/business/"
+        },
+        {
+          "label": "新卒2028共通登记",
+          "url": "https://beeworks-recruit.snar.jp/jobboard/detail.aspx?id=fFpOGNwhGtQ"
+        },
+        {
+          "label": "公司工作制度",
+          "url": "https://beeworks.co.jp/recruit/newgraduate/culture/"
+        }
+      ],
+      "milestones": []
+    },
+    {
+      "id": "selection-ganbarion-artist-uiux-2028",
+      "company": "ガンバリオン",
+      "title": "28卒早期选考｜Artist 游戏 UIUX 方向",
+      "category": "selection",
+      "subtype": "28卒早期选考",
+      "status": "候选／未申请",
+      "statusDetail": "官方12月开放28卒早期募集，Artist业务含游戏 UIUX；收件后顺次审查。",
+      "intro": "福冈游戏开发。Artist 内有 UIUX，按志望方向展示作品；最终配属取决于公司和适性。",
+      "description": "2028年3月毕业，或卒业3年内既卒／第二新卒。提交PDF履历、作品集（作品附解说，标本人角色及AI使用）、公司Artist问卷。书类、适性1、线上一面和适性2，最后在福冈总部笔试及二面。",
+      "notes": "福冈总部，9:00–18:00；修士月薪230,000日元，残业手当另列，奖金每年两次，首夏不发。录用后工作地范围包含在宅，初配属总部，新人适用与实际工时未公布。",
+      "nextAction": "先考虑福冈工作意向，再在2/14前用公司官方Artist表单正式提交。",
+      "checkedAt": "2026-12-08",
+      "sources": [
+        {
+          "label": "当届Artist募集、流程和待遇",
+          "url": "https://www.ganbarion.co.jp/recruit/requirements/"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-02-14",
+          "label": "28卒Artist早期申请截止（钟点未公布）"
+        }
+      ]
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",

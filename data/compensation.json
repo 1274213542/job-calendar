@@ -8697,6 +8697,86 @@
         "sources": [],
         "limitations": "公司公布的平均加班另列。"
       }
+    },
+    {
+      "name": "ビーワークス",
+      "aliases": [
+        "株式会社ビーワークス",
+        "Beeworks"
+      ],
+      "roles": [
+        {
+          "role": "设计师等新卒职种",
+          "scope": "28卒本科／修士，设计师适用的公司共通待遇",
+          "monthly": "基本月薪253,000日元",
+          "annual": "仅12个月基本给折算3,036,000日元，奖金另计",
+          "bonus": "每年两次（6、12月），金额未公布",
+          "overtime": "超额、深夜与节假日津贴另列，实际设计岗加班时长未公布",
+          "benefits": "东京白金高轮/神保町，亦有大阪堂岛；Flex，标准每日7.5小时；有远程办公制度，新卒使用规则未公布。",
+          "intern": null,
+          "sources": [
+            {
+              "label": "28卒官方要项",
+              "url": "https://beeworks.co.jp/recruit/newgraduate/info/"
+            },
+            {
+              "label": "公司制度",
+              "url": "https://beeworks.co.jp/recruit/newgraduate/culture/"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 253000,
+            "annualJPY": 3036000,
+            "monthlyLabel": "基本月薪",
+            "annualLabel": "基本给×12，另计奖金",
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-08",
+        "status": "public_summary",
+        "summary": "平台公开的Web制作相关个别员工称加班较过去减少，也有另一条称繁忙期增多。无28卒设计团队专项实际工时。",
+        "sources": [
+          {
+            "label": "转职会议公开员工留言",
+            "url": "https://jobtalk.jp/companies/33503/answers?topic=%E6%AE%8B%E6%A5%AD"
+          }
+        ],
+        "limitations": "公开跨年、跨岗主观发言，不能推算实际加班或新人在宅频率。"
+      }
+    },
+    {
+      "name": "ガンバリオン",
+      "aliases": [
+        "株式会社ガンバリオン",
+        "GANBARION"
+      ],
+      "roles": [
+        {
+          "role": "Artist（含游戏UIUX）",
+          "scope": "28卒大学／大学院毕业者",
+          "monthly": "月薪230,000日元",
+          "annual": "仅12个月基本给折算2,760,000日元，奖金另计",
+          "bonus": "每年两次，入职年度夏季不支给",
+          "overtime": "另列残业手当，实际加班未公布",
+          "benefits": "福冈总部初配属，9:00–18:00；变动地点范围含在宅，频率未公布。",
+          "intern": null,
+          "sources": [
+            {
+              "label": "当届官方Artist要项",
+              "url": "https://www.ganbarion.co.jp/recruit/requirements/"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 230000,
+            "annualJPY": 2760000,
+            "monthlyLabel": "月薪",
+            "annualLabel": "基本给×12，另计奖金",
+            "reference": false
+          }
+        }
+      ]
     }
   ],
   "updatedAt": "2026-12-07T10:48:59+09:00",
