@@ -7782,15 +7782,15 @@
           "opensAt": null,
           "deadline": "2026-12-08",
           "firstComeFirstServed": true,
-          "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "12/8 逐场表恢复显示「申し込む」。登录后实际余位未确认。",
-          "availabilityCheckedAt": "2026-12-08T09:00:24+09:00",
+          "availabilityState": "full",
+          "availabilityLabel": "12/8 下午雇主逐场表显示「満員」，该行无预约按钮。",
+          "availabilityCheckedAt": "2026-12-08T15:03:55+09:00",
           "availabilitySource": {
-            "label": "雇主逐场预约页",
+            "label": "Mynavi 雇主逐场登记表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=92606&optNo=7FPBhC"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "该场的报名入口重新显示。12/8 截止，钟点未公布；如参加可先登录核余位。"
+          "nextAction": "12/11 18:00 场已满员。若该行重新出现预约按钮，再登录核余位。"
         }
       ],
       "attendanceMode": "online"
