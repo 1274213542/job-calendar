@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:15:28+09:00",
+  "updatedAt": "2026-12-09T09:12:54+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -6235,9 +6235,9 @@
       "status": "候选／未申请",
       "statusDetail": "28卒东京设计招聘明确列UI/UX分支，大学院及留学生可。报名截止未公布。",
       "intro": "东京游戏业务本部，面向主机与手游，UI/UX与其他美术方向分别列出。",
-      "description": "正式选考需带照片的履历PDF和作品集，书类与一次面试后有3–5日线上实习选考。实习选考课题未公开。",
-      "nextAction": "如有兴趣可先通过官网链接的游戏业务说明会表单了解，具体场次待核。正式投递前核UI/UX实习选考题型及同届复投规则。",
-      "checkedAt": "2026-11-10",
+      "description": "正式申请可选东京「2Dデザイナー」的 UIUX 分支。须交附照片的履历书 PDF 和作品集。书类、一次选考后为3–5日线上实作，再经约10分钟适性测试及原则上到场的最终选考。",
+      "nextAction": "从东京游戏设计的 HRMOS 申请表选 UIUX 分支，准备履历书及作品集 PDF。表单另设选填作品网址。若先了解选考，可任选游戏事业本部的线上说明会。",
+      "checkedAt": "2026-12-09",
       "sources": [
         {
           "label": "官方28卒东京设计岗位",
@@ -6246,6 +6246,10 @@
         {
           "label": "官方线上说明会表单",
           "url": "https://forms.gle/p4sVegsQfbeP19PAA"
+        },
+        {
+          "label": "官方正式申请表｜东京2D游戏UIUX及材料",
+          "url": "https://hrmos.co/pages/adglobe/jobs/2800700/apply"
         }
       ],
       "notes": "最终面试原则线下。正式岗位未承诺博物馆项目或固定作品类别。",
@@ -13903,6 +13907,109 @@
           "type": "deadline",
           "date": "2027-02-14",
           "label": "28卒Artist早期申请截止（钟点未公布）"
+        }
+      ]
+    },
+    {
+      "id": "briefing-adglobe-game-ui-2028-winter",
+      "company": "Adglobe／株式会社アドグローブ",
+      "title": "28卒 游戏事业本部线上说明会｜游戏 UI 设计师",
+      "category": "activity",
+      "subtype": "设计说明会",
+      "status": "候选／未申请",
+      "statusDetail": "2028年3月毕业者可预约。三个线上场次任选其一，余位与截止未公布。",
+      "intro": "株式会社アドグローブ开发、运营游戏。游戏事业本部为程序和设计志愿者介绍公司、业务、选考，并回答提问。",
+      "description": "希望职种可以选「UIデザイナー」。公司要求具备能开启摄像头和麦克风的参加环境。",
+      "nextAction": "在官方预约表选择游戏事业本部、UI 设计师及希望场次。预约表未列履历书或作品集上传项。",
+      "checkedAt": "2026-12-09",
+      "attendanceMode": "online",
+      "sources": [
+        {
+          "label": "公司28卒东京设计岗位与说明会入口",
+          "url": "https://hrmos.co/pages/adglobe/jobs/2800700"
+        },
+        {
+          "label": "游戏事业本部线上说明会预约表",
+          "url": "https://forms.gle/p4sVegsQfbeP19PAA"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-21T12:00",
+          "endDate": "2026-12-21T13:00",
+          "label": "候选｜游戏事业本部线上说明会"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-12T17:00",
+          "endDate": "2027-01-12T18:00",
+          "label": "候选｜游戏事业本部线上说明会"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-27T12:00",
+          "endDate": "2027-01-27T13:00",
+          "label": "候选｜游戏事业本部线上说明会"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-adglobe-game-ui-2028-winter::2026-12-21T12:00",
+          "eventStart": "2026-12-21T12:00",
+          "eventEnd": "2026-12-21T13:00",
+          "reservationRequired": true,
+          "registrationMethod": "从公司表单选择「ゲームプログラマー・デザイナー向け」、希望职种「UIデザイナー」和一个场次。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": null,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "官方表单仍列为可选，余位与预约截止未公布。",
+          "availabilityCheckedAt": "2026-12-09T09:12:54+09:00",
+          "availabilitySource": {
+            "label": "游戏事业本部线上说明会预约表",
+            "url": "https://forms.gle/p4sVegsQfbeP19PAA"
+          },
+          "bookingStage": "未申请／未预约",
+          "nextAction": "如有意向，核对该场时间后预约。"
+        },
+        {
+          "id": "briefing-adglobe-game-ui-2028-winter::2027-01-12T17:00",
+          "eventStart": "2027-01-12T17:00",
+          "eventEnd": "2027-01-12T18:00",
+          "reservationRequired": true,
+          "registrationMethod": "从公司表单选择「ゲームプログラマー・デザイナー向け」、希望职种「UIデザイナー」和一个场次。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": null,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "官方表单仍列为可选，余位与预约截止未公布。",
+          "availabilityCheckedAt": "2026-12-09T09:12:54+09:00",
+          "availabilitySource": {
+            "label": "游戏事业本部线上说明会预约表",
+            "url": "https://forms.gle/p4sVegsQfbeP19PAA"
+          },
+          "bookingStage": "未申请／未预约",
+          "nextAction": "如有意向，核对该场时间后预约。"
+        },
+        {
+          "id": "briefing-adglobe-game-ui-2028-winter::2027-01-27T12:00",
+          "eventStart": "2027-01-27T12:00",
+          "eventEnd": "2027-01-27T13:00",
+          "reservationRequired": true,
+          "registrationMethod": "从公司表单选择「ゲームプログラマー・デザイナー向け」、希望职种「UIデザイナー」和一个场次。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": null,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "官方表单仍列为可选，余位与预约截止未公布。",
+          "availabilityCheckedAt": "2026-12-09T09:12:54+09:00",
+          "availabilitySource": {
+            "label": "游戏事业本部线上说明会预约表",
+            "url": "https://forms.gle/p4sVegsQfbeP19PAA"
+          },
+          "bookingStage": "未申请／未预约",
+          "nextAction": "如有意向，核对该场时间后预约。"
         }
       ]
     }
