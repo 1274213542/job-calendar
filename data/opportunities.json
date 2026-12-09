@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:03:28+09:00",
+  "updatedAt": "2026-12-09T21:03:29+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -7205,14 +7205,18 @@
       "category": "activity",
       "subtype": "通用设计工作坊",
       "status": "候选／未申请",
-      "statusDetail": "官网两场标为受理中，先到先得，Mynavi实际余位尚未核实。",
+      "statusDetail": "12/19 09:00–12:00 虎之门场恢复显示报名按钮，余位数和截止时刻未公布；同日 13:30 场满员。",
       "description": "围绕日本纸币的券面结构与无障碍性完成小组设计提案与发表，研究生可参加，文理及年级不限。",
-      "nextAction": "在官方指向的Mynavi报名页核对实际余位，从上午和下午场中选一场。",
-      "checkedAt": "2026-11-14",
+      "nextAction": "如能赴虎之门，在 Mynavi 选择 12/19 09:00 场。先到先得，入场带学生证和笔。",
+      "checkedAt": "2026-12-09T21:01:01+09:00",
       "sources": [
         {
           "label": "国立印刷局官方逐场日程",
           "url": "https://www.npb.go.jp/recruit/intern2028.html"
+        },
+        {
+          "label": "官方指向的 Mynavi 逐场预约表",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=UNvvoC&corpId=86079"
         }
       ],
       "notes": "东京虎之门线下，先到先得、满额关闭。未公布单场截止和实时报名人数。",
@@ -7240,15 +7244,15 @@
           "opensAt": null,
           "deadline": null,
           "firstComeFirstServed": true,
-          "availabilityState": "unknown",
-          "availabilityLabel": "官网写受理中；预约系统剩余席位未核实。",
-          "availabilityCheckedAt": "2026-11-14T00:24:09+09:00",
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "逐场表恢复「申し込む」，剩余名额数未公布。",
+          "availabilityCheckedAt": "2026-12-09T21:01:01+09:00",
           "availabilitySource": {
-            "label": "当期公开募集",
-            "url": "https://www.npb.go.jp/recruit/intern2028.html"
+            "label": "官方指向的 Mynavi 逐场预约表",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=UNvvoC&corpId=86079"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "在Mynavi2028核实余位并预约。"
+          "nextAction": "如可到场，从 Mynavi 预约早场。"
         },
         {
           "id": "workshop-npb-2028-banknote-layout-december::2026-12-19T13:30",
@@ -7259,15 +7263,15 @@
           "opensAt": null,
           "deadline": null,
           "firstComeFirstServed": true,
-          "availabilityState": "unknown",
-          "availabilityLabel": "官网写受理中；预约系统剩余席位未核实。",
-          "availabilityCheckedAt": "2026-11-14T00:24:09+09:00",
+          "availabilityState": "full",
+          "availabilityLabel": "逐场表显示「満員」。",
+          "availabilityCheckedAt": "2026-12-09T21:01:01+09:00",
           "availabilitySource": {
-            "label": "当期公开募集",
-            "url": "https://www.npb.go.jp/recruit/intern2028.html"
+            "label": "官方指向的 Mynavi 逐场预约表",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=UNvvoC&corpId=86079"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "在Mynavi2028核实余位并预约。"
+          "nextAction": "当前满员；只有报名表恢复入口才可预约。"
         }
       ]
     },
