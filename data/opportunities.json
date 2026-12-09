@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:12:54+09:00",
+  "updatedAt": "2026-12-09T15:03:28+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -10575,10 +10575,10 @@
           "label": "大阪场｜当前无预约按钮"
         },
         {
-          "type": "event",
+          "type": "reference",
           "date": "2026-12-11T13:30",
           "endDate": "2026-12-11T17:30",
-          "label": "大阪四小时候选场次"
+          "label": "大阪 12/11 场｜预约入口已撤下"
         },
         {
           "type": "event",
@@ -10629,14 +10629,14 @@
           "registrationMethod": "マイナビ2028逐场报名、先到先得",
           "firstComeFirstServed": true,
           "availabilitySource": {
-            "label": "雇主逐场预约与截止规则",
+            "label": "Mynavi 雇主逐场登记表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=113190&optNo=meQyzC"
           },
           "bookingStage": "候选／未预约",
-          "availabilityCheckedAt": "2026-12-07T21:08:22+09:00",
-          "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "本场显示「申し込む」；剩余人数未公布。雇主逐场页明确无需选考。",
-          "nextAction": "如参加，可在逐场预约页核对大阪线下场余位；此场无需作品集选考。"
+          "availabilityCheckedAt": "2026-12-09T15:00:02+09:00",
+          "availabilityState": "no_registration_action",
+          "availabilityLabel": "12/11 已从报名表移除，确切关闭时刻和原因未公布。",
+          "nextAction": "12/11 已无预约入口。12/25、1/7、1/18 仍显示报名入口，余位数未公布。"
         },
         {
           "id": "internship-proassist-osaka-web-workshop-2028::2026-12-25",
@@ -10648,11 +10648,11 @@
           "registrationMethod": "マイナビ2028逐场报名、先到先得",
           "firstComeFirstServed": true,
           "availabilitySource": {
-            "label": "雇主逐场预约页",
+            "label": "Mynavi 雇主逐场登记表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=113190&optNo=meQyzC"
           },
           "bookingStage": "候选／未预约",
-          "availabilityCheckedAt": "2026-11-27T09:00:19+09:00",
+          "availabilityCheckedAt": "2026-12-09T15:00:02+09:00",
           "availabilityState": "registration_link_visible_seats_unknown",
           "availabilityLabel": "本场仍显示「申し込む」，剩余人数未公布。",
           "nextAction": "核对场次余位和大阪出行安排。"
@@ -10667,11 +10667,11 @@
           "registrationMethod": "マイナビ2028逐场报名、先到先得",
           "firstComeFirstServed": true,
           "availabilitySource": {
-            "label": "雇主逐场预约页",
+            "label": "Mynavi 雇主逐场登记表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=113190&optNo=meQyzC"
           },
           "bookingStage": "候选／未预约",
-          "availabilityCheckedAt": "2026-11-27T09:00:19+09:00",
+          "availabilityCheckedAt": "2026-12-09T15:00:02+09:00",
           "availabilityState": "registration_link_visible_seats_unknown",
           "availabilityLabel": "本场仍显示「申し込む」，剩余人数未公布。",
           "nextAction": "核对场次余位和大阪出行安排。"
@@ -10686,20 +10686,20 @@
           "registrationMethod": "マイナビ2028逐场报名、先到先得",
           "firstComeFirstServed": true,
           "availabilitySource": {
-            "label": "雇主逐场预约页",
+            "label": "Mynavi 雇主逐场登记表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?corpId=113190&optNo=meQyzC"
           },
           "bookingStage": "候选／未预约",
-          "availabilityCheckedAt": "2026-11-27T09:00:19+09:00",
+          "availabilityCheckedAt": "2026-12-09T15:00:02+09:00",
           "availabilityState": "registration_link_visible_seats_unknown",
           "availabilityLabel": "本场仍显示「申し込む」，剩余人数未公布。",
           "nextAction": "核对场次余位和大阪出行安排。"
         }
       ],
       "status": "候选／未申请",
-      "checkedAt": "2026-11-27",
-      "statusDetail": "11/30大阪场的预约栏已变为「-」。12/11、12/25、1/7、1/18四个场次仍显示「申し込む」，余位数量未知。",
-      "nextAction": "11/30场当前无网上预约按钮。有意前往大阪可查看12/11起的后续场次。"
+      "checkedAt": "2026-12-09T15:00:02+09:00",
+      "statusDetail": "12/11 已从逐场报名表撤下。12/25、1/7、1/18 三场仍显示「申し込む」，余位数未知。",
+      "nextAction": "备选场次为 12/25、1/7、1/18 大阪线下，13:30–17:30。各场提前两个营业日截止，钟点未公布。"
     },
     {
       "id": "selection-weathernews-2028-design",
