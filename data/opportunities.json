@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:03:29+09:00",
+  "updatedAt": "2026-12-10T09:08:23+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -11542,14 +11542,14 @@
       "title": "28卒｜商业设施改造策略设计 1Day",
       "category": "activity",
       "subtype": "商业空间设计工作坊",
-      "status": "候选／申请入口已恢复",
-      "statusDetail": "12/3 15:02复核：12/17商业设施改造场从满员变为「申し込む」，点入后需My CareerID再认证；实际余位未公布。",
+      "status": "候选／报名已关闭",
+      "statusDetail": "12/17 商业设施改造场已撤下报名入口，12/9 为已公布的日期级截止。",
       "attendanceMode": "onsite",
       "location": "东京新宿三丁目站附近 H&I ビル",
-      "checkedAt": "2026-12-03T15:02:00+09:00",
+      "checkedAt": "2026-12-10T09:02:18+09:00",
       "description": "IMPD Experience商业空间分支，围绕现有商业设施做更新策略设计，与该方向的专业员工交流。",
       "intro": "IMPD Experience商业空间分支，围绕现有商业设施做更新策略设计，与该方向的专业员工交流。",
-      "nextAction": "如决定参加，12/9前从Mynavi选择12/17场，以My CareerID再认证后提交。预计12/10前后邮件通知抽选结果。",
+      "nextAction": "本场关闭；若雇主另发追加场，再核具体日期与窗口。",
       "notes": "按公开场次要求携带笔具，未列作品集或面试。名额超出时抽选，预计截止次日发通知，工资与交通补助未公开。12/10是另一个酒店项目管理主题。",
       "sources": [
         {
@@ -11568,9 +11568,9 @@
           "label": "商业设施改造场申请截止（钟点未公布）"
         },
         {
-          "type": "event",
+          "type": "reference",
           "date": "2026-12-17T13:00",
-          "label": "商业设施改造工作坊｜新宿三丁目 H&I ビル（候选场次）",
+          "label": "12/17 商业设施改造工作坊｜报名已关闭",
           "endDate": "2026-12-17T18:00"
         }
       ],
@@ -11586,15 +11586,15 @@
           "deadline": "2026-12-09",
           "deadlineLabel": "2026-12-09（钟点未公布）",
           "firstComeFirstServed": false,
-          "availabilityState": "open_seats_unverified",
-          "availabilityLabel": "12/17场公开显示「申し込む」，进入后需My CareerID再认证，实际余位未公布。",
-          "availabilityCheckedAt": "2026-12-03T15:02:00+09:00",
+          "availabilityState": "no_registration_action",
+          "availabilityLabel": "12/17 场预约栏现为「-」；实际关闭钟点未公布。",
+          "availabilityCheckedAt": "2026-12-10T09:02:18+09:00",
           "availabilitySource": {
-            "label": "Mynavi IMPD Experience 东京场逐场报名",
+            "label": "雇主逐场预约表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=92236&optNo=sFir4C"
           },
           "bookingStage": "候选／未申请",
-          "nextAction": "如决定参加，12/9前从Mynavi选择12/17场，以My CareerID再认证后提交。预计12/10前后邮件通知抽选结果。"
+          "nextAction": "12/17 场当前没有登记入口。"
         }
       ]
     },
@@ -14014,6 +14014,91 @@
           },
           "bookingStage": "未申请／未预约",
           "nextAction": "如有意向，核对该场时间后预约。"
+        }
+      ]
+    },
+    {
+      "id": "briefing-totalmedia-museum-exhibition-design-2028",
+      "company": "株式会社トータルメディア開発研究所",
+      "title": "28卒｜文化设施与博物馆展示设计说明会",
+      "category": "activity",
+      "subtype": "设计说明会",
+      "status": "候选／未预约",
+      "attendanceMode": "online",
+      "checkedAt": "2026-12-10T09:07:13+09:00",
+      "intro": "公司为博物馆、科学馆和文化设施做展览及体验设计。线上说明会讲项目流程、岗位分工及答疑。",
+      "description": "开放两场同内容线上说明会。雇主页面接受28卒大学或研究生；预约先到先得，无选拔，不含设计实作。",
+      "statusDetail": "12/16 14:00–15:30 与 12/17 15:00–16:30 两场均有报名按钮，席位需登录后核。",
+      "nextAction": "如有意参加，从 Mynavi 登录选一场，前一日查看主办方入场邮件。",
+      "notes": "项目总览的 2027/2/9 对应整个活动系列；这两个具体场次未公布独立报名截止。公开页未列 ES、作品集或报酬。",
+      "sources": [
+        {
+          "label": "雇主活动与资格",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=299557&optNo=GqfDV"
+        },
+        {
+          "label": "雇主逐场预约表",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?optNo=TbYJBC&corpId=299557"
+        },
+        {
+          "label": "公司设计案例",
+          "url": "https://www.totalmedia.co.jp/info/info-2025-08-20-award-kda-expo-osakahealthcare-tokyoshoseki/"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-16T14:00",
+          "endDate": "2026-12-16T15:30",
+          "label": "线上候选｜文化设施与展览设计说明会"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-17T15:00",
+          "endDate": "2026-12-17T16:30",
+          "label": "线上候选｜文化设施与展览设计说明会"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-totalmedia-museum-exhibition-design-2028::2026-12-16T14:00",
+          "eventStart": "2026-12-16T14:00",
+          "eventEnd": "2026-12-16T15:30",
+          "format": "online",
+          "reservationRequired": true,
+          "registrationMethod": "登录 Mynavi 选场，按先到先得规则预约。公司说明活动前一日发入场指引。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": true,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "可点「申し込む」，随后需要登录；最终余位未知。",
+          "availabilityCheckedAt": "2026-12-10T09:07:13+09:00",
+          "availabilitySource": {
+            "label": "雇主逐场预约表",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?optNo=TbYJBC&corpId=299557"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "从该场的报名按钮登录确认余位及登记。"
+        },
+        {
+          "id": "briefing-totalmedia-museum-exhibition-design-2028::2026-12-17T15:00",
+          "eventStart": "2026-12-17T15:00",
+          "eventEnd": "2026-12-17T16:30",
+          "format": "online",
+          "reservationRequired": true,
+          "registrationMethod": "登录 Mynavi 选场，按先到先得规则预约。公司说明活动前一日发入场指引。",
+          "opensAt": null,
+          "deadline": null,
+          "firstComeFirstServed": true,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "可点「申し込む」，随后需要登录；最终余位未知。",
+          "availabilityCheckedAt": "2026-12-10T09:07:13+09:00",
+          "availabilitySource": {
+            "label": "雇主逐场预约表",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?optNo=TbYJBC&corpId=299557"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "从该场的报名按钮登录确认余位及登记。"
         }
       ]
     }
