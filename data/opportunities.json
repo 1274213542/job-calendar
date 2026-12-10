@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:08:23+09:00",
+  "updatedAt": "2026-12-10T15:01:39+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -7205,10 +7205,10 @@
       "category": "activity",
       "subtype": "通用设计工作坊",
       "status": "候选／未申请",
-      "statusDetail": "12/19 09:00–12:00 虎之门场恢复显示报名按钮，余位数和截止时刻未公布；同日 13:30 场满员。",
+      "statusDetail": "12/19 虎之门 09:00–12:00 与 13:30–16:30 两场均显示满员。",
       "description": "围绕日本纸币的券面结构与无障碍性完成小组设计提案与发表，研究生可参加，文理及年级不限。",
-      "nextAction": "如能赴虎之门，在 Mynavi 选择 12/19 09:00 场。先到先得，入场带学生证和笔。",
-      "checkedAt": "2026-12-09T21:01:01+09:00",
+      "nextAction": "两场目前满员，若 Mynavi 再次释放名额，可从逐场表确认。",
+      "checkedAt": "2026-12-10T14:57:08+09:00",
       "sources": [
         {
           "label": "国立印刷局官方逐场日程",
@@ -7244,15 +7244,15 @@
           "opensAt": null,
           "deadline": null,
           "firstComeFirstServed": true,
-          "availabilityState": "registration_link_visible_seats_unknown",
-          "availabilityLabel": "逐场表恢复「申し込む」，剩余名额数未公布。",
-          "availabilityCheckedAt": "2026-12-09T21:01:01+09:00",
+          "availabilityState": "full",
+          "availabilityLabel": "逐场表显示「満員」。",
+          "availabilityCheckedAt": "2026-12-10T14:57:08+09:00",
           "availabilitySource": {
             "label": "官方指向的 Mynavi 逐场预约表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=UNvvoC&corpId=86079"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "如可到场，从 Mynavi 预约早场。"
+          "nextAction": "当前满员，留意 Mynavi 是否释放名额。"
         },
         {
           "id": "workshop-npb-2028-banknote-layout-december::2026-12-19T13:30",
@@ -7265,13 +7265,13 @@
           "firstComeFirstServed": true,
           "availabilityState": "full",
           "availabilityLabel": "逐场表显示「満員」。",
-          "availabilityCheckedAt": "2026-12-09T21:01:01+09:00",
+          "availabilityCheckedAt": "2026-12-10T14:57:08+09:00",
           "availabilitySource": {
             "label": "官方指向的 Mynavi 逐场预约表",
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=UNvvoC&corpId=86079"
           },
           "bookingStage": "未申请／未预约",
-          "nextAction": "当前满员；只有报名表恢复入口才可预约。"
+          "nextAction": "当前满员，留意 Mynavi 是否释放名额。"
         }
       ]
     },
@@ -14101,6 +14101,94 @@
           "nextAction": "从该场的报名按钮登录确认余位及登记。"
         }
       ]
+    },
+    {
+      "id": "intern-buyodo-tourist-map-online-2028",
+      "company": "株式会社武揚堂",
+      "title": "旅游地图改版企划｜线上小组研习",
+      "category": "internship",
+      "subtype": "短期实习与工作坊",
+      "status": "候选／未申请",
+      "statusDetail": "课程总览将申请截止更新为 12/17。12/10 场无报名入口，12/18 15:00–16:00 场有报名按钮，余位未公布。",
+      "intro": "地图与地理空间信息制作公司，为官公厅和交通企业制作防灾、旅游和路线地图，并整备GIS数据。",
+      "description": "修士可参加。在Teams用Google地图和街景分析实际旅游地图、选择受众，小组提出改版企划并接受员工反馈。先到先得，无选考；无工资、交通费或住宿费。",
+      "nextAction": "请在 12/17 前从 Mynavi 逐场表确认并预约 12/18 线上场。总览未公布截止钟点。",
+      "sources": [
+        {
+          "label": "雇主刊载的线上旅游地图改版课程",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=66026&optNo=31xyl"
+        },
+        {
+          "label": "线上课程逐场预约表",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=v1ta4C&corpId=66026"
+        }
+      ],
+      "checkedAt": "2026-12-10T14:57:48+09:00",
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2026-12-17",
+          "label": "课程总览申请截止（未标时刻）"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-10T16:00",
+          "endDate": "2026-12-10T17:00",
+          "label": "Teams线上"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-18T15:00",
+          "endDate": "2026-12-18T16:00",
+          "label": "Teams线上"
+        }
+      ],
+      "notes": "雇主总览当前写 12/17 截止，先到先得，无选考，具体钟点及实际余位未公布。",
+      "attendanceMode": "online",
+      "registrationSessions": [
+        {
+          "id": "intern-buyodo-tourist-map-online-2028::2026-12-10",
+          "eventStart": "2026-12-10T16:00",
+          "eventEnd": "2026-12-10T17:00",
+          "format": "Teams线上",
+          "reservationRequired": true,
+          "registrationMethod": "マイナビ逐场表，先到先得",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "课程总览 12/17 截止，未公布时刻或单场截止。",
+          "firstComeFirstServed": true,
+          "availabilityState": "registration_link_unavailable",
+          "availabilityLabel": "12/10 场的报名栏为「-」。",
+          "availabilitySource": {
+            "label": "线上课程逐场预约表",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=v1ta4C&corpId=66026"
+          },
+          "availabilityCheckedAt": "2026-12-10T14:57:48+09:00",
+          "nextAction": "今天这场已无报名入口。",
+          "bookingStage": "候选／未预约"
+        },
+        {
+          "id": "intern-buyodo-tourist-map-online-2028::2026-12-18",
+          "eventStart": "2026-12-18T15:00",
+          "eventEnd": "2026-12-18T16:00",
+          "format": "Teams线上",
+          "reservationRequired": true,
+          "registrationMethod": "マイナビ逐场表，先到先得",
+          "opensAt": null,
+          "deadline": null,
+          "deadlineLabel": "课程总览 12/17 截止，未公布时刻或单场截止。",
+          "firstComeFirstServed": true,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "仍有「申し込む」，实际余位未公布。",
+          "availabilitySource": {
+            "label": "线上课程逐场预约表",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=v1ta4C&corpId=66026"
+          },
+          "availabilityCheckedAt": "2026-12-10T14:57:48+09:00",
+          "nextAction": "可在逐场表核对并预约；先到先得。",
+          "bookingStage": "候选／未预约"
+        }
+      ]
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
@@ -14194,6 +14282,6 @@
       }
     }
   ],
-  "lastPartialVerificationAt": "2026-11-20T03:18:33+09:00",
-  "lastPartialVerificationScope": "续接11/19晚间两个未入库项目；不重复当日完整深搜。"
+  "lastPartialVerificationAt": "2026-12-10T15:01:39+09:00",
+  "lastPartialVerificationScope": "国立印刷局和武揚堂公开预约窗口"
 }
