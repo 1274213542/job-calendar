@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:01:39+09:00",
+  "updatedAt": "2026-12-11T09:10:25+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -12190,10 +12190,10 @@
       "category": "selection",
       "subtype": "本选考",
       "status": "候选／未申请",
-      "statusDetail": "公司28卒设计正式募集已开。",
+      "statusDetail": "28卒设计正式募集继续开放。公司12/11公告次回书类截止 2027/1/7 23:59。",
       "intro": "设计ニコニコ、电子书、教育等产品体验、推广网页与视觉。",
       "description": "东京东银座。2028年3月底毕业或修了者可报。初任给28万日元，获准在宅时另有月2万补助。",
-      "nextAction": "12/10 23:59前通过当届MyPage交ES与作品集，书审后适性检查及约三轮个人面试。",
+      "nextAction": "从28卒 MyPage 核当前问项与规格，在最新窗口前提交 ES 和作品集。",
       "sources": [
         {
           "label": "官网28卒开放与截止",
@@ -12208,7 +12208,7 @@
           "url": "https://www.onecareer.jp/companies/695/recruitment_courses/2940"
         }
       ],
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-11T09:10:25+09:00",
       "milestones": [
         {
           "type": "open",
@@ -12216,9 +12216,14 @@
           "label": "28卒正式开放"
         },
         {
-          "type": "deadline",
+          "type": "reference",
           "date": "2026-12-10T23:59",
-          "label": "ES与作品集材料截止"
+          "label": "首轮书类截止（已过）"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-07T23:59",
+          "label": "次回 ES 与作品集书类截止（JST）"
         }
       ]
     },
@@ -14189,6 +14194,147 @@
           "bookingStage": "候选／未预约"
         }
       ]
+    },
+    {
+      "id": "briefing-justsystems-uiux-202701",
+      "company": "株式会社ジャストシステム",
+      "title": "28卒 UIUX 线上说明会｜1月场",
+      "category": "briefing",
+      "subtype": "设计说明会",
+      "status": "候选／未预约",
+      "checkedAt": "2026-12-11T09:10:25+09:00",
+      "attendanceMode": "online",
+      "statusDetail": "企业 ReDesigner 公开 3 场，平台共通截止 1/12 09:00（日本时间）。需经企业 MyPage 核具体可约。",
+      "intro": "介绍自有教育和企业软件的体验设计，由企划到 Web、App 界面和上线改善。",
+      "description": "28卒，线上。无需事前提交 ES。平台投稿为同一募集，实际场次、独立截止和余位在企业 MyPage 确认。",
+      "nextAction": "只选适合的一场。先核企业 MyPage 真实可预约时段。",
+      "notes": "ReDesigner 公共渲染器可显示 UTC。采用原始数据带 +09:00 时区的日期。",
+      "sources": [
+        {
+          "label": "公司发布的28卒1月说明会",
+          "url": "https://student.redesigner.jp/recruitments/J3f6e814ba2ec08cf5fcdacb89ca6a2dd"
+        },
+        {
+          "label": "公司官方选考与MyPage入口",
+          "url": "https://www.justsystems.com/jp/employ/new-graduates/info/recruitflow.html"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-12T09:00",
+          "label": "同一 ReDesigner 条目受理截止（JST）"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-13T09:30",
+          "endDate": "2027-01-13T10:30",
+          "label": "线上候选场（JST）"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-19T17:30",
+          "endDate": "2027-01-19T18:30",
+          "label": "线上候选场（JST）"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-25T18:30",
+          "endDate": "2027-01-25T19:30",
+          "label": "线上候选场（JST）"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-justsystems-uiux-202701::2027-01-13T09:30",
+          "eventStart": "2027-01-13T09:30",
+          "eventEnd": "2027-01-13T10:30",
+          "format": "线上",
+          "reservationRequired": true,
+          "registrationMethod": "公开平台入口或公司新卒 MyPage，单场核对",
+          "deadline": "2027-01-12T09:00",
+          "deadlineLabel": "ReDesigner共通期限，企业MyPage逐场截止未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "公开项目显示申请受理，单场席位须登录企业 MyPage 核对。",
+          "availabilityCheckedAt": "2026-12-11T09:10:25+09:00",
+          "availabilitySource": {
+            "label": "原页面时区字段与公开共用入口",
+            "url": "https://student.redesigner.jp/recruitments/J3f6e814ba2ec08cf5fcdacb89ca6a2dd"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "已有公司账号时登录核对应场次。"
+        },
+        {
+          "id": "briefing-justsystems-uiux-202701::2027-01-19T17:30",
+          "eventStart": "2027-01-19T17:30",
+          "eventEnd": "2027-01-19T18:30",
+          "format": "线上",
+          "reservationRequired": true,
+          "registrationMethod": "公开平台入口或公司新卒 MyPage，单场核对",
+          "deadline": "2027-01-12T09:00",
+          "deadlineLabel": "ReDesigner共通期限，企业MyPage逐场截止未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "公开项目显示申请受理，单场席位须登录企业 MyPage 核对。",
+          "availabilityCheckedAt": "2026-12-11T09:10:25+09:00",
+          "availabilitySource": {
+            "label": "原页面时区字段与公开共用入口",
+            "url": "https://student.redesigner.jp/recruitments/J3f6e814ba2ec08cf5fcdacb89ca6a2dd"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "已有公司账号时登录核对应场次。"
+        },
+        {
+          "id": "briefing-justsystems-uiux-202701::2027-01-25T18:30",
+          "eventStart": "2027-01-25T18:30",
+          "eventEnd": "2027-01-25T19:30",
+          "format": "线上",
+          "reservationRequired": true,
+          "registrationMethod": "公开平台入口或公司新卒 MyPage，单场核对",
+          "deadline": "2027-01-12T09:00",
+          "deadlineLabel": "ReDesigner共通期限，企业MyPage逐场截止未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "公开项目显示申请受理，单场席位须登录企业 MyPage 核对。",
+          "availabilityCheckedAt": "2026-12-11T09:10:25+09:00",
+          "availabilitySource": {
+            "label": "原页面时区字段与公开共用入口",
+            "url": "https://student.redesigner.jp/recruitments/J3f6e814ba2ec08cf5fcdacb89ca6a2dd"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "已有公司账号时登录核对应场次。"
+        }
+      ]
+    },
+    {
+      "id": "selection-osp-designer-2028",
+      "company": "大阪シーリング印刷株式会社",
+      "title": "28卒设计职｜标签、包装与视觉",
+      "category": "selection",
+      "subtype": "艺术类设计职／MyPage预登记",
+      "status": "候选／未申请",
+      "checkedAt": "2026-12-11T09:10:25+09:00",
+      "statusDetail": "雇主28卒艺术类列设计师／DTP两岗，MyPage预登记已开放，正式ES窗口及截止未核。",
+      "intro": "从事标签及包装印刷，设计职负责产品标签、袋装及包装等视觉设计，部分岗位也涉及Web制作。",
+      "description": "2028年3月毕业，艺术系大学、艺术类研究生等可申请。设计师职种页列东京或大阪。指定视频→ES→WEB GAB→三轮面试，艺术类还审作品。",
+      "nextAction": "从官网28卒MyPage预登记，进入后核正式ES、作品格式、截止和设计方向。",
+      "notes": "正式选择时间未知。艺术类官网公布本科235,000日元/月、奖金年3次，修士起薪未披露，工科修士数额不适用。",
+      "sources": [
+        {
+          "label": "雇主新卒要项及流程",
+          "url": "https://www.osp.co.jp/saiyo/recruitment/graduate/"
+        },
+        {
+          "label": "当届MyPage预登记",
+          "url": "https://axol.jp/zw/s/osp_28/entry_5903100008/"
+        },
+        {
+          "label": "设计师实际职能及工作地",
+          "url": "https://www.osp.co.jp/saiyo/works/jobs/"
+        }
+      ],
+      "milestones": []
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
@@ -14282,6 +14428,6 @@
       }
     }
   ],
-  "lastPartialVerificationAt": "2026-12-10T15:01:39+09:00",
-  "lastPartialVerificationScope": "国立印刷局和武揚堂公开预约窗口"
+  "lastPartialVerificationAt": "2026-12-11T09:10:25+09:00",
+  "lastPartialVerificationScope": "三项公开设计募集更新"
 }
