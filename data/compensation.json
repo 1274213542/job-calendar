@@ -8777,9 +8777,67 @@
           }
         }
       ]
+    },
+    {
+      "name": "大阪シーリング印刷株式会社",
+      "aliases": [
+        "OSP",
+        "大阪シーリング印刷"
+      ],
+      "roles": [
+        {
+          "role": "标签／包装／视觉设计师",
+          "scope": "28卒正社员艺术系；本科参考，修士金额未公布",
+          "monthly": "本科235,000日元；艺术系修士未公布",
+          "annual": null,
+          "bonus": "官网列年3次",
+          "overtime": "公司平均加班19.9小时/月，设计岗无独立数值。固定额与固定时数未公布。",
+          "benefits": "8:30–17:30；设计师工作页有每周在宅1–2天个例，新人及东京配属频率未明。",
+          "intern": "另有设计说明会预告，无报酬。",
+          "sources": [
+            {
+              "label": "当届新卒募集",
+              "url": "https://www.osp.co.jp/saiyo/recruitment/graduate/"
+            },
+            {
+              "label": "实际设计岗位",
+              "url": "https://www.osp.co.jp/saiyo/works/jobs/"
+            },
+            {
+              "label": "公司统计",
+              "url": "https://www.osp.co.jp/saiyo/about/data/"
+            },
+            {
+              "label": "在职设计师工作日示例",
+              "url": "https://www.osp.co.jp/saiyo/oneday/"
+            }
+          ],
+          "availabilityLabel": "28卒公开本科待遇，修士金额未知",
+          "sortValues": {
+            "monthlyJPY": 235000,
+            "annualJPY": null,
+            "monthlyLabel": "本科参考",
+            "annualLabel": null,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-11",
+        "status": "public_summary",
+        "rating": 2.4,
+        "summary": "Indeed 约33条跨岗位评论，2.4/5。设计组评价样本未单独核到。",
+        "limitations": "跨岗位和年代的员工自填评分，不是东京新卒设计团队专项。",
+        "sources": [
+          {
+            "label": "Indeed雇主评论",
+            "url": "https://jp.indeed.com/cmp/大阪シーリング印刷株式会社/reviews?fcountry=JP"
+          }
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-07T10:48:59+09:00",
+  "updatedAt": "2026-12-11T09:14:50+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
