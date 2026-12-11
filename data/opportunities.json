@@ -12914,15 +12914,19 @@
       "category": "internship",
       "subtype": "一日工作体验／先到先得",
       "status": "公开募集",
-      "statusDetail": "四年制大学及以上。项目期限1/15，钟点未公布；具体场次尚待核。",
-      "description": "2027年1月下旬至2月上旬择一天，东京都品川区东五反田2-18-1，大崎フォレストビルディング。围绕顾客需求、使用便利及环保条件做纸箱实物、小组提案并听反馈。无薪，无交通、住宿补助。",
-      "intro": "2027年1月下旬至2月上旬择一天，东京都品川区东五反田2-18-1，大崎フォレストビルディング。围绕顾客需求、使用便利及环保条件做纸箱实物、小组提案并听反馈。无薪，无交通、住宿补助。",
-      "nextAction": "先Mynavi Entry，再在企业场次栏核预约；无书审、作品集或面试。逐场余位未确认。",
-      "checkedAt": "2026-12-04T09:10:30+09:00",
+      "statusDetail": "1/25 或 1/26 任选一天，均 09:30–17:00。1/15 截止，钟点未公布。各场 15 人，先到先得，预约按钮仍在，实际余位未知。",
+      "description": "1/25 或 1/26 任选一天，东京品川区东五反田2-18-1，大崎フォレストビルディング本部二楼。围绕顾客需求、使用便利及环保条件做纸箱实物、小组提案并听反馈。无薪，无交通或住宿补助。",
+      "intro": "1/25 或 1/26 任选一天，东京品川区东五反田2-18-1，大崎フォレストビルディング本部二楼。围绕顾客需求、使用便利及环保条件做纸箱实物、小组提案并听反馈。无薪，无交通或住宿补助。",
+      "nextAction": "先在 Mynavi 做 Entry，再在该公司逐场页面选一天预约。无需书审、作品集或面试。",
+      "checkedAt": "2026-12-11T15:10:57+09:00",
       "sources": [
         {
           "label": "雇主发布的项目详情",
           "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112951&optNo=PwAvh"
+        },
+        {
+          "label": "企业逐场预约（Mynavi）",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=yWdhoC&corpId=112951"
         }
       ],
       "milestones": [
@@ -12930,26 +12934,60 @@
           "type": "deadline",
           "date": "2027-01-15",
           "label": "项目申请截止；钟点未知"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-25T09:30",
+          "endDate": "2027-01-25T17:00",
+          "label": "纸包装设计 1Day（择一）"
+        },
+        {
+          "type": "event",
+          "date": "2027-01-26T09:30",
+          "endDate": "2027-01-26T17:00",
+          "label": "纸包装设计 1Day（择一）"
         }
       ],
       "registrationSessions": [
         {
-          "id": "workshop-tokan-package-osaki-202701::undated",
-          "eventStart": null,
-          "eventEnd": null,
+          "id": "workshop-tokan-package-osaki-202701::2027-01-25T09:30",
+          "eventStart": "2027-01-25T09:30",
+          "eventEnd": "2027-01-25T17:00",
           "reservationRequired": true,
-          "registrationMethod": "Mynavi Entry后从场次页面预约。",
+          "registrationMethod": "Mynavi Entry 后从雇主的专场预约页任选一天。",
           "opensAt": null,
           "deadline": "2027-01-15",
           "firstComeFirstServed": true,
-          "availabilityState": "unknown",
-          "availabilityLabel": "企业课程接受Entry；公开场次列表未确认纸包装设计实作对应席位。",
-          "availabilityCheckedAt": "2026-12-04T09:10:30+09:00",
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "逐场预约按钮仍可见，各场 15 人，实际余位未知。",
+          "availabilityCheckedAt": "2026-12-11T15:10:57+09:00",
           "availabilitySource": {
-            "label": "雇主发布的项目详情",
-            "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112951&optNo=PwAvh"
+            "label": "企业逐场预约（Mynavi）",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=yWdhoC&corpId=112951"
           },
-          "nextAction": "先Mynavi Entry，再在企业场次栏核预约；无书审、作品集或面试。逐场余位未确认。"
+          "nextAction": "先在 Mynavi 做 Entry，再在该公司逐场页面选一天预约。无需书审、作品集或面试。",
+          "format": "onsite",
+          "deadlineLabel": "2027-01-15（钟点未公布）"
+        },
+        {
+          "id": "workshop-tokan-package-osaki-202701::2027-01-26T09:30",
+          "eventStart": "2027-01-26T09:30",
+          "eventEnd": "2027-01-26T17:00",
+          "reservationRequired": true,
+          "registrationMethod": "Mynavi Entry 后从雇主的专场预约页任选一天。",
+          "opensAt": null,
+          "deadline": "2027-01-15",
+          "firstComeFirstServed": true,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "逐场预约按钮仍可见，各场 15 人，实际余位未知。",
+          "availabilityCheckedAt": "2026-12-11T15:10:57+09:00",
+          "availabilitySource": {
+            "label": "企业逐场预约（Mynavi）",
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?optNo=yWdhoC&corpId=112951"
+          },
+          "nextAction": "先在 Mynavi 做 Entry，再在该公司逐场页面选一天预约。无需书审、作品集或面试。",
+          "format": "onsite",
+          "deadlineLabel": "2027-01-15（钟点未公布）"
         }
       ]
     },
