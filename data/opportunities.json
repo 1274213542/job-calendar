@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:10:25+09:00",
+  "updatedAt": "2026-12-11T09:14:50+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -8944,10 +8944,10 @@
       "title": "28卒｜服务设计师线上说明会",
       "category": "event",
       "status": "候选／未申请",
-      "statusDetail": "已核当期公开项目；未申请或预约。",
+      "statusDetail": "Wantedly 窗口已过，12/14 18:00–19:00 官方直接报名表仍可填写。实际余位和直接截止未公布。",
       "intro": "从实际业务与项目介绍用户研究、服务设计和业务共创；会议为Google Meet。",
       "description": "从实际业务与项目介绍用户研究、服务设计和业务共创；会议为Google Meet。",
-      "nextAction": "通过当前场次公司Wantedly入口登记，11/17核到页面列入口，实际余位未知；未预约。",
+      "nextAction": "如决定参加，先核本人日程，再打开公司直接表确认可约。",
       "sources": [
         {
           "label": "28卒官方新卒活动",
@@ -8956,14 +8956,18 @@
         {
           "label": "公司发布的逐场报名",
           "url": "https://www.wantedly.com/projects/2569543"
+        },
+        {
+          "label": "公司12/14专场直接报名表",
+          "url": "https://public.n-ats.hrmos.co/goodpatchnewgrads/events/2301591493399715840/schedules/2327331595834888192/apply"
         }
       ],
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-11T09:11:38+09:00",
       "milestones": [
         {
-          "type": "deadline",
+          "type": "reference",
           "date": "2026-12-10T23:59",
-          "label": "Wantedly登记截止"
+          "label": "Wantedly平台登记截止（已过，独立官方表另核）"
         },
         {
           "type": "event",
@@ -8978,17 +8982,17 @@
           "eventStart": "2026-12-14T18:00",
           "eventEnd": "2026-12-14T19:00",
           "reservationRequired": true,
-          "registrationMethod": "企业Wantedly登记",
+          "registrationMethod": "公司HRMOS直接表，核实个人出席场次",
           "opensAt": null,
-          "deadline": "2026-12-10T23:59",
-          "deadlineLabel": "该平台登记截止",
+          "deadline": null,
+          "deadlineLabel": "直接报名截止未公布；Wantedly 12/10 23:59已过。",
           "firstComeFirstServed": null,
           "availabilityState": "public_reservation_link",
-          "availabilityLabel": "页面列登记入口，实际余位未公布",
-          "availabilityCheckedAt": "2026-11-17T09:30:25+09:00",
+          "availabilityLabel": "公司真实专场表可填；实际余位未知。",
+          "availabilityCheckedAt": "2026-12-11T09:11:38+09:00",
           "availabilitySource": {
-            "label": "公司发布的逐场报名",
-            "url": "https://www.wantedly.com/projects/2569543"
+            "label": "公司HRMOS专场直接报名表",
+            "url": "https://public.n-ats.hrmos.co/goodpatchnewgrads/events/2301591493399715840/schedules/2327331595834888192/apply"
           },
           "bookingStage": "候选／未申请",
           "nextAction": "先核个人日程与实际余位，再由本人决定是否预约。"
@@ -14428,6 +14432,6 @@
       }
     }
   ],
-  "lastPartialVerificationAt": "2026-12-11T09:10:25+09:00",
-  "lastPartialVerificationScope": "三项公开设计募集更新"
+  "lastPartialVerificationAt": "2026-12-11T09:14:50+09:00",
+  "lastPartialVerificationScope": "公开设计募集与 Goodpatch 各渠道预约范围"
 }
