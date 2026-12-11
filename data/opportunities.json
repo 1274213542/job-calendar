@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:14:50+09:00",
+  "updatedAt": "2026-12-11T15:08:58+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -8944,10 +8944,10 @@
       "title": "28卒｜服务设计师线上说明会",
       "category": "event",
       "status": "候选／未申请",
-      "statusDetail": "Wantedly 窗口已过，12/14 18:00–19:00 官方直接报名表仍可填写。实际余位和直接截止未公布。",
+      "statusDetail": "12/14 18:00–19:00 的服务设计师说明会，官方 HRMOS 直接报名已关闭；Wantedly 窗口也已过。关闭时刻未公布。",
       "intro": "从实际业务与项目介绍用户研究、服务设计和业务共创；会议为Google Meet。",
       "description": "从实际业务与项目介绍用户研究、服务设计和业务共创；会议为Google Meet。",
-      "nextAction": "如决定参加，先核本人日程，再打开公司直接表确认可约。",
+      "nextAction": "该场停止报名。后续场次查公司官方活动列表。",
       "sources": [
         {
           "label": "28卒官方新卒活动",
@@ -8962,12 +8962,12 @@
           "url": "https://public.n-ats.hrmos.co/goodpatchnewgrads/events/2301591493399715840/schedules/2327331595834888192/apply"
         }
       ],
-      "checkedAt": "2026-12-11T09:11:38+09:00",
+      "checkedAt": "2026-12-11T15:05:50+09:00",
       "milestones": [
         {
           "type": "reference",
           "date": "2026-12-10T23:59",
-          "label": "Wantedly平台登记截止（已过，独立官方表另核）"
+          "label": "Wantedly 平台登记截止（已过）"
         },
         {
           "type": "event",
@@ -8985,17 +8985,17 @@
           "registrationMethod": "公司HRMOS直接表，核实个人出席场次",
           "opensAt": null,
           "deadline": null,
-          "deadlineLabel": "直接报名截止未公布；Wantedly 12/10 23:59已过。",
+          "deadlineLabel": "Wantedly 12/10 23:59 已过；HRMOS 已关闭，准确关闭时刻未公布。",
           "firstComeFirstServed": null,
-          "availabilityState": "public_reservation_link",
-          "availabilityLabel": "公司真实专场表可填；实际余位未知。",
-          "availabilityCheckedAt": "2026-12-11T09:11:38+09:00",
+          "availabilityState": "closed",
+          "availabilityLabel": "公司直接表明确显示募集结束。",
+          "availabilityCheckedAt": "2026-12-11T15:05:50+09:00",
           "availabilitySource": {
-            "label": "公司HRMOS专场直接报名表",
+            "label": "公司官方报名证据",
             "url": "https://public.n-ats.hrmos.co/goodpatchnewgrads/events/2301591493399715840/schedules/2327331595834888192/apply"
           },
           "bookingStage": "候选／未申请",
-          "nextAction": "先核个人日程与实际余位，再由本人决定是否预约。"
+          "nextAction": "该场停止报名。后续场次查公司官方活动列表。"
         }
       ]
     },
@@ -11304,13 +11304,13 @@
       "category": "internship",
       "subtype": "三天电视美术实作",
       "status": "候选／未申请",
-      "statusDetail": "公司公开表单可打开，名额2–6人，按书类筛选。",
+      "statusDetail": "公司公布的 12/11 10:00 材料必达期限已过。共通 Entry 表仍可打开，未查到延期公告。",
       "attendanceMode": "onsite",
       "location": "东京港区，具体会场待公司公布",
-      "checkedAt": "2026-11-28T15:11:03+09:00",
+      "checkedAt": "2026-12-11T15:06:13+09:00",
       "description": "在电视美术现场了解布景设计流程，做布景企划，向现职设计师发表并得到讲评。",
       "intro": "在电视美术现场了解布景设计流程，做布景企划，向现职设计师发表并得到讲评。",
-      "nextAction": "用公开表单做初始Entry，并按公司指引在截止前递交一页视觉自我介绍。",
+      "nextAction": "当前批次已过公开申请期限；后续募集以公司发布为准。",
       "notes": "面向2028或2029年3月毕业的设计、建筑相关专攻。A4一页视觉自我介绍，JPG或PNG，最高3MB，可放项目作品和学生时期成果。公开流程未列另交完整作品集或入选前面试。截止后五个工作日内通知，入选后交学校履历书。无薪，交通实报最高20,000日元。",
       "sources": [
         {
@@ -11357,17 +11357,17 @@
           "registrationMethod": "公司公开表单Entry与一页资料书类筛选",
           "opensAt": null,
           "deadline": "2026-12-11T10:00",
-          "deadlineLabel": "2026-12-11 10:00",
+          "deadlineLabel": "2026-12-11 10:00 JST（材料必达，已过）",
           "firstComeFirstServed": false,
-          "availabilityState": "public_reservation_link",
-          "availabilityLabel": "公开表单加载成功，正式参加取决于公司书审。",
-          "availabilityCheckedAt": "2026-11-28T15:11:03+09:00",
+          "availabilityState": "closed",
+          "availabilityLabel": "已过企业公布的材料必达时限；共通表仍可打开，未见延期。",
+          "availabilityCheckedAt": "2026-12-11T15:06:13+09:00",
           "availabilitySource": {
-            "label": "公司指定公开报名表",
-            "url": "https://forms.gle/F5UckH58uZGzL3APA"
+            "label": "公司官方报名证据",
+            "url": "https://www.tv-asahi-create.co.jp/topics/internship_design.html"
           },
           "bookingStage": "候选／未申请",
-          "nextAction": "用公开表单做初始Entry，并按公司指引在截止前递交一页视觉自我介绍。"
+          "nextAction": "当前批次已过公开申请期限；后续募集以公司发布为准。"
         }
       ],
       "sessionModel": {
