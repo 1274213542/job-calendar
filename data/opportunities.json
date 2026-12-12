@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:08:58+09:00",
+  "updatedAt": "2026-12-12T10:39:57+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -14377,6 +14377,341 @@
         }
       ],
       "milestones": []
+    },
+    {
+      "id": "selection-ensapia-service-design-2028",
+      "company": "エンセイピア株式会社",
+      "title": "28卒｜服务设计・产品企划（Avatar 服务）",
+      "category": "selection",
+      "status": "候选／未申请",
+      "statusDetail": "28卒大学及大学院不限专业，东京世田谷若林。公开受理，未公布截止。",
+      "intro": "负责 Avatar 服务活动与新功能，定规格和优先级，与设计及开发协作、分析迭代。税前年薪 480 万日元起（每月 40 万日元起），含固定加班；固定小时未写。",
+      "description": "负责 Avatar 服务活动与新功能，定规格和优先级，与设计及开发协作、分析迭代。税前年薪 480 万日元起（每月 40 万日元起），含固定加班；固定小时未写。",
+      "nextAction": "履历书书审 → 一面 → 企划书课题（可能提前）→ 二面 → 三面。表单允许自愿附作品集，履历必交。",
+      "checkedAt": "2026-12-12T10:39:57+09:00",
+      "sources": [
+        {
+          "label": "企业招聘正文",
+          "url": "https://herp.careers/v1/ensapia/hne2hiJv2NvS"
+        },
+        {
+          "label": "企业公开申请表",
+          "url": "https://herp.careers/v1/ensapia/hne2hiJv2NvS/apply"
+        }
+      ],
+      "milestones": []
+    },
+    {
+      "id": "briefing-ensapia-designer-20261221",
+      "company": "エンセイピア株式会社",
+      "title": "28卒设计职说明会｜UI Graphic 作品集审查讲解",
+      "category": "briefing",
+      "status": "候选／未预约",
+      "statusDetail": "12/21 18:00–19:30 Zoom。12/16 23:59 截止。公开报名表已核，真实席位未公布。",
+      "intro": "公司介绍、两位设计负责人讲如何审查作品集，及问答。未要求在公开报名表交作品集。",
+      "description": "公司介绍、两位设计负责人讲如何审查作品集，及问答。未要求在公开报名表交作品集。",
+      "nextAction": "填写公开表后，还须填写后续邮件的第二份表。参加 URL 预计 12/18 15:00 左右前寄送，跨平台同场去重。",
+      "checkedAt": "2026-12-12T10:39:57+09:00",
+      "sources": [
+        {
+          "label": "活动公告",
+          "url": "https://herp.careers/v1/ensapia/3ptf5q0yA-l6"
+        },
+        {
+          "label": "第一步公开表单",
+          "url": "https://herp.careers/v1/ensapia/3ptf5q0yA-l6/apply"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2026-12-16T23:59",
+          "label": "说明会申请截止"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-21T18:00",
+          "label": "线上设计说明会",
+          "endDate": "2026-12-21T19:30"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "briefing-ensapia-designer-20261221::2026-12-21T18:00",
+          "eventStart": "2026-12-21T18:00",
+          "eventEnd": "2026-12-21T19:30",
+          "format": "Zoom",
+          "reservationRequired": true,
+          "registrationMethod": "先提交 HERP 表，再填雇主发的第二份登记表。",
+          "deadline": "2026-12-16T23:59",
+          "deadlineLabel": "企业公告截止（JST）",
+          "firstComeFirstServed": null,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "第一步表可打开；第二步和实际余位待核。",
+          "availabilityCheckedAt": "2026-12-12T10:39:57+09:00",
+          "availabilitySource": {
+            "label": "公司当届申请",
+            "url": "https://herp.careers/v1/ensapia/3ptf5q0yA-l6/apply"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "先提交 HERP 表，再填雇主发的第二份登记表。"
+        }
+      ]
+    },
+    {
+      "id": "portfolio-nintendo-artwork-graphic-202702",
+      "company": "任天堂株式会社",
+      "title": "28卒｜平面视觉设计师座谈与作品集咨询",
+      "category": "activity",
+      "status": "候选／未预约",
+      "statusDetail": "1/6 12:00 截止，2/4 或 2/5 京都本社开发栋线下，每场90分钟，约7人，超额审查。",
+      "intro": "アートワーク制作的グラフィックデザイン分支。设计师小组座谈并咨询作品集。按公司规定为远方参加者支付交通费。",
+      "description": "アートワーク制作的グラフィックデザイン分支。设计师小组座谈并咨询作品集。按公司规定为远方参加者支付交通费。",
+      "nextAction": "预登记后交 ES＋作品集，1/26 前通知。曾申请同系列硬件产品作品集咨询会者不可并报。",
+      "checkedAt": "2026-12-12T10:39:57+09:00",
+      "sources": [
+        {
+          "label": "任天堂当届项目",
+          "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_fresh_event_artwork.html"
+        },
+        {
+          "label": "官方活动目录",
+          "url": "https://www.nintendo.co.jp/jobs/recruit/event/index.html"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-06T12:00",
+          "label": "作品集咨询报名截止"
+        },
+        {
+          "type": "result",
+          "date": "2027-01-26",
+          "label": "最迟通知结果"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-04T10:00",
+          "label": "京都｜平面视觉设计作品集咨询",
+          "endDate": "2027-02-04T11:30"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-04T13:00",
+          "label": "京都｜平面视觉设计作品集咨询",
+          "endDate": "2027-02-04T14:30"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-04T14:50",
+          "label": "京都｜平面视觉设计作品集咨询",
+          "endDate": "2027-02-04T16:20"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-05T10:00",
+          "label": "京都｜平面视觉设计作品集咨询",
+          "endDate": "2027-02-05T11:30"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-05T13:00",
+          "label": "京都｜平面视觉设计作品集咨询",
+          "endDate": "2027-02-05T14:30"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-05T14:50",
+          "label": "京都｜平面视觉设计作品集咨询",
+          "endDate": "2027-02-05T16:20"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "portfolio-nintendo-artwork-graphic-202702::2027-02-04T10:00",
+          "eventStart": "2027-02-04T10:00",
+          "eventEnd": "2027-02-04T11:30",
+          "format": "京都｜任天堂本社开发栋",
+          "reservationRequired": true,
+          "registrationMethod": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。",
+          "deadline": "2027-01-06T12:00",
+          "deadlineLabel": "企业公告截止（JST）",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "官网活动目录为受付中，逐场受理及余位以 MyPage 为准。",
+          "availabilityCheckedAt": "2026-12-12T10:39:57+09:00",
+          "availabilitySource": {
+            "label": "公司当届申请",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_fresh_event_artwork.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。"
+        },
+        {
+          "id": "portfolio-nintendo-artwork-graphic-202702::2027-02-04T13:00",
+          "eventStart": "2027-02-04T13:00",
+          "eventEnd": "2027-02-04T14:30",
+          "format": "京都｜任天堂本社开发栋",
+          "reservationRequired": true,
+          "registrationMethod": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。",
+          "deadline": "2027-01-06T12:00",
+          "deadlineLabel": "企业公告截止（JST）",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "官网活动目录为受付中，逐场受理及余位以 MyPage 为准。",
+          "availabilityCheckedAt": "2026-12-12T10:39:57+09:00",
+          "availabilitySource": {
+            "label": "公司当届申请",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_fresh_event_artwork.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。"
+        },
+        {
+          "id": "portfolio-nintendo-artwork-graphic-202702::2027-02-04T14:50",
+          "eventStart": "2027-02-04T14:50",
+          "eventEnd": "2027-02-04T16:20",
+          "format": "京都｜任天堂本社开发栋",
+          "reservationRequired": true,
+          "registrationMethod": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。",
+          "deadline": "2027-01-06T12:00",
+          "deadlineLabel": "企业公告截止（JST）",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "官网活动目录为受付中，逐场受理及余位以 MyPage 为准。",
+          "availabilityCheckedAt": "2026-12-12T10:39:57+09:00",
+          "availabilitySource": {
+            "label": "公司当届申请",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_fresh_event_artwork.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。"
+        },
+        {
+          "id": "portfolio-nintendo-artwork-graphic-202702::2027-02-05T10:00",
+          "eventStart": "2027-02-05T10:00",
+          "eventEnd": "2027-02-05T11:30",
+          "format": "京都｜任天堂本社开发栋",
+          "reservationRequired": true,
+          "registrationMethod": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。",
+          "deadline": "2027-01-06T12:00",
+          "deadlineLabel": "企业公告截止（JST）",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "官网活动目录为受付中，逐场受理及余位以 MyPage 为准。",
+          "availabilityCheckedAt": "2026-12-12T10:39:57+09:00",
+          "availabilitySource": {
+            "label": "公司当届申请",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_fresh_event_artwork.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。"
+        },
+        {
+          "id": "portfolio-nintendo-artwork-graphic-202702::2027-02-05T13:00",
+          "eventStart": "2027-02-05T13:00",
+          "eventEnd": "2027-02-05T14:30",
+          "format": "京都｜任天堂本社开发栋",
+          "reservationRequired": true,
+          "registrationMethod": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。",
+          "deadline": "2027-01-06T12:00",
+          "deadlineLabel": "企业公告截止（JST）",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "官网活动目录为受付中，逐场受理及余位以 MyPage 为准。",
+          "availabilityCheckedAt": "2026-12-12T10:39:57+09:00",
+          "availabilitySource": {
+            "label": "公司当届申请",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_fresh_event_artwork.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。"
+        },
+        {
+          "id": "portfolio-nintendo-artwork-graphic-202702::2027-02-05T14:50",
+          "eventStart": "2027-02-05T14:50",
+          "eventEnd": "2027-02-05T16:20",
+          "format": "京都｜任天堂本社开发栋",
+          "reservationRequired": true,
+          "registrationMethod": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。",
+          "deadline": "2027-01-06T12:00",
+          "deadlineLabel": "企业公告截止（JST）",
+          "firstComeFirstServed": null,
+          "availabilityState": "entry_required_or_unknown",
+          "availabilityLabel": "官网活动目录为受付中，逐场受理及余位以 MyPage 为准。",
+          "availabilityCheckedAt": "2026-12-12T10:39:57+09:00",
+          "availabilitySource": {
+            "label": "公司当届申请",
+            "url": "https://www.nintendo.co.jp/jobs/recruit/event/design_fresh_event_artwork.html"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "在 MyPage 选择平面视觉分支与一场，交 ES 和作品集。"
+        }
+      ]
+    },
+    {
+      "id": "internship-fdcp-jewelry-design-2028-202702",
+      "company": "株式会社エフ・ディ・シィ・プロダクツ",
+      "title": "4℃｜首饰设计 2Days 工作体验",
+      "category": "internship",
+      "status": "候选／未申请",
+      "statusDetail": "1/20 截止（钟点未知，满员可早关），对象为 2028 年 3 月毕业的美术相关学生。修士是否适用同一表待核。",
+      "intro": "东京目黑本社，2/16 10:30–18:00、2/17 10:00–18:00 两天均参加。首饰设计课题、样品参观、员工反馈和座谈。无薪无交通补助，首日有午餐。",
+      "description": "东京目黑本社，2/16 10:30–18:00、2/17 10:00–18:00 两天均参加。首饰设计课题、样品参观、员工反馈和座谈。无薪无交通补助，首日有午餐。",
+      "nextAction": "公开表登记后等待一次线上面谈；作品集和详细课题未公布。",
+      "checkedAt": "2026-12-12T10:39:57+09:00",
+      "sources": [
+        {
+          "label": "企业公告 PDF（东京艺术大学）",
+          "url": "https://www.geidai.ac.jp/wp-content/uploads/2026/11/1467ee5a8b5874e71792f8e618b376ff.pdf"
+        },
+        {
+          "label": "海报官方报名二维码",
+          "url": "https://www.career-cloud.asia/28/form/entryb/select/199bf5ddf6d455ddaed899c96dfa7ec4"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-20",
+          "label": "报名截止，钟点未知"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-16T10:30",
+          "label": "首饰设计体验第1天",
+          "endDate": "2027-02-16T18:00"
+        },
+        {
+          "type": "event",
+          "date": "2027-02-17T10:00",
+          "label": "首饰设计体验第2天",
+          "endDate": "2027-02-17T18:00"
+        }
+      ],
+      "registrationSessions": [
+        {
+          "id": "internship-fdcp-jewelry-design-2028-202702::2027-02-16T10:30",
+          "eventStart": "2027-02-16T10:30",
+          "eventEnd": "2027-02-17T18:00",
+          "format": "东京目黑本社",
+          "reservationRequired": true,
+          "registrationMethod": "先经二维码的学校设计师共用入口登记，再按公司邮件确认该课程及线上面谈。",
+          "deadline": "2027-01-20",
+          "deadlineLabel": "公司给出日期，钟点未公布",
+          "firstComeFirstServed": null,
+          "availabilityState": "registration_link_visible_seats_unknown",
+          "availabilityLabel": "通过海报扫码进入学校设计师共用登记，未见该项目单选或实时余位。",
+          "availabilityCheckedAt": "2026-12-12T10:39:57+09:00",
+          "availabilitySource": {
+            "label": "公司当届申请",
+            "url": "https://www.career-cloud.asia/28/form/entryb/select/199bf5ddf6d455ddaed899c96dfa7ec4"
+          },
+          "bookingStage": "候选／未预约",
+          "nextAction": "先经二维码的学校设计师共用入口登记，再按公司邮件确认该课程及线上面谈。"
+        }
+      ]
     }
   ],
   "lastVerifiedAt": "2026-11-19T10:04:52+09:00",
