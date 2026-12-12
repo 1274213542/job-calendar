@@ -8835,9 +8835,90 @@
           }
         ]
       }
+    },
+    {
+      "name": "コニカミノルタ株式会社",
+      "aliases": [
+        "コニカミノルタ",
+        "Konica Minolta",
+        "柯尼卡美能达"
+      ],
+      "roles": [
+        {
+          "role": "数字产品设计师 UIUX",
+          "scope": "东京设计中心，修士新卒参考",
+          "monthly": "303,550 日元，2026 年 4 月修士实绩",
+          "annual": "月薪乘 12 为 3,642,600 日元，未计奖金及津贴",
+          "bonus": "每年 6 月、12 月发奖金，4 月调薪",
+          "overtime": "公司 2025 年度全员月均所定外 25 小时，裁量劳动按实际工时统计。设计岗单独数据与固定加班条款待核。",
+          "benefits": "年休 125 天，通勤补贴。可在宅。设计中心中途岗位公布全社原则每周至少出社 3 次。新卒具体排班及实习形式待核。",
+          "intern": "五天数字产品设计实习，报酬、差旅与住宿未核。",
+          "sources": [
+            {
+              "label": "官网新卒设计岗与月薪实绩",
+              "url": "https://www.konicaminolta.com/jp-ja/recruit/job/newgraduate.html"
+            },
+            {
+              "label": "办公制度",
+              "url": "https://www.konicaminolta.com/jp-ja/recruit/faq/index.html"
+            },
+            {
+              "label": "公司工时年表",
+              "url": "https://www.konicaminolta.com/jp-ja/sustainability/social/health-management/index.html"
+            },
+            {
+              "label": "员工评价",
+              "url": "https://jobtalk.jp/companies/1595"
+            },
+            {
+              "label": "设计实习公告",
+              "url": "https://student.redesigner.jp/recruitments/Jb8c4cd283f50cb595a031ea044ce63b0"
+            },
+            {
+              "label": "现行出社原则（中途岗所载全社口径）",
+              "url": "https://hrmos.co/pages/kmi-career/jobs/16_DC02"
+            }
+          ],
+          "availabilityLabel": "修士新卒实绩",
+          "evidenceNote": "2028 入社待遇和实习补助待核。",
+          "sortValues": {
+            "monthlyJPY": 303550,
+            "annualJPY": 3642600,
+            "monthlyLabel": "修士月薪实绩",
+            "annualLabel": "月薪年化未计奖金",
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-12",
+        "status": "public_summary",
+        "summary": "転職会議跨岗位综合 4.04 分，投稿月均加班 25.5 小时。有员工肯定内部公募机会和业务跨度，设计团队样本未单列。",
+        "positives": [
+          "跨领域项目和内部公募机会。"
+        ],
+        "concerns": [
+          "部门工时和远程办公频率有待向设计组核实。"
+        ],
+        "overtime": {
+          "hoursPerMonth": 25.5,
+          "sampleSize": null,
+          "period": null,
+          "note": "転職会議跨岗位投稿均值。公司统计另列。"
+        },
+        "paidLeaveRate": 53.8,
+        "rating": 4.04,
+        "sources": [
+          {
+            "label": "転職会議",
+            "url": "https://jobtalk.jp/companies/1595"
+          }
+        ],
+        "limitations": "全公司汇总，未见设计新卒独立统计。"
+      }
     }
   ],
-  "updatedAt": "2026-12-11T09:14:50+09:00",
+  "updatedAt": "2026-12-12T19:49:45+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -11803,6 +11884,42 @@
         {
           "label": "包装开发部员工访谈",
           "url": "https://recruit.sakura-paxx.co.jp/crosstalk/crosstalk01.php"
+        }
+      ]
+    },
+    "コニカミノルタ株式会社": {
+      "tier": "consider",
+      "reason": "设备与软件交互、信息设计关联紧密。28 卒正式起薪及设计团队在宅频率待核。",
+      "business": "办公、印刷与医疗影像等设备和软件",
+      "targetRole": "东京设计中心数字产品设计",
+      "pay": "修士月薪 303,550 日元（2026 年 4 月实绩）。月薪乘 12 为 3,642,600 日元，另有奖金，28 卒金额待核。",
+      "remote": "可在宅。设计中心中途岗位公布全社原则每周至少出社 3 次。新卒具体排班及实习形式待核。",
+      "actualOvertime": "公司 2025 年度全员月均所定外 25 小时，裁量劳动按实际工时统计。设计岗单独数据与固定加班条款待核。",
+      "reviews": "転職会議跨岗位综合 4.04 分，投稿月均加班 25.5 小时。有员工肯定内部公募机会和业务跨度，设计团队样本未单列。",
+      "sources": [
+        {
+          "label": "官网新卒设计岗与月薪实绩",
+          "url": "https://www.konicaminolta.com/jp-ja/recruit/job/newgraduate.html"
+        },
+        {
+          "label": "办公制度",
+          "url": "https://www.konicaminolta.com/jp-ja/recruit/faq/index.html"
+        },
+        {
+          "label": "公司工时年表",
+          "url": "https://www.konicaminolta.com/jp-ja/sustainability/social/health-management/index.html"
+        },
+        {
+          "label": "员工评价",
+          "url": "https://jobtalk.jp/companies/1595"
+        },
+        {
+          "label": "设计实习公告",
+          "url": "https://student.redesigner.jp/recruitments/Jb8c4cd283f50cb595a031ea044ce63b0"
+        },
+        {
+          "label": "现行出社原则（中途岗所载全社口径）",
+          "url": "https://hrmos.co/pages/kmi-career/jobs/16_DC02"
         }
       ]
     }

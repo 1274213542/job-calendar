@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:39:57+09:00",
+  "updatedAt": "2026-12-12T19:49:45+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -14710,6 +14710,52 @@
           },
           "bookingStage": "候选／未预约",
           "nextAction": "先经二维码的学校设计师共用入口登记，再按公司邮件确认该课程及线上面谈。"
+        }
+      ]
+    },
+    {
+      "id": "internship-konica-minolta-digital-product-202703",
+      "company": "コニカミノルタ株式会社",
+      "title": "数字产品设计 UIUX｜春季五天实习",
+      "category": "internship",
+      "subtype": "短期实习与工作坊",
+      "intro": "设计中心为办公设备、医疗影像等产品设计界面和操作流程。数字产品设计课程让学生体验企业设计师解决问题的方法。",
+      "description": "2027/3/1–5 共五天，次周另有约 30 分钟回顾面谈。企业公告标注东京，具体会场、线上安排、每天时段、实习报酬和差旅补助待核。",
+      "status": "候选／计划申请",
+      "statusDetail": "28 卒可申请，尚未提交。仅点 ReDesigner 応募无法完成申请。",
+      "nextAction": "在 28 卒企业 MyPage 核对设计课程、小论文题目和文件限制。1/5 17:00 前交 ES、小论文、作品集。团队项目须写清本人角色与负责部分。",
+      "notes": "1 月中旬前通知书审结果。收到案内后预约测试中心适性检查。2 月中旬前通知最终结果。未列入选前面试。",
+      "checkedAt": "2026-12-12T19:49:45+09:00",
+      "sources": [
+        {
+          "label": "本届设计中心公告",
+          "url": "https://student.redesigner.jp/recruitments/Jb8c4cd283f50cb595a031ea044ce63b0"
+        },
+        {
+          "label": "集团 28 卒 MyPage",
+          "url": "https://konicaminolta.saiyo.jp/group2028/"
+        },
+        {
+          "label": "设计团队 FINO 项目",
+          "url": "https://cocoda.design/gamasan/p/pe622303d7f11"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "reference",
+          "date": "2026-12-10",
+          "label": "企业 MyPage 开始受理"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-01-05T17:00",
+          "label": "ES、小论文和作品集提交截止"
+        },
+        {
+          "type": "reference",
+          "date": "2027-03-01",
+          "endDate": "2027-03-05",
+          "label": "录取后｜数字产品设计实习，次周另有回顾面谈"
         }
       ]
     }
