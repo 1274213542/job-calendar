@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:49:45+09:00",
+  "updatedAt": "2026-12-14T09:45:22+09:00",
   "timezone": "Asia/Tokyo",
   "opportunities": [
     {
@@ -14756,6 +14756,156 @@
           "date": "2027-03-01",
           "endDate": "2027-03-05",
           "label": "录取后｜数字产品设计实习，次周另有回顾面谈"
+        }
+      ]
+    },
+    {
+      "id": "internship-mercari-design-11days-202703",
+      "company": "株式会社メルカリ",
+      "title": "28卒｜产品 UIUX 设计实习・3月11个工作日",
+      "category": "internship",
+      "subtype": "产品 UIUX 设计实习",
+      "intro": "围绕实际交易产品中的使用问题，调研、提出概念、制作原型并和其他职种验证。",
+      "description": "日本境内，六本木与远程。2027/10或2028/4能入社，有产品使用经验，日语或英语满足B1。须确认在留与工作条件。期间合计至少48小时，时薪2,400日元。",
+      "status": "公开招聘／活动信息",
+      "statusDetail": "",
+      "nextAction": "",
+      "notes": "",
+      "checkedAt": "2026-12-14T09:25:14+09:00",
+      "sources": [
+        {
+          "label": "募集详情",
+          "url": "https://apply.workable.com/mercari/j/C3527CDC8A/"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2027-01-06T23:59",
+          "label": "履历书、作品集与申请问题截止"
+        },
+        {
+          "type": "event",
+          "date": "2027-03-16",
+          "label": "入选后方参加，工作日共11天，3/22除外",
+          "endDate": "2027-03-31"
+        },
+        {
+          "type": "reference",
+          "date": "2027-03-16T10:00",
+          "label": "录取后六本木必须到场",
+          "endDate": "2027-03-16T15:00"
+        },
+        {
+          "type": "reference",
+          "date": "2027-03-17T10:00",
+          "label": "录取后六本木必须到场",
+          "endDate": "2027-03-17T17:00"
+        },
+        {
+          "type": "reference",
+          "date": "2027-03-25T10:00",
+          "label": "录取后六本木必须到场",
+          "endDate": "2027-03-25T17:00"
+        },
+        {
+          "type": "reference",
+          "date": "2027-03-31T10:00",
+          "label": "录取后六本木必须到场",
+          "endDate": "2027-03-31T17:00"
+        }
+      ]
+    },
+    {
+      "id": "briefing-toshiba-creative-circuit-20261223",
+      "company": "株式会社東芝",
+      "title": "Creative Circuit｜冬季设计实习线上说明会",
+      "category": "activity",
+      "subtype": "线上说明会",
+      "intro": "用服务设计和界面案例介绍UX工作，二年级设计师分享日程，另有座谈和问答。",
+      "description": "专业、年级不限。线上，16:45入场，关闭摄像头及麦克风。",
+      "status": "公开招聘／活动信息",
+      "statusDetail": "",
+      "nextAction": "",
+      "notes": "",
+      "checkedAt": "2026-12-14T09:25:14+09:00",
+      "sources": [
+        {
+          "label": "募集详情",
+          "url": "https://student.redesigner.jp/recruitments/J97c8f57b10b4c1e56dde92166471349d"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "deadline",
+          "date": "2026-12-23T16:00",
+          "label": "企业正文指定的当日报名截止"
+        },
+        {
+          "type": "event",
+          "date": "2026-12-23T17:00",
+          "label": "线上说明会，16:45开放入场",
+          "endDate": "2026-12-23T18:00"
+        }
+      ]
+    },
+    {
+      "id": "briefing-dwango-designer-20261215",
+      "company": "株式会社ドワンゴ",
+      "title": "28卒｜设计师线上说明会（12月15日）",
+      "category": "activity",
+      "subtype": "线上说明会",
+      "intro": "介绍ニコニコ、电子书及教育产品的界面与推广设计，含选考重点和年轻员工分享。",
+      "description": "Google Meet，企业预计当日上午前通过MyPage发参加链接。",
+      "status": "公开招聘／活动信息",
+      "statusDetail": "",
+      "nextAction": "",
+      "notes": "",
+      "checkedAt": "2026-12-14T09:25:14+09:00",
+      "sources": [
+        {
+          "label": "募集详情",
+          "url": "https://student.redesigner.jp/recruitments/Jf5076d75b55ff0486b28de0c1c49678d"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "event",
+          "date": "2026-12-15T18:00",
+          "label": "线上，须预约，具体截止待核",
+          "endDate": "2026-12-15T19:00"
+        }
+      ]
+    },
+    {
+      "id": "selection-adk-experience-creative-28",
+      "company": "株式会社ADKホールディングス",
+      "title": "28卒｜体验创意・顾客体验设计",
+      "category": "selection",
+      "subtype": "体验创意本选",
+      "intro": "从品牌和消费者的问题出发，做数字体验、UIUX、服务和视觉创意。",
+      "description": "分配方向涵盖体验创意，新人具体工作内容及地点须核个人通知。",
+      "status": "公开招聘／活动信息",
+      "statusDetail": "",
+      "nextAction": "",
+      "notes": "",
+      "checkedAt": "2026-12-14T09:25:14+09:00",
+      "sources": [
+        {
+          "label": "募集详情",
+          "url": "https://adk-recruit.snar.jp/jobboard/detail.aspx?id=6nUZMwm0Sik"
+        }
+      ],
+      "milestones": [
+        {
+          "type": "open",
+          "date": "2027-03-01",
+          "label": "体验创意报名开放，未公布钟点"
+        },
+        {
+          "type": "deadline",
+          "date": "2027-04-08T10:00",
+          "label": "体验创意截止"
         }
       ]
     }
