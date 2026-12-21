@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-21",
   "companies": [
     {
       "name": "Goodpatch",
@@ -5535,6 +5535,27 @@
             "annualLabel": null,
             "reference": true
           }
+        },
+        {
+          "role": "前年度新卒一般参考",
+          "scope": "上届资料，设计岗当届未定",
+          "monthly": "256,620日元",
+          "annual": "307.94万为月额乘12，另计奖金",
+          "bonus": "每年4次",
+          "overtime": "含固定30小时74,620日元，超时另付。实际平均未核。",
+          "benefits": "有在宅制度，节目现场出勤频率未核。",
+          "intern": null,
+          "sources": [
+            {
+              "label": "前年度待遇",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displayPrevEmployment/index/?corpId=92606&recruitingCourseId=27045566&site_preference=pc"
+            },
+            {
+              "label": "公司概要",
+              "url": "https://job.mynavi.jp/28/pc/search/corp92606/outline.html?func=corpinfo"
+            }
+          ],
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -8916,9 +8937,54 @@
         ],
         "limitations": "全公司汇总，未见设计新卒独立统计。"
       }
+    },
+    {
+      "name": "日鉄ソリューションズ株式会社",
+      "aliases": [
+        "NSSOL",
+        "日鉄ソリューションズ"
+      ],
+      "roles": [
+        {
+          "role": "28卒 UIUX初配属确定课程",
+          "scope": "新卒综合职修士，2027年度预定，28实际待核",
+          "monthly": "320,000日元",
+          "annual": "384万日元为月额乘12，不含奖金及加班。",
+          "bonus": "每年2次",
+          "overtime": "加班另付，全社2025年度月均8.3小时，设计部门未知。",
+          "benefits": "弹性、可在宅，所定7.5小时。符合条件可申请住房补助。",
+          "intern": null,
+          "sources": [
+            {
+              "label": "公司待遇",
+              "url": "https://www.nssol.nipponsteel.com/recruiting/job/requirement/"
+            },
+            {
+              "label": "员工数据",
+              "url": "https://www.nssol.nipponsteel.com/recruiting/job/infographics/"
+            }
+          ],
+          "checkedAt": "2026-12-21",
+          "sortValues": {
+            "monthlyJPY": 320000,
+            "annualJPY": 3840000,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "跨岗有认可稳定和加班支付的反馈，青年收入受加班量影响，不能代表设计团队。",
+        "sources": [
+          {
+            "label": "员工自报",
+            "url": "https://jobtalk.jp/companies/378/answers?topic=%E6%AE%8B%E6%A5%AD"
+          }
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T19:49:45+09:00",
+  "updatedAt": "2026-12-21T09:40:39+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -11390,7 +11456,7 @@
       "reason": "节目图形、CG 与布景方向可了解。2026 年公司新卒月薪实绩 25.662 万日元，28 卒图形／Web 专岗待核。",
       "business": "日本电视控股旗下的节目视觉、CG、布景、灯光与 Web 制作。",
       "targetRole": "可关注图形和 Web；官方新卒页现列布景、CG 等。",
-      "pay": "2026 年 10 月新卒共同实绩月薪 256,620 日元，含津贴。28 卒图形／Web 待核。",
+      "pay": "上届新卒月256,620，含固定30小时74,620，超时另付。奖金四次，当届待核。",
       "remote": "公司新卒页列在宅制度，图形及现场职种的适用和频率待核。",
       "actualOvertime": "图形设计组工时待核。転職会議跨岗位月均 29.3 小时，样本与统计期间未列。",
       "reviews": "有室内设计在职个人反映部分组夜间工作多；当前图形／Web 员工样本待核。",
@@ -11920,6 +11986,30 @@
         {
           "label": "现行出社原则（中途岗所载全社口径）",
           "url": "https://hrmos.co/pages/kmi-career/jobs/16_DC02"
+        }
+      ]
+    },
+    "日鉄ソリューションズ株式会社": {
+      "tier": "priority",
+      "reason": "首任岗位确保UIUX，服务研究至界面实现。",
+      "business": "企业信息系统与数字服务",
+      "targetRole": "28卒 UIUX领域",
+      "pay": "2027预定修士月32万，年384万另计奖金两次及加班。",
+      "remote": "可在宅，弹性工时，团队频率未知。",
+      "actualOvertime": "2025年度全公司月均8.3小时，非设计组均值。",
+      "reviews": "员工自报涉及稳定性与加班对收入的影响。",
+      "sources": [
+        {
+          "label": "公司待遇",
+          "url": "https://www.nssol.nipponsteel.com/recruiting/job/requirement/"
+        },
+        {
+          "label": "员工数据",
+          "url": "https://www.nssol.nipponsteel.com/recruiting/job/infographics/"
+        },
+        {
+          "label": "员工自报",
+          "url": "https://jobtalk.jp/companies/378/answers?topic=%E6%AE%8B%E6%A5%AD"
         }
       ]
     }
