@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "companies": [
     {
       "name": "Goodpatch",
@@ -3914,14 +3914,18 @@
       "roles": [
         {
           "role": "游戏设计师 · UI",
-          "scope": "27卒设计职参考；28卒同岗薪酬待核。",
+          "scope": "28卒设计师修士，东京赤坂",
           "monthly": "360,000日元（修士）",
           "annual": "4,320,000日元（月薪×12，仅固定部分估算，未含奖金）",
           "bonus": "业绩允许时可能发放决算奖；每年10月调整薪资。",
-          "overtime": "27卒设计岗位原页未披露固定加班小时／金额；其他工程岗条款不直接套用。",
-          "benefits": "通勤上限40,000日元/月，按条件发在宅津贴。弹性核心10:30–15:30，入社起有薪假，企业年金、持股补助。",
+          "overtime": "未核到该岗位固定加班与月均工时。",
+          "benefits": "部门决定在宅方式，条件性在宅津贴。",
           "intern": "2026年就业型设计实习已结束，当期时薪1,250日元，2周至2个月。交通按规定全额报销，远方可补住宿；其他课程须另核。",
           "sources": [
+            {
+              "label": "28卒设计师二期",
+              "url": "https://colopl-recruit.snar.jp/jobboard/detail.aspx?id=v8XNLN0DHoE"
+            },
             {
               "label": "27卒同岗企业要项",
               "url": "https://colopl-recruit.snar.jp/jobboard/detail.aspx?id=SG9ioFC0L6U"
@@ -3935,7 +3939,7 @@
               "url": "https://colopl.co.jp/recruit/internship2026/designer/job/"
             }
           ],
-          "availabilityLabel": "27卒设计职参考",
+          "availabilityLabel": "28卒设计岗位",
           "evidenceNote": "已核设计岗ATS及当前官网入口，设计本选考仍链接27卒页。修士36万为该页参考，并非28卒确认报价。官网称原则禁止22点后加班与假日出勤，属于公司制度而非员工实际工时。",
           "sortValues": {
             "monthlyJPY": 360000,
@@ -5307,28 +5311,31 @@
       "roles": [
         {
           "role": "28卒Web／平面实务实习",
-          "scope": "仅当期实习报酬，不代表正社员薪资",
-          "monthly": null,
-          "annual": null,
-          "bonus": null,
-          "overtime": null,
-          "benefits": null,
+          "scope": "前届设计岗もくもく職B，非28届保证。",
+          "monthly": "245,000日元，前届修士参考",
+          "annual": "月薪乘12为294万，未计奖金。",
+          "bonus": "年两次",
+          "overtime": "无固定加班，企业标示月平均20小时以内。",
+          "benefits": "有每周数日在宅制度，札幌实习需到场。",
           "intern": "无报酬；远方交通与住宿按公司规定支给。",
           "sources": [
+            {
+              "label": "前届待遇",
+              "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=223940&recruitingCourseId=27075041"
+            },
             {
               "label": "公司刊登实务型设计实习",
               "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=223940&optNo=cVh7m"
             }
           ],
           "sortValues": {
-            "monthlyJPY": null,
-            "annualJPY": null,
-            "monthlyLabel": null,
-            "annualLabel": null,
-            "reference": false
+            "monthlyJPY": 245000,
+            "annualJPY": 2940000,
+            "reference": true
           },
           "evidenceNote": "仅实务型短期实习报酬，28卒正式设计岗薪资未核到。",
-          "checkedAt": "2026-11-14"
+          "checkedAt": "2026-11-14",
+          "availabilityLabel": "27卒参考"
         }
       ]
     },
@@ -5730,7 +5737,7 @@
           "role": "技术综合职设计路线的新卒参考",
           "scope": "官网2026年入社实绩，修士；28卒设计组以当期要项为准。",
           "monthly": "修士¥312,000/月（2026年4月实绩）",
-          "annual": null,
+          "annual": "月薪乘12为3,744,000日元，未计奖金。",
           "bonus": "年2次，金额未公布",
           "overtime": null,
           "benefits": "公司制度可整天或部分时间在宅，无统一天数上限，按业务需要出社；设计组频率未知。",
@@ -5756,9 +5763,7 @@
           "checkedAt": "2026-11-16",
           "sortValues": {
             "monthlyJPY": 312000,
-            "annualJPY": null,
-            "monthlyLabel": "2026实绩修士参考",
-            "annualLabel": null,
+            "annualJPY": 3744000,
             "reference": true
           }
         },
@@ -6099,14 +6104,18 @@
       "roles": [
         {
           "role": "Winter Internship 2027／设计5天",
-          "scope": "2027年2月当期设计实习，非正式录用待遇",
-          "monthly": null,
-          "annual": null,
+          "scope": "东芝公司修士初薪，非28届保证。",
+          "monthly": "312,000日元，2026年修士参考",
+          "annual": "月薪乘12为374.4万，未计奖金。",
           "bonus": null,
           "overtime": "实习每日09:00–17:15；正式设计岗实际加班本轮未核。",
           "benefits": "交通／旅费／餐费按规定支给；远方免费住宿，拟员工宿舍；公司加入伤害保险。",
           "intern": "川崎线下5天，日薪未公布；成果归公司。",
           "sources": [
+            {
+              "label": "新卒募集要项",
+              "url": "https://www.global.toshiba/jp/recruit/corporate/newgraduates/information/base.html"
+            },
             {
               "label": "企业官方当期实习",
               "url": "https://www.global.toshiba/jp/design/corporate/career/internship.html"
@@ -6114,10 +6123,11 @@
           ],
           "checkedAt": "2026-11-20",
           "sortValues": {
-            "monthlyJPY": null,
-            "annualJPY": null,
-            "reference": false
-          }
+            "monthlyJPY": 312000,
+            "annualJPY": 3744000,
+            "reference": true
+          },
+          "availabilityLabel": "2026公司修士基准"
         }
       ],
       "employeeReviews": {
@@ -8982,9 +8992,235 @@
           }
         ]
       }
+    },
+    {
+      "name": "ダイキン工業株式会社",
+      "aliases": [
+        "ダイキン工業",
+        "Daikin"
+      ],
+      "roles": [
+        {
+          "role": "产品及UIUX设计",
+          "scope": "2026年4月全社修士实绩，非28届设计职承诺",
+          "monthly": "330,000日元",
+          "annual": "月薪乘12为3,960,000日元，未计奖金。",
+          "bonus": "年两次",
+          "overtime": "团队实际加班与固定部分待核",
+          "benefits": "常规在宅少于当月出勤日的一半，新人及设计团队的具体安排待核。",
+          "intern": "冬季设计实习为大阪线下三天。报酬和交通住宿支持未明确。",
+          "sources": [
+            {
+              "label": "大金新卒待遇",
+              "url": "https://www.daikin.co.jp/recruit/cnt/info/gradu"
+            },
+            {
+              "label": "设计部门",
+              "url": "https://www.daikin.co.jp/design"
+            },
+            {
+              "label": "公司在宅制度",
+              "url": "https://www.daikin.co.jp/recruit/cnt/environment/welfare"
+            }
+          ],
+          "availabilityLabel": "2026年4月全社修士实绩，非28届设计职承诺",
+          "evidenceNote": "月额折算未计额外奖金。实际加班参考公司整体员工投稿。",
+          "sortValues": {
+            "monthlyJPY": 330000,
+            "annualJPY": 3960000,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-21",
+        "status": "limited",
+        "rating": 3.9,
+        "summary": "転職会議全司员工投稿，不能直接代表新卒设计团队。",
+        "overtime": {
+          "hoursPerMonth": 25.5,
+          "sampleSize": null,
+          "period": null,
+          "note": "全司投稿口径，与固定加班分开。"
+        },
+        "sources": [
+          {
+            "label": "転職会議员工投稿",
+            "url": "https://jobtalk.jp/companies/2091/answers"
+          }
+        ],
+        "positives": [],
+        "concerns": []
+      }
+    },
+    {
+      "name": "グリーホールディングス株式会社",
+      "aliases": [
+        "GREE Jobs",
+        "GREE Holdings"
+      ],
+      "roles": [
+        {
+          "role": "新卒设计师",
+          "scope": "28卒修士，东京",
+          "monthly": "375,000日元",
+          "annual": "预计450万日元起，奖金另计。",
+          "bonus": "另计",
+          "overtime": "含固定45小时97,544日元，超出另付。",
+          "benefits": "集团有在宅制度，设计团队天数未核。",
+          "intern": "GREE Jobs设计师时薪1300日元起，至少每周3个工作日，面试多轮。",
+          "sources": [
+            {
+              "label": "新卒设计师",
+              "url": "https://gree-recruit.snar.jp/jobboard/detail.aspx?id=_oKkU9WFqNA"
+            },
+            {
+              "label": "实习",
+              "url": "https://hd.gree.net/jp/ja/recruit/internship/jobs/"
+            },
+            {
+              "label": "在宅",
+              "url": "https://hd.gree.net/jp/ja/sustainability/social/benefit/"
+            }
+          ],
+          "availabilityLabel": "28卒修士，东京",
+          "evidenceNote": "2026-12-22 公开要项。",
+          "sortValues": {
+            "monthlyJPY": 375000,
+            "annualJPY": 4500000,
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "本轮没有同届设计岗可核实的员工样本。",
+        "sources": []
+      }
+    },
+    {
+      "name": "ビービーメディア株式会社",
+      "aliases": [
+        "BBmedia"
+      ],
+      "roles": [
+        {
+          "role": "数字制作相关",
+          "scope": "2026入社参考，非28届承诺",
+          "monthly": "273,000日元",
+          "annual": "月额乘12为327.6万，奖金未计。",
+          "bonus": "未计",
+          "overtime": "含固定45小时71,269日元。",
+          "benefits": "试用6个月原则出社，之后每周至多2天在宅。",
+          "intern": "Web与SNS五天线下，报酬待确认。",
+          "sources": [
+            {
+              "label": "公司要项",
+              "url": "https://www.bbmedia.co.jp/careers/saiyou/info/requirements_newgraduate/"
+            },
+            {
+              "label": "实习",
+              "url": "https://www.bbmedia.co.jp/careers/saiyou/info/event/"
+            }
+          ],
+          "availabilityLabel": "2026入社参考，非28届承诺",
+          "evidenceNote": "2026-12-22 公开要项。",
+          "sortValues": {
+            "monthlyJPY": 273000,
+            "annualJPY": 3276000,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "本轮没有同届设计岗可核实的员工样本。",
+        "sources": []
+      }
+    },
+    {
+      "name": "株式会社ラクーンホールディングス",
+      "aliases": [
+        "ラクーン",
+        "Raccoon Holdings"
+      ],
+      "roles": [
+        {
+          "role": "Web设计师",
+          "scope": "28卒，东京日本桥",
+          "monthly": "267,000日元",
+          "annual": "预计400.5万日元，含奖金。",
+          "bonus": "已计入模型",
+          "overtime": "月薪含30小时50,696日元，设计岗历史月均不足10小时，公司2025年度18.7小时。",
+          "benefits": "可混合，每周最多在宅2天，年休123日。",
+          "intern": null,
+          "sources": [
+            {
+              "label": "当届职位",
+              "url": "https://herp.careers/v1/raccoon/e__nZMESeeG4"
+            },
+            {
+              "label": "工作方式",
+              "url": "https://www.raccoon.ne.jp/recruit/environment"
+            },
+            {
+              "label": "企业刊登",
+              "url": "https://job.mynavi.jp/28/pc/search/corp111138/outline.html"
+            }
+          ],
+          "availabilityLabel": "28卒，东京日本桥",
+          "evidenceNote": "2026-12-22 公开要项。",
+          "sortValues": {
+            "monthlyJPY": 267000,
+            "annualJPY": 4005000,
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "本轮没有同届设计岗可核实的员工样本。",
+        "sources": []
+      }
+    },
+    {
+      "name": "アンバウンド株式会社",
+      "aliases": [
+        "UNBOUND"
+      ],
+      "roles": [
+        {
+          "role": "游戏UI设计师",
+          "scope": "28卒开放职位",
+          "monthly": "300,000日元",
+          "annual": "年俸360万日元。",
+          "bonus": "无",
+          "overtime": "含45小时固定加班及40小时深夜津贴，超出另付。公司所列平均加班20小时。",
+          "benefits": "弹性，核心10:30–15:00。在宅未核。",
+          "intern": null,
+          "sources": [
+            {
+              "label": "开放职位",
+              "url": "https://hrmos.co/pages/unbound/jobs/2064602268427001858"
+            }
+          ],
+          "availabilityLabel": "28卒开放职位",
+          "evidenceNote": "2026-12-22 公开要项。",
+          "sortValues": {
+            "monthlyJPY": 300000,
+            "annualJPY": 3600000,
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "本轮没有同届设计岗可核实的员工样本。",
+        "sources": []
+      }
     }
   ],
-  "updatedAt": "2026-12-21T09:40:39+09:00",
+  "updatedAt": "2026-12-22T17:46:27+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
