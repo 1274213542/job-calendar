@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "companies": [
     {
       "name": "Goodpatch",
@@ -8129,8 +8129,8 @@
           "role": "28卒デザイナー",
           "scope": "企业发布28卒同职种；接受大学院毕业者。",
           "monthly": "基本给280,000日元；核准在宅另月20,000日元",
-          "annual": "3,360,000日元（基本给×12；奖金另计）",
-          "bonus": "年2次，按公司规则",
+          "annual": "基本给×12为336万日元起。企业理论年收示例448万日元含两季各2个月奖金，首年不发首次夏奖。",
+          "bonus": "年2次，6月及12月，取决于评价和业绩。入社首夏无。",
           "overtime": "无固定加班。2024年公司平均实际11.3小时/月，设计部门未知。",
           "benefits": "在宅须公司核准；出社频率未公布。东京东银座。",
           "intern": null,
@@ -8142,6 +8142,10 @@
             {
               "label": "企业刊载全公司工作数据",
               "url": "https://www.onecareer.jp/companies/695"
+            },
+            {
+              "label": "当届设计师原始要项",
+              "url": "https://dwango.snar.jp/jobboard/detail.aspx?id=S9ssXYDYQ9OPFOB-Ekqy8g"
             }
           ],
           "checkedAt": "2026-12-02",
@@ -9222,9 +9226,111 @@
         "summary": "本轮没有同届设计岗可核实的员工样本。",
         "sources": []
       }
+    },
+    {
+      "name": "フリービット株式会社",
+      "aliases": [
+        "FreeBit"
+      ],
+      "roles": [
+        {
+          "role": "28卒｜Web 与移动端 UIUX 设计",
+          "scope": "28卒企业公布条件",
+          "monthly": "266,669–333,334日元",
+          "annual": "预计400万至500万日元，含奖金、住房和固定加班等津贴。",
+          "bonus": "年两次，各以月薪1.5个月为基准，按业绩评价浮动。",
+          "overtime": "固定30小时50,634–63,292日元，超出另付。招聘资料列平均10–20小时，依部门与时段变化。",
+          "benefits": "东京涩谷，10–19点，远程频率按部门。",
+          "intern": null,
+          "sources": [
+            {
+              "label": "企业招聘条件",
+              "url": "https://public.n-ats.hrmos.co/freebit/jobs/2252599368287514624"
+            },
+            {
+              "label": "企业直投申请表",
+              "url": "https://public.n-ats.hrmos.co/freebit/jobs/2252599368287514624/apply"
+            },
+            {
+              "label": "另一条平台路径及详细待遇",
+              "url": "https://paiza.jp/student/job_offers/40130"
+            }
+          ],
+          "availabilityLabel": "28卒",
+          "evidenceNote": "2026-12-23 公开募集资料。",
+          "sortValues": {
+            "monthlyJPY": 266669,
+            "annualJPY": 4000000,
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "跨岗位评价有提及弹性，也有对繁忙时的工作量调整及异地出勤限制的反馈。",
+        "sources": [
+          {
+            "label": "跨岗员工投稿",
+            "url": "https://jobtalk.jp/companies/1133/answers?question_codes=worklife"
+          }
+        ]
+      }
+    },
+    {
+      "name": "株式会社OPENREC",
+      "aliases": [
+        "OPENREC"
+      ],
+      "roles": [
+        {
+          "role": "28卒｜综合招聘中的设计方向",
+          "scope": "28卒企业公布条件",
+          "monthly": "年俸均摊约291,667–375,000日元",
+          "annual": "年俸350–450万日元",
+          "bonus": "固定奖金未核",
+          "overtime": "固定时数未核，其他职位披露全社平均约25小时，设计实际值未知。",
+          "benefits": "东京代代木，原则出社，远程需协商。",
+          "intern": "学生实务实习时薪1,500–1,800日元，排班协商。",
+          "sources": [
+            {
+              "label": "28卒募集",
+              "url": "https://recruit.jobcan.jp/openrec/job_offers/2328254"
+            },
+            {
+              "label": "新卒表单",
+              "url": "https://recruit.jobcan.jp/openrec/entry/new/2328254"
+            },
+            {
+              "label": "公司岗位介绍",
+              "url": "https://openrec.co.jp/jobs/recruit"
+            },
+            {
+              "label": "实习薪资来源",
+              "url": "https://recruit.jobcan.jp/openrec/job_offers/2328255"
+            }
+          ],
+          "availabilityLabel": "28卒",
+          "evidenceNote": "2026-12-23 公开募集资料。",
+          "sortValues": {
+            "monthlyJPY": null,
+            "annualJPY": 3500000,
+            "reference": false
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "未获足量设计员工评价。其他岗位所述制度不推定对设计岗适用。",
+        "sources": [
+          {
+            "label": "其他公开岗位中的全社均值",
+            "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016488125/"
+          }
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-22T17:46:27+09:00",
+  "updatedAt": "2026-12-23T09:32:06+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -12250,6 +12356,62 @@
         {
           "label": "员工自报",
           "url": "https://jobtalk.jp/companies/378/answers?topic=%E6%AE%8B%E6%A5%AD"
+        }
+      ]
+    },
+    "フリービット株式会社": {
+      "tier": "consider",
+      "reason": "移动端界面和网页实现，混合办公依团队",
+      "business": "移动通信和互联网服务企业，运营TONE等产品。",
+      "targetRole": "28卒｜Web 与移动端 UIUX 设计",
+      "pay": "266,669–333,334日元。预计400万至500万日元，含奖金、住房和固定加班等津贴。",
+      "remote": "东京涩谷，10–19点，远程频率按部门。",
+      "actualOvertime": "公开职位列平均每月10–20小时，非设计组统计。",
+      "reviews": "跨岗位评价有提及弹性，也有对繁忙时的工作量调整及异地出勤限制的反馈。",
+      "sources": [
+        {
+          "label": "企业招聘条件",
+          "url": "https://public.n-ats.hrmos.co/freebit/jobs/2252599368287514624"
+        },
+        {
+          "label": "企业直投申请表",
+          "url": "https://public.n-ats.hrmos.co/freebit/jobs/2252599368287514624/apply"
+        },
+        {
+          "label": "另一条平台路径及详细待遇",
+          "url": "https://paiza.jp/student/job_offers/40130"
+        },
+        {
+          "label": "跨岗员工投稿",
+          "url": "https://jobtalk.jp/companies/1133/answers?question_codes=worklife"
+        }
+      ]
+    },
+    "株式会社OPENREC": {
+      "tier": "pending",
+      "reason": "工作地东京，设计分配未确定。",
+      "business": "经营粉丝社区mellow-fan及直播、活动和周边。",
+      "targetRole": "28卒｜综合招聘中的设计方向",
+      "pay": "年俸均摊约291,667–375,000日元。年俸350–450万日元",
+      "remote": "东京代代木，原则出社，远程需协商。",
+      "actualOvertime": "其他职位提到全社约25小时，设计团队未知。",
+      "reviews": "未获足量设计员工评价。其他岗位所述制度不推定对设计岗适用。",
+      "sources": [
+        {
+          "label": "28卒募集",
+          "url": "https://recruit.jobcan.jp/openrec/job_offers/2328254"
+        },
+        {
+          "label": "新卒表单",
+          "url": "https://recruit.jobcan.jp/openrec/entry/new/2328254"
+        },
+        {
+          "label": "公司岗位介绍",
+          "url": "https://openrec.co.jp/jobs/recruit"
+        },
+        {
+          "label": "其他公开岗位中的全社均值",
+          "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016488125/"
         }
       ]
     }
