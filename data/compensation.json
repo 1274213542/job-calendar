@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "companies": [
     {
       "name": "Goodpatch",
@@ -9332,9 +9332,213 @@
           }
         ]
       }
+    },
+    {
+      "name": "ウエル・ユーカン株式会社",
+      "aliases": [
+        "ウエル・ユーカン"
+      ],
+      "roles": [
+        {
+          "role": "招牌与空间设计",
+          "scope": "2026年4月实绩，东京按基本27万加东京2万，大阪另加1万。",
+          "monthly": "290,000日元",
+          "annual": "3,480,000日元（月额×12，不含另付项目）",
+          "bonus": "奖金每年2次",
+          "overtime": "加班另计",
+          "benefits": "设计岗在宅未核",
+          "intern": "导视课无薪，交通有补助，住宿自理。",
+          "sources": [
+            {
+              "label": "www.welu-kan.co.jp",
+              "url": "https://www.welu-kan.co.jp/recruit/require.html"
+            },
+            {
+              "label": "job.mynavi.jp",
+              "url": "https://job.mynavi.jp/28/pc/search/corp100874/outline.html"
+            },
+            {
+              "label": "job.mynavi.jp",
+              "url": "https://job.mynavi.jp/27/pc/search/corp100874/recruiting_course27012081/recruiting_course.html?site_preference=pc"
+            },
+            {
+              "label": "jobtalk.jp",
+              "url": "https://jobtalk.jp/companies/128887/answers?question_codes=worklife"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 290000,
+            "annualJPY": 3480000,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "部分投稿肯定休假安排，营业及现场岗位有长工时反馈，不代表设计岗。",
+        "sources": [
+          {
+            "label": "jobtalk.jp",
+            "url": "https://jobtalk.jp/companies/128887/answers?question_codes=worklife"
+          }
+        ]
+      }
+    },
+    {
+      "name": "株式会社ビックワン",
+      "aliases": [
+        "ビックワン"
+      ],
+      "roles": [
+        {
+          "role": "招牌设计",
+          "scope": "2025年4月实绩，基本19.7万加津贴4.1万，未单列修士。",
+          "monthly": "238,000日元",
+          "annual": "2,856,000日元（月额×12，不含另付项目）",
+          "bonus": "奖金每年2次，另可能有业绩奖",
+          "overtime": "加班另计",
+          "benefits": "未核",
+          "intern": "浜松招牌制作体验无薪，交通按规定补贴，住宿自理。",
+          "sources": [
+            {
+              "label": "job.mynavi.jp",
+              "url": "https://job.mynavi.jp/27/pc/search/corp265540/recruiting_course27000253/recruiting_course.html?site_preference=pc"
+            },
+            {
+              "label": "job.mynavi.jp",
+              "url": "https://job.mynavi.jp/28/pc/search/corp265540/outline.html?func=corpinfo"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 238000,
+            "annualJPY": 2856000,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "未核到设计岗评价。",
+        "sources": []
+      }
+    },
+    {
+      "name": "株式会社ダッド",
+      "aliases": [
+        "ダッド"
+      ],
+      "roles": [
+        {
+          "role": "创意职",
+          "scope": "27卒修士，爱知县，供参考。",
+          "monthly": "271,800日元",
+          "annual": "3,261,600日元（月额×12，不含另付项目）",
+          "bonus": "奖金每年2次",
+          "overtime": "无固定加班",
+          "benefits": "往届每周可在宅数日",
+          "intern": "汽车说明书体验无薪，交通按规定补贴，住宿自理。",
+          "sources": [
+            {
+              "label": "job.mynavi.jp",
+              "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=75841&recruitingCourseId=27061555"
+            },
+            {
+              "label": "jobtalk.jp",
+              "url": "https://jobtalk.jp/companies/53414/answers?topic=%E6%AE%8B%E6%A5%AD"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 271800,
+            "annualJPY": 3261600,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "员工反馈弹性因部门而异。",
+        "sources": [
+          {
+            "label": "jobtalk.jp",
+            "url": "https://jobtalk.jp/companies/53414/answers?topic=%E6%AE%8B%E6%A5%AD"
+          }
+        ]
+      }
+    },
+    {
+      "name": "株式会社協同工芸社",
+      "aliases": [
+        "協同工芸社"
+      ],
+      "roles": [
+        {
+          "role": "设计相关岗位",
+          "scope": "官网修士标准，千叶市，届别未列。",
+          "monthly": "229,500日元",
+          "annual": "2,754,000日元（月额×12，不含另付项目）",
+          "bonus": "奖金每年2次",
+          "overtime": "加班全额另付",
+          "benefits": "未核",
+          "intern": "美术生说明会与参观。",
+          "sources": [
+            {
+              "label": "kyodokogei.co.jp",
+              "url": "https://kyodokogei.co.jp/recruit/guideline/"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 229500,
+            "annualJPY": 2754000,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "未核到设计岗评价。",
+        "sources": []
+      }
+    },
+    {
+      "name": "株式会社ドラフト",
+      "aliases": [
+        "ドラフト"
+      ],
+      "roles": [
+        {
+          "role": "空间与品牌设计",
+          "scope": "南青山，未核到28卒设计岗具体待遇。",
+          "monthly": "未核",
+          "annual": "未核",
+          "bonus": "未核",
+          "overtime": "固定时数未核",
+          "benefits": "未核",
+          "intern": "开放日不等于实习。",
+          "sources": [
+            {
+              "label": "job.mynavi.jp",
+              "url": "https://job.mynavi.jp/28/pc/search/corp253764/outline.html"
+            },
+            {
+              "label": "job.mynavi.jp",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=253764&optNo=GjhomC"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": null,
+            "annualJPY": null,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "未核到设计岗评价。",
+        "sources": []
+      }
     }
   ],
-  "updatedAt": "2026-12-24T12:35:27+09:00",
+  "updatedAt": "2026-12-25T09:36:15+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -9559,8 +9763,8 @@
       "targetRole": "设计师综合职（UI/UX等）",
       "pay": "新卒通年创作者／设计师招聘 420,000日元起 5,040,000日元起（年俸制） 每年2次评估调薪；岗位未列定期奖金。",
       "remote": "公司官网介绍「リモデイ」混合办公。新卒设计团队入职首年的出社要求与每周实际在宅天数未核到。",
-      "actualOvertime": "公司创作者招聘页列月均31小时，未单列设计队。 転職会議跨岗员工投稿汇总39.1小时/月，统计期间及该工时样本数未列。",
-      "reviews": "転職会議跨岗评分4.53/5，11/14公开原页回读，设计新卒样本不足。",
+      "actualOvertime": "创作者官网口径全社月均31小时，転職会議跨岗投稿汇总39.2小时，均非设计新人实测。",
+      "reviews": "部分员工认可远程工作安排，另有工作强度高的反馈，因部门而异。",
       "sources": [
         {
           "url": "https://creators.cyberagent.co.jp/information/",
@@ -12416,6 +12620,110 @@
         {
           "label": "其他公开岗位中的全社均值",
           "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016488125/"
+        }
+      ]
+    },
+    "ウエル・ユーカン": {
+      "tier": "pending",
+      "reason": "2026年4月实绩，东京按基本27万加东京2万，大阪另加1万。",
+      "business": "商业设施导视与招牌",
+      "targetRole": "招牌与空间设计",
+      "pay": "290,000日元 / 3,480,000日元（月额×12，不含另付项目）。奖金每年2次，加班另计",
+      "remote": "设计岗在宅未核",
+      "actualOvertime": "全社月均20.5小时",
+      "reviews": "部分投稿肯定休假安排，营业及现场岗位有长工时反馈，不代表设计岗。",
+      "sources": [
+        {
+          "label": "www.welu-kan.co.jp",
+          "url": "https://www.welu-kan.co.jp/recruit/require.html"
+        },
+        {
+          "label": "job.mynavi.jp",
+          "url": "https://job.mynavi.jp/28/pc/search/corp100874/outline.html"
+        },
+        {
+          "label": "job.mynavi.jp",
+          "url": "https://job.mynavi.jp/27/pc/search/corp100874/recruiting_course27012081/recruiting_course.html?site_preference=pc"
+        },
+        {
+          "label": "jobtalk.jp",
+          "url": "https://jobtalk.jp/companies/128887/answers?question_codes=worklife"
+        }
+      ]
+    },
+    "ビックワン": {
+      "tier": "pending",
+      "reason": "2025年4月实绩，基本19.7万加津贴4.1万，未单列修士。",
+      "business": "招牌设计与施工",
+      "targetRole": "招牌设计",
+      "pay": "238,000日元 / 2,856,000日元（月额×12，不含另付项目）。奖金每年2次，另可能有业绩奖，加班另计",
+      "remote": "未核",
+      "actualOvertime": "未核",
+      "reviews": "未核到设计岗评价。",
+      "sources": [
+        {
+          "label": "job.mynavi.jp",
+          "url": "https://job.mynavi.jp/27/pc/search/corp265540/recruiting_course27000253/recruiting_course.html?site_preference=pc"
+        },
+        {
+          "label": "job.mynavi.jp",
+          "url": "https://job.mynavi.jp/28/pc/search/corp265540/outline.html?func=corpinfo"
+        }
+      ]
+    },
+    "ダッド": {
+      "tier": "pending",
+      "reason": "27卒修士，爱知县，供参考。",
+      "business": "车载操作信息与技术传播",
+      "targetRole": "创意职",
+      "pay": "271,800日元 / 3,261,600日元（月额×12，不含另付项目）。奖金每年2次，无固定加班",
+      "remote": "往届每周可在宅数日",
+      "actualOvertime": "未核",
+      "reviews": "员工反馈弹性因部门而异。",
+      "sources": [
+        {
+          "label": "job.mynavi.jp",
+          "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=75841&recruitingCourseId=27061555"
+        },
+        {
+          "label": "jobtalk.jp",
+          "url": "https://jobtalk.jp/companies/53414/answers?topic=%E6%AE%8B%E6%A5%AD"
+        }
+      ]
+    },
+    "協同工芸社": {
+      "tier": "pending",
+      "reason": "官网修士标准，千叶市，届别未列。",
+      "business": "标识及广告制作",
+      "targetRole": "设计相关岗位",
+      "pay": "229,500日元 / 2,754,000日元（月额×12，不含另付项目）。奖金每年2次，加班全额另付",
+      "remote": "未核",
+      "actualOvertime": "未核",
+      "reviews": "未核到设计岗评价。",
+      "sources": [
+        {
+          "label": "kyodokogei.co.jp",
+          "url": "https://kyodokogei.co.jp/recruit/guideline/"
+        }
+      ]
+    },
+    "ドラフト": {
+      "tier": "pending",
+      "reason": "南青山，未核到28卒设计岗具体待遇。",
+      "business": "建筑、室内、品牌设计",
+      "targetRole": "空间与品牌设计",
+      "pay": "未核 / 未核。未核，固定时数未核",
+      "remote": "未核",
+      "actualOvertime": "全社2025年月均23.1小时",
+      "reviews": "未核到设计岗评价。",
+      "sources": [
+        {
+          "label": "job.mynavi.jp",
+          "url": "https://job.mynavi.jp/28/pc/search/corp253764/outline.html"
+        },
+        {
+          "label": "job.mynavi.jp",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=253764&optNo=GjhomC"
         }
       ]
     }
