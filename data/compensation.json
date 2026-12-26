@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "companies": [
     {
       "name": "Goodpatch",
@@ -9536,9 +9536,139 @@
         "summary": "未核到设计岗评价。",
         "sources": []
       }
+    },
+    {
+      "name": "富士電機",
+      "aliases": [
+        "富士電機株式会社",
+        "Fuji Electric"
+      ],
+      "roles": [
+        {
+          "role": "デザイン部",
+          "scope": "2026年6月修士实绩，非28届设计单独报价",
+          "monthly": "312,000日元",
+          "annual": "3,744,000日元（月薪×12，未含奖金）",
+          "bonus": "年两次，6月和12月",
+          "overtime": "2024年公司平均18.8小时/月，非设计部口径。",
+          "benefits": "有在宅制度，新人适用与频率未公布。",
+          "intern": "设计说明会，非带薪实习。",
+          "sources": [
+            {
+              "label": "修士与奖金",
+              "url": "https://www.fujielectric.co.jp/recruit/graduates/recruit/"
+            },
+            {
+              "label": "工作环境",
+              "url": "https://www.fujielectric.co.jp/recruit/graduates/environment/"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 312000,
+            "annualJPY": 3744000,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "转职会议全职种参考3.74，平均26.8小时/月。与公司年度统计样本不同。",
+        "sources": [
+          {
+            "label": "転職会議・跨职种参考",
+            "url": "https://jobtalk.jp/companies/2193/answers/8732175"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TBSアクト",
+      "aliases": [
+        "株式会社TBSアクト",
+        "TBS ACT"
+      ],
+      "roles": [
+        {
+          "role": "CG・字幕／美術",
+          "scope": "官网全学历共同标准，非28届定薪承诺",
+          "monthly": "265,842日元",
+          "annual": "3,190,104日元（月薪×12，未含奖金）",
+          "bonus": "年两次，6月和12月",
+          "overtime": "含固定加班费74,442日元，法定内20小时、法定外20小时、公休7小时，超额另付。",
+          "benefits": "在宅未核，冬季体验为现场。",
+          "intern": "冬季1日体验无报酬，交通住宿自理。",
+          "sources": [
+            {
+              "label": "募集要项",
+              "url": "https://www.tbsact.co.jp/recruit/information/"
+            },
+            {
+              "label": "冬季体验",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=254910&func=corpinfo&optNo=LgMjX"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 265842,
+            "annualJPY": 3190104,
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "转职会议全职种参考3.54，平均21.1小时/月。固定津贴时数不能代表实际工时。",
+        "sources": [
+          {
+            "label": "転職会議・跨职种参考",
+            "url": "https://jobtalk.jp/companies/10241747"
+          }
+        ]
+      }
+    },
+    {
+      "name": "トレンダーズ",
+      "aliases": [
+        "トレンダーズ株式会社",
+        "Trenders"
+      ],
+      "roles": [
+        {
+          "role": "新卒デザイナー",
+          "scope": "2028年3月毕业生适用",
+          "monthly": "未公布",
+          "annual": "未公布",
+          "bonus": "本岗位未列",
+          "overtime": "设计岗固定加班及实际均待核。",
+          "benefits": "员工有弹性和远程经验，新卒设计岗适用条件未证。",
+          "intern": "内定者培训不属公开学生实习。",
+          "sources": [
+            {
+              "label": "设计职位",
+              "url": "https://public.n-ats.hrmos.co/trenders/jobs/2238191447144972288"
+            },
+            {
+              "label": "新卒招聘",
+              "url": "https://www.trenders.co.jp/rec/new_graduate/"
+            }
+          ],
+          "sortValues": {
+            "reference": true
+          }
+        }
+      ],
+      "employeeReviews": {
+        "status": "limited",
+        "summary": "转职会议跨岗3.47，平均35.6小时/月，留意繁忙期负荷。",
+        "sources": [
+          {
+            "label": "転職会議・跨职种参考",
+            "url": "https://jobtalk.jp/companies/24919/answers?question_codes=worklife"
+          }
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-25T09:36:15+09:00",
+  "updatedAt": "2026-12-26T09:25:28+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
@@ -12724,6 +12854,78 @@
         {
           "label": "job.mynavi.jp",
           "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index/?corpId=253764&optNo=GjhomC"
+        }
+      ]
+    },
+    "富士電機": {
+      "tier": "consider",
+      "reason": "2026年6月修士实绩，非28届设计单独报价",
+      "business": "电力电子与产业设备",
+      "targetRole": "デザイン部",
+      "pay": "312,000日元 / 3,744,000日元（月薪×12，未含奖金）",
+      "remote": "有在宅制度，新人适用与频率未公布。",
+      "actualOvertime": "2024年公司平均18.8小时/月，非设计部口径。",
+      "reviews": "转职会议全职种参考3.74，平均26.8小时/月。与公司年度统计样本不同。",
+      "sources": [
+        {
+          "label": "修士与奖金",
+          "url": "https://www.fujielectric.co.jp/recruit/graduates/recruit/"
+        },
+        {
+          "label": "工作环境",
+          "url": "https://www.fujielectric.co.jp/recruit/graduates/environment/"
+        },
+        {
+          "label": "転職会議・跨职种参考",
+          "url": "https://jobtalk.jp/companies/2193/answers/8732175"
+        }
+      ]
+    },
+    "TBSアクト": {
+      "tier": "consider",
+      "reason": "官网全学历共同标准，非28届定薪承诺",
+      "business": "电视节目制作与技术",
+      "targetRole": "CG・字幕／美術",
+      "pay": "265,842日元 / 3,190,104日元（月薪×12，未含奖金）",
+      "remote": "在宅未核，冬季体验为现场。",
+      "actualOvertime": "含固定加班费74,442日元，法定内20小时、法定外20小时、公休7小时，超额另付。",
+      "reviews": "转职会议全职种参考3.54，平均21.1小时/月。固定津贴时数不能代表实际工时。",
+      "sources": [
+        {
+          "label": "募集要项",
+          "url": "https://www.tbsact.co.jp/recruit/information/"
+        },
+        {
+          "label": "冬季体验",
+          "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=254910&func=corpinfo&optNo=LgMjX"
+        },
+        {
+          "label": "転職会議・跨职种参考",
+          "url": "https://jobtalk.jp/companies/10241747"
+        }
+      ]
+    },
+    "トレンダーズ": {
+      "tier": "consider",
+      "reason": "2028年3月毕业生适用",
+      "business": "美容营销与品牌传播",
+      "targetRole": "新卒デザイナー",
+      "pay": "未公布 / 未公布",
+      "remote": "员工有弹性和远程经验，新卒设计岗适用条件未证。",
+      "actualOvertime": "设计岗固定加班及实际均待核。",
+      "reviews": "转职会议跨岗3.47，平均35.6小时/月，留意繁忙期负荷。",
+      "sources": [
+        {
+          "label": "设计职位",
+          "url": "https://public.n-ats.hrmos.co/trenders/jobs/2238191447144972288"
+        },
+        {
+          "label": "新卒招聘",
+          "url": "https://www.trenders.co.jp/rec/new_graduate/"
+        },
+        {
+          "label": "転職会議・跨职种参考",
+          "url": "https://jobtalk.jp/companies/24919/answers?question_codes=worklife"
         }
       ]
     }
