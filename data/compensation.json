@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "companies": [
     {
       "name": "Goodpatch",
@@ -5441,6 +5441,34 @@
             "annualLabel": null,
             "reference": false
           }
+        },
+        {
+          "role": "设计师、Web Director（往届薪酬参考）",
+          "scope": "仅27届，设计东京或大阪，Web Director东京。28届未核。",
+          "monthly": "270,000日元，含固定加班58,551日元。",
+          "annual": "月薪乘12约324万日元，奖金另核。",
+          "bonus": "未核实28届。",
+          "overtime": "27卒含固定35小时。企业披露2024年度指标月均18小时，介绍另列19小时，非设计岗单独数据。",
+          "benefits": "核到特殊健康情况的在宅支持，常规出勤及新人适用待核。",
+          "intern": "本期两项为说明会，未确认28届岗位工资。",
+          "sources": [
+            {
+              "label": "27设计",
+              "url": "https://recruit.jobcan.jp/aqua-web/job_offers/2191491?hide_breadcrumb=false&hide_search=false"
+            },
+            {
+              "label": "27 Web总监",
+              "url": "https://recruit.jobcan.jp/aqua-web/job_offers/2191225?hide_breadcrumb=false&hide_search=false"
+            },
+            {
+              "label": "福利",
+              "url": "https://aqua-star.co.jp/recruit/welfare/"
+            },
+            {
+              "label": "公司数据",
+              "url": "https://job.mynavi.jp/27/pc/search/corp267342/outline.html?func=corpinfo"
+            }
+          ]
         }
       ]
     },
@@ -9723,9 +9751,49 @@
         ],
         "checkedAt": "2026-12-27"
       }
+    },
+    {
+      "name": "横河電機株式会社",
+      "aliases": [
+        "横河電機",
+        "Yokogawa Electric"
+      ],
+      "roles": [
+        {
+          "role": "28卒工业产品、用户研究与界面设计",
+          "scope": "东京武藏野市。2026年4月修士入社实绩，28届实际金额待核。",
+          "monthly": "321,000日元",
+          "annual": "月薪乘12为385.2万日元，奖金另计。",
+          "bonus": "7月、12月发放，金额未公布。",
+          "overtime": "2025年度全社月均19.5小时，设计部门与固定加班条款未核。",
+          "benefits": "无核心时段弹性制，日工时7小时50分。全社2025年度远程率40%，新人和部门实际出勤另核。",
+          "intern": "本项为正式招聘。",
+          "sources": [
+            {
+              "label": "设计岗位资料",
+              "url": "https://student.redesigner.jp/recruitments/J1438c8037767114347c285f02b3298ef"
+            },
+            {
+              "label": "横河招聘数据",
+              "url": "https://www.yokogawa.co.jp/recruit/3min/"
+            }
+          ]
+        }
+      ],
+      "employeeReviews": {
+        "checkedAt": "2026-12-28",
+        "status": "public_summary",
+        "summary": "商品企划员工称请假便利，弹性工作及在宅依岗位而异。非设计部门统计。",
+        "sources": [
+          {
+            "label": "転職会議公开口碑",
+            "url": "https://jobtalk.jp/companies/2374/answers?topic=%E6%AE%8B%E6%A5%AD"
+          }
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-27T09:27:59+09:00",
+  "updatedAt": "2026-12-28T09:29:47+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
