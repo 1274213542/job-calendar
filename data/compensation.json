@@ -9791,9 +9791,38 @@
           }
         ]
       }
+    },
+    {
+      "name": "株式会社ヤマハコーポレートサービス",
+      "aliases": [
+        "YCS",
+        "ヤマハコーポレートサービス"
+      ],
+      "roles": [
+        {
+          "role": "电子键盘界面验证和原型开发相关软件方向",
+          "scope": "企业修士2026年4月实绩。非乐器母公司或发动机公司，未单列28届设计待遇。",
+          "monthly": "253,000日元",
+          "annual": "税前基本薪乘12约303.6万日元，奖金另计。",
+          "bonus": "6月和12月，金额未核。",
+          "overtime": "超出公司规定时间加算30%，职种实际加班未核。",
+          "benefits": "滨松，按公司规定可远程，有远程补贴。新人频率未核。",
+          "intern": "3天现场，日当1,000日元及午餐费，交通住宿按规定。",
+          "sources": [
+            {
+              "label": "公司新卒要项",
+              "url": "https://www.yamaha-cs.co.jp/recruitment/guideline/"
+            },
+            {
+              "label": "28卒实习条件",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=278113&optNo=XEh9z"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-28T09:29:47+09:00",
+  "updatedAt": "2026-12-28T09:32:24+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
