@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-31",
   "companies": [
     {
       "name": "Goodpatch",
@@ -9824,9 +9824,45 @@
           ]
         }
       ]
+    },
+    {
+      "name": "株式会社GKダイナミックス",
+      "aliases": [
+        "GK Dynamics",
+        "GKダイナミックス"
+      ],
+      "roles": [
+        {
+          "role": "移动出行产品及CMFG设计",
+          "scope": "2025年4月修士初薪实绩，28届待遇待公布。",
+          "monthly": "230,300日元",
+          "annual": "月基本薪乘12约276.36万日元，未计奖金和加班。",
+          "bonus": "2024财年入职未满5年员工平均5.29个月，新人金额未定。",
+          "overtime": "另付时间外津贴，实际时长未核。",
+          "benefits": "东京目白，9:30至18:00，休息45分钟，可前后错峰2.5小时。有在宅制度及实施记录，频率未核。",
+          "intern": "3月学生研修报酬未核。异地费用补助按研修要项核对。",
+          "sources": [
+            {
+              "label": "公司岗位与待遇",
+              "url": "https://www.gk-design.co.jp/dy2/recruit/information/"
+            },
+            {
+              "label": "设计研修募集公告及附件",
+              "url": "https://www.gk-design.co.jp/dy2/recruit/latest"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 230300,
+            "annualJPY": 2763600,
+            "monthlyLabel": "修士历史月薪",
+            "annualLabel": "基本月薪乘12",
+            "reference": true
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-29T10:08:06+09:00",
+  "updatedAt": "2026-12-31T09:28:43+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
