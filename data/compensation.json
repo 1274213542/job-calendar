@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "companies": [
     {
       "name": "Goodpatch",
@@ -9860,9 +9860,45 @@
           }
         }
       ]
+    },
+    {
+      "name": "エイトデザイン株式会社",
+      "aliases": [
+        "EIGHT DESIGN",
+        "エイトデザイン"
+      ],
+      "roles": [
+        {
+          "role": "新卒平面设计（品牌与空间体验）",
+          "scope": "2028届专门学校、大学及大学院共通起薪，东京初配未确定。",
+          "monthly": "220,000日元起",
+          "annual": "264万日元起，按起薪乘12，奖金另计。",
+          "bonus": "每年两次，依业绩。",
+          "overtime": "固定加班及实际月时长未核。",
+          "benefits": "东京阿佐谷、爱知等，9:00至18:00，年休115天，东京大都市津贴。远程频率未核。",
+          "intern": "第3回三日实习，报酬与费用补贴未核。",
+          "sources": [
+            {
+              "label": "新卒第3回实习",
+              "url": "https://eightdesign.co.jp/careers/events/intern_2026_spring"
+            },
+            {
+              "label": "新卒选考流程与待遇",
+              "url": "https://eightdesign.co.jp/careers/newgrads"
+            }
+          ],
+          "sortValues": {
+            "monthlyJPY": 220000,
+            "annualJPY": 2640000,
+            "monthlyLabel": "新卒起薪",
+            "annualLabel": "月薪乘12",
+            "reference": true
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-31T09:28:43+09:00",
+  "updatedAt": "2027-01-01T09:31:22+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
