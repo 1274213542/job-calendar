@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "companies": [
     {
       "name": "Goodpatch",
@@ -9896,9 +9896,66 @@
           }
         }
       ]
+    },
+    {
+      "name": "ユカイ工学株式会社",
+      "aliases": [
+        "ユカイ工学",
+        "Yukai Engineering"
+      ],
+      "roles": [
+        {
+          "role": "互动原型实习与新卒岗位参考",
+          "scope": "本期未公布设计师月薪。仅工程师正社员修士年收375万日元起，设计岗不可直接套用。",
+          "monthly": "",
+          "annual": "",
+          "bonus": "",
+          "overtime": "工程师参考年收含固定45小时，超时另付。实际平均未核。",
+          "benefits": "正社员工程师可部分在宅，有核心时段。实习原则到岗。",
+          "intern": "春季五日未公布工资。交通补贴，远方安排住宿，零件材料约每人1万日元公司负担。",
+          "sources": [
+            {
+              "label": "春季五日互动硬件实习",
+              "url": "https://www.wantedly.com/projects/12662062"
+            },
+            {
+              "label": "企业招聘及工程师参考待遇",
+              "url": "https://www.ux-xu.com/recruit-ja"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "株式会社BIKO",
+      "aliases": [
+        "BIKO"
+      ],
+      "roles": [
+        {
+          "role": "标识与导视企划体验",
+          "scope": "28卒正式岗位设计师薪酬未核。",
+          "monthly": "",
+          "annual": "",
+          "bonus": "",
+          "overtime": "2025年度公司全员月均所定外11.2小时，岗位固定加班未核。",
+          "benefits": "在宅制度未核。",
+          "intern": "标牌设计企划体验一天，无薪，无交通住宿补贴。",
+          "sources": [
+            {
+              "label": "标识企划工作体验",
+              "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=296995&optNo=p5VkX"
+            },
+            {
+              "label": "企业资料",
+              "url": "https://job.mynavi.jp/28/pc/search/corp296995/outline.html?func=corpinfo"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2027-01-01T09:31:22+09:00",
+  "updatedAt": "2027-01-02T09:31:53+09:00",
   "recruitingTiers": {
     "Goodpatch": {
       "tier": "priority",
